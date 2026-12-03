@@ -1,0 +1,17 @@
+{
+ "page": 37,
+ "clip": [
+  0.0,
+  0.0,
+  595.2,
+  842.0
+ ],
+ "dpi": 110.0,
+ "width_px": 910,
+ "height_px": 1287,
+ "format": "png",
+ "text_chars": 21,
+ "handle": "doc_88235fe247",
+ "image_path": "C:\\Users\\egoshinyd\\Desktop\\Проектаня документация\\stage\\planlens\\out\\doc_88235fe247_p37_0_0_595_842.png",
+ "note": "open the image file at image_path and look at it; the image is the displayed page, so boxes from read_document / markups map onto it directly; image is 910x1287 px, origin top-left; to zoom on something seen in it, call render_region(image=<this image_path>, image_box=[x0, y0, x1, y1], box_units='px') with the box in pixels of this image; ! this page's lettering is not in its text layer (drawn as lines by CAD, or scanned): text search cannot see it. To read small lettering, zoom with render_region. Never conclude something is absent from a whole-sheet view"
+}

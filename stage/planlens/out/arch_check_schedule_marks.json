@@ -1,0 +1,17 @@
+{
+ "handle": "doc_4dab3dc359",
+ "counts": {
+  "schedules": 0,
+  "rows": 0,
+  "rows_found": 0,
+  "no_row": 0,
+  "no_mark": 0,
+  "may_be_on_unread_sheet": 0,
+  "cannot_tell": 0
+ },
+ "notes": [
+  "no schedule was found in the text of the 15 sheet(s) that could be read"
+ ],
+ "note": "an item is one fact about this file: side mark is a mark drawn on a sheet, side row a schedule's row; sheet, page (0-based PDF page) and pdf_page (1-based, as a viewer shows) are where the mark is drawn or the row is printed, bbox its place there (PDF points, top-left origin); schedule names the schedule by its title and sheets; why says what was and was not found; rows_found counts the rows whose mark is drawn on some sheet",
+ "items": []
+}

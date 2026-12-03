@@ -1,0 +1,15 @@
+{
+ "handle": "doc_4dab3dc359",
+ "counts": {
+  "callouts": 0,
+  "unresolved": 0,
+  "not_in_document": 0,
+  "cannot_tell": 0,
+  "resolved": 0
+ },
+ "notes": [
+  "no callouts were recognised in the text"
+ ],
+ "note": "a callout is view/sheet; page is the 0-based PDF page it is drawn on and bbox its place there (PDF points, top-left origin); target is the sheet it names, where that is in this document; why says what was and was not found",
+ "callouts": []
+}

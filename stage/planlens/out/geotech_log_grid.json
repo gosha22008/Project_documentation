@@ -1,0 +1,54 @@
+{
+ "handle": "doc_88235fe247",
+ "pages": [
+  10,
+  11,
+  12
+ ],
+ "depth_unit": null,
+ "n_columns": 0,
+ "n_layers": 0,
+ "n_samples": 0,
+ "n_rows": 0,
+ "rows_note": "no rows beyond the layers, samples and rulers",
+ "note": "columns and depths read off the page's own ruling lines, column headers and depth ruler. Values are as printed and not parsed: a blow record stays \"5-9-12\". Depths are in depth_unit; a depth read off the log's own drawn scale is read from the log, as a printed number is. Anything the geometry could not settle is in warnings",
+ "warnings": [
+  "page 10: no ruled column edges were found; the columns below come from the header labels alone and their x bands are approximate",
+  "page 10: no columns could be laid out — nothing on this page is placed",
+  "page 10: no depth ruler was found — nothing on this page carries a depth",
+  "page 11: no ruled column edges were found; the columns below come from the header labels alone and their x bands are approximate",
+  "page 11: no columns could be laid out — nothing on this page is placed",
+  "page 11: no depth ruler was found — nothing on this page carries a depth",
+  "page 12: no ruled column edges were found; the columns below come from the header labels alone and their x bands are approximate",
+  "page 12: no columns could be laid out — nothing on this page is placed",
+  "page 12: no depth ruler was found — nothing on this page carries a depth",
+  "no description column was identified, so no layers were read"
+ ],
+ "look": [
+  "page 10 of this log",
+  "page 11 of this log",
+  "page 12 of this log — to view it: render_page(handle, page) for a page, render_region(handle, page, bbox) for a spot; then look at the image"
+ ],
+ "layers": [],
+ "rulers": [],
+ "columns": [],
+ "cell_fields": [
+  "depth",
+  "column",
+  "text"
+ ],
+ "rows": [
+  {
+   "page": 10,
+   "cells": []
+  },
+  {
+   "page": 11,
+   "cells": []
+  },
+  {
+   "page": 12,
+   "cells": []
+  }
+ ]
+}

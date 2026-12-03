@@ -1,0 +1,116 @@
+{
+ "handle": "doc_f41bf93301",
+ "source": "C:\\Users\\egoshinyd\\Desktop\\Проектаня документация\\Documents\\РНС_HH8851-10-0001-000_HH8851-10-0001-001_ЗЭ_77-2-1-2-039051-2026_ПД_2026-11-17\\Нераспознанные документы по заявлению РНС\\02_ГПЗУ_РФ-77-4-52-3-76-2026-05750-0.pdf",
+ "name": "02_ГПЗУ_РФ-77-4-52-3-76-2026-05750-0.pdf",
+ "kind": "pdf",
+ "n_pages": 18,
+ "pages_by_kind": {
+  "text": "0-4,6-13",
+  "mixed": "5",
+  "form": "14-17"
+ },
+ "pages_to_view": "14-17",
+ "coordinates": "PDF points, displayed page frame: top-left origin, y down; pages are 0-based",
+ "next": "document_structure for the constituent documents and their printed page numbers; document_page_map for per-page detail; search_document to find a topic; read_document to read pages; document_markups for the review record; render_page_thumbnails to see the whole document at a glance",
+ "pages_to_view_note": "these pages are drawings, scans, figures or forms, and every page 11 x 17 in or larger is among them whatever its text: a drawing's content is in its picture, so view them; read_document also returns whatever text layer a page has. pages_by_kind classes a page by its content, so a titled sheet can be classed text or mixed; a smaller page left off this list can still hold a drawing — to view it: render_page(handle, page) for a page, render_region(handle, page, bbox) for a spot; then look at the image",
+ "sheet_index": {
+  "n_sheets": 4,
+  "n_indexed": 0,
+  "pages_not_indexed": "14-17",
+  "sheets": [],
+  "more": "sheet_index for each sheet's revision, view marks and how its number was read"
+ },
+ "schedule_marks": {
+  "counts": {
+   "schedules": 0,
+   "rows": 0,
+   "rows_found": 0,
+   "no_row": 0,
+   "no_mark": 0,
+   "may_be_on_unread_sheet": 0,
+   "cannot_tell": 0
+  },
+  "pages_unread": "17",
+  "note": "no schedule was found in the text of the 3 sheet(s) that could be read; 1 sheet(s) could not be read",
+  "more": "check_schedule_marks for every item with its box, and filters by status or pages"
+ },
+ "metadata": {
+  "author": "александр",
+  "creator": "Writer",
+  "producer": "LibreOffice 7.6"
+ },
+ "segments": [
+  {
+   "id": 0,
+   "pages": "0",
+   "title": "истории и культуры) народов Российской Федерации\" раздела 3."
+  },
+  {
+   "id": 1,
+   "pages": "1-5",
+   "title": "Информация о границах зоны планируемого размещения объекта капитального"
+  },
+  {
+   "id": 2,
+   "pages": "6",
+   "title": "3. Информация о расположенных в границах земельного участка объектах капитального"
+  },
+  {
+   "id": 3,
+   "pages": "7",
+   "title": "Земельный участок полностью расположен в границах зоны регулирования застройки в"
+  },
+  {
+   "id": 4,
+   "pages": "8",
+   "title": "объектами культурного наследия, включенными в единый государственный реестр объектов"
+  },
+  {
+   "id": 5,
+   "pages": "9",
+   "title": "не обеспеченных сооружениями и (или) методами инженерной защиты территорий и объектов от"
+  },
+  {
+   "id": 6,
+   "pages": "10",
+   "title": "инфильтрационных, поливомоечных и дренажных вод), обеспечивающие их очистку исходя из"
+  },
+  {
+   "id": 7,
+   "pages": "11",
+   "title": "подключения в электрических сетях (указанное требование не распространяется на работников,"
+  },
+  {
+   "id": 8,
+   "pages": "12",
+   "title": "7. Информация о границах публичных сервитутов"
+  },
+  {
+   "id": 9,
+   "pages": "13",
+   "title": "11. Информация о красных линиях:"
+  },
+  {
+   "id": 10,
+   "pages": "14-16",
+   "title": "Срок действия: | с 15.05.2026 по 08.08.2027"
+  },
+  {
+   "id": 11,
+   "pages": "17",
+   "title": "form"
+  }
+ ],
+ "toc": [
+  {
+   "level": 1,
+   "title": "N",
+   "page": 13
+  },
+  {
+   "level": 1,
+   "title": "1",
+   "page": 13
+  }
+ ]
+}

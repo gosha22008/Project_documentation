@@ -1,0 +1,34 @@
+{
+ "page": 0,
+ "pdf_page": 1,
+ "frame": "page points, displayed frame (origin top left, y down)",
+ "styles": {},
+ "symbols": [],
+ "warnings": [
+  "no symbols found: the page has no small closed shapes in the size range (a scan, or symbols drawn as a picture) — read them by looking instead"
+ ],
+ "choices": [
+  {
+   "choice": "centre",
+   "value": "the symbol's own path geometry (box centre; a triangle's centroid)",
+   "basis": "the PDF stores the symbol exactly; a label is set beside it, not on it",
+   "alternatives": [
+    "the label's position (what a picture read gives)"
+   ]
+  },
+  {
+   "choice": "label pairing",
+   "value": "nearest label to the symbol's edge, one label per symbol, closest pairs first",
+   "basis": "a plan sets each label beside its own symbol",
+   "alternatives": [
+    "a leader line drawn from label to symbol (not read here: confirm on a render)"
+   ]
+  }
+ ],
+ "defaults_used": {
+  "label_pattern": "site-exploration IDs (B-1, TP-1, CPT-3 ...)",
+  "min_size": 3.0,
+  "max_size": 36.0,
+  "max_label_gap": "3 symbol widths, at least 20 pt"
+ }
+}

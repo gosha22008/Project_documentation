@@ -1,0 +1,42 @@
+{
+ "handle": "doc_1a4d07ccbf",
+ "output_path": "C:\\Users\\egoshinyd\\Desktop\\Проектаня документация\\stage\\planlens\\out\\images\\rird_marked.pdf",
+ "author": "planlens-stand",
+ "appended_to_existing": false,
+ "n_written": 2,
+ "n_skipped": 0,
+ "note": "a NEW file: the document you opened is unchanged. Each written row gives the box the reader will see (a highlight's and a callout's are wider than what was asked for — the leader and the appearance margin are inside them). READ the skipped rows: those comments are NOT on the page. open_document on output_path to check the result",
+ "written": [
+  {
+   "page": 13,
+   "kind": "note",
+   "anchored_by": "bbox",
+   "bbox": [
+    317.0,
+    453.0,
+    333.0,
+    469.0
+   ],
+   "uid": "p13.nplanlens-e8588a2e191e44b7"
+  },
+  {
+   "page": 13,
+   "kind": "box",
+   "anchored_by": "bbox",
+   "bbox": [
+    200.0,
+    400.0,
+    600.0,
+    800.0
+   ],
+   "label": "PROBE: таблица углов",
+   "label_bbox": [
+    111.8,
+    802.0,
+    229.4,
+    819.0
+   ],
+   "uid": "p13.nplanlens-b8acdfdb81cb48bd"
+  }
+ ]
+}

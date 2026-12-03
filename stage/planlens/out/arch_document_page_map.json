@@ -1,0 +1,446 @@
+{
+ "handle": "doc_4dab3dc359",
+ "rows": [
+  {
+   "page": 0,
+   "kind": "mixed",
+   "segment": 0,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Заказчик:",
+   "words": 54,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 1,
+   "kind": "mixed",
+   "segment": 0,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Заказчик:",
+   "words": 56,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 2,
+   "kind": "text",
+   "segment": 1,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "77-314-25-П-АР.С",
+   "words": 289,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 3,
+   "kind": "text",
+   "segment": 2,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "77-314-25-П-АР-С",
+   "words": 230,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 4,
+   "kind": "text",
+   "segment": 3,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "77-314-25-П-АР.С",
+   "words": 92,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 5,
+   "kind": "text",
+   "segment": 4,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "77-314-25-П-АР-Т.Ч",
+   "words": 256,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 6,
+   "kind": "text",
+   "segment": 5,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "77-314-25-П-АР-Т.Ч.",
+   "words": 470,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 7,
+   "kind": "text",
+   "segment": 5,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "77-314-25-П-АР-Т.Ч.",
+   "words": 399,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 8,
+   "kind": "text",
+   "segment": 5,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "77-314-25-П-АР-Т.Ч.",
+   "words": 348,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 9,
+   "kind": "text",
+   "segment": 5,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "77-314-25-П-АР-Т.Ч.",
+   "words": 285,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 10,
+   "kind": "text",
+   "segment": 5,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "77-314-25-П-АР-Т.Ч.",
+   "words": 237,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 11,
+   "kind": "text",
+   "segment": 5,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "77-314-25-П-АР-Т.Ч.",
+   "words": 341,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 12,
+   "kind": "text",
+   "segment": 5,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "77-314-25-П-АР-Т.Ч.",
+   "words": 185,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 13,
+   "kind": "form",
+   "segment": 6,
+   "size_in": [
+    16.5,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Фасад в осях 13-1 ( 1 : 200)",
+   "words": 233,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 14,
+   "kind": "form",
+   "segment": 7,
+   "size_in": [
+    16.5,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Фасад в осях 1-13 ( 1 : 200)",
+   "words": 234,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 15,
+   "kind": "form",
+   "segment": 8,
+   "size_in": [
+    16.5,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Фасад в осях Е-А ( 1 : 200)",
+   "words": 214,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 16,
+   "kind": "form",
+   "segment": 9,
+   "size_in": [
+    16.5,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Фасад в осях А-Е ( 1 : 200)",
+   "words": 200,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 17,
+   "kind": "drawing_sheet",
+   "segment": 10,
+   "size_in": [
+    23.4,
+    16.5
+   ],
+   "rotation": 0,
+   "heading": "План этажа на отм. -7.990 ( 1 : 100)",
+   "words": 352,
+   "scales": [
+    "План этажа на отм. -7.990 ( 1 : 100)"
+   ],
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 18,
+   "kind": "drawing_sheet",
+   "segment": 10,
+   "size_in": [
+    23.4,
+    16.5
+   ],
+   "rotation": 0,
+   "heading": "План этажа на отм. -4.080 ( 1 : 100)",
+   "words": 348,
+   "scales": [
+    "План этажа на отм. -4.080 ( 1 : 100)"
+   ],
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 19,
+   "kind": "drawing_sheet",
+   "segment": 10,
+   "size_in": [
+    23.4,
+    16.5
+   ],
+   "rotation": 0,
+   "heading": "План этажа на отм. ±0.000 ( 1 : 100)",
+   "words": 297,
+   "scales": [
+    "План этажа на отм. ±0.000 ( 1 : 100)"
+   ],
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 20,
+   "kind": "drawing_sheet",
+   "segment": 10,
+   "size_in": [
+    23.4,
+    16.5
+   ],
+   "rotation": 0,
+   "heading": "План этажа на отм. +4.200, +7.950 ( 1 : 100)",
+   "words": 638,
+   "scales": [
+    "План этажа на отм. +4.200, +7.950 ( 1 : "
+   ],
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 21,
+   "kind": "drawing_sheet",
+   "segment": 10,
+   "size_in": [
+    23.4,
+    16.5
+   ],
+   "rotation": 0,
+   "heading": "План этажа на отм. +11.700 ( 1 : 100)",
+   "words": 638,
+   "scales": [
+    "План этажа на отм. +11.700 ( 1 : 100)"
+   ],
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 22,
+   "kind": "drawing_sheet",
+   "segment": 10,
+   "size_in": [
+    23.4,
+    16.5
+   ],
+   "rotation": 0,
+   "heading": "План этажа на отм. +15.450 ( 1 : 100)",
+   "words": 610,
+   "scales": [
+    "План этажа на отм. +15.450 ( 1 : 100)"
+   ],
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 23,
+   "kind": "drawing_sheet",
+   "segment": 10,
+   "size_in": [
+    23.4,
+    16.5
+   ],
+   "rotation": 0,
+   "heading": "План кровли ( 1 : 100)",
+   "words": 260,
+   "scales": [
+    "План кровли ( 1 : 100)"
+   ],
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 24,
+   "kind": "drawing_sheet",
+   "segment": 10,
+   "size_in": [
+    23.4,
+    16.5
+   ],
+   "rotation": 0,
+   "heading": "Разрез 1-1 ( 1 : 100)",
+   "words": 513,
+   "scales": [
+    "Разрез 1-1 ( 1 : 100)"
+   ],
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 25,
+   "kind": "drawing_sheet",
+   "segment": 10,
+   "size_in": [
+    23.4,
+    16.5
+   ],
+   "rotation": 0,
+   "heading": "Разрез 2-2 ( 1 : 100)",
+   "words": 311,
+   "scales": [
+    "Разрез 2-2 ( 1 : 100)"
+   ],
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 26,
+   "kind": "drawing_sheet",
+   "segment": 10,
+   "size_in": [
+    23.4,
+    16.5
+   ],
+   "rotation": 0,
+   "heading": "Разрез 3-3 ( 1 : 100)",
+   "words": 571,
+   "scales": [
+    "Разрез 3-3 ( 1 : 100)"
+   ],
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 27,
+   "kind": "drawing_sheet",
+   "segment": 10,
+   "size_in": [
+    23.4,
+    16.5
+   ],
+   "rotation": 0,
+   "heading": "Разрез 4-4 ( 1 : 100)",
+   "words": 497,
+   "scales": [
+    "Разрез 4-4 ( 1 : 100)"
+   ],
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  }
+ ],
+ "look": "pages marked look are drawings, scans, figures, forms or pages 11 x 17 in or larger: view them — to view it: render_page(handle, page) for a page, render_region(handle, page, bbox) for a spot; then look at the image"
+}

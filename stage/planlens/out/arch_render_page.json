@@ -1,0 +1,18 @@
+{
+ "page": 13,
+ "clip": [
+  0.0,
+  0.0,
+  1190.8,
+  841.8
+ ],
+ "dpi": 110.0,
+ "width_px": 1820,
+ "height_px": 1287,
+ "format": "png",
+ "text_chars": 1385,
+ "text_px": 14.5,
+ "handle": "doc_4dab3dc359",
+ "image_path": "C:\\Users\\egoshinyd\\Desktop\\Проектаня документация\\stage\\planlens\\out\\doc_4dab3dc359_p13_0_0_1191_842.png",
+ "note": "open the image file at image_path and look at it; the image is the displayed page, so boxes from read_document / markups map onto it directly; image is 1820x1287 px, origin top-left; to zoom on something seen in it, call render_region(image=<this image_path>, image_box=[x0, y0, x1, y1], box_units='px') with the box in pixels of this image"
+}

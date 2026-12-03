@@ -1,0 +1,22 @@
+[
+  {"id":1,"name":"Анна","sentiment":"positive","rating":5,"issues":["none"]},
+  {"id":2,"name":"Дмитрий","sentiment":"negative","rating":2,"issues":["wrong_item"]},
+  {"id":3,"name":"Елена","sentiment":"negative","rating":3,"issues":["delivery","courier"]},
+  {"id":4,"name":"Сергей","sentiment":"neutral","rating":3,"issues":["instructions"]},
+  {"id":5,"name":"Мария","sentiment":"positive","rating":5,"issues":["none"]},
+  {"id":6,"name":"Игорь","sentiment":"neutral","rating":4,"issues":["price"]},
+  {"id":7,"name":"Ольга","sentiment":"negative","rating":2,"issues":["damaged","refund"]},
+  {"id":8,"name":"Павел","sentiment":"negative","rating":2,"issues":["support"]},
+  {"id":9,"name":"Наталья","sentiment":"positive","rating":4,"issues":["none"]},
+  {"id":10,"name":"Алексей","sentiment":"negative","rating":2,"issues":["wrong_item"]},
+  {"id":11,"name":"Виктория","sentiment":"positive","rating":5,"issues":["none"]},
+  {"id":12,"name":"Роман","sentiment":"neutral","rating":3,"issues":["price","description"]},
+  {"id":13,"name":"Татьяна","sentiment":"negative","rating":2,"issues":["delivery"]},
+  {"id":14,"name":"Константин","sentiment":"positive","rating":5,"issues":["none"]},
+  {"id":15,"name":"Юлия","sentiment":"neutral","rating":4,"issues":["damaged"]},
+  {"id":16,"name":"Максим","sentiment":"negative","rating":2,"issues":["courier"]},
+  {"id":17,"name":"Светлана","sentiment":"neutral","rating":3,"issues":["packaging"]},
+  {"id":18,"name":"Артём","sentiment":"positive","rating":5,"issues":["none"]},
+  {"id":19,"name":"Вероника","sentiment":"negative","rating":3,"issues":["damaged","instructions"]},
+  {"id":20,"name":"Николай","sentiment":"neutral","rating":4,"issues":["price"]}
+]

@@ -1,0 +1,21 @@
+{
+ "handle": "doc_f41bf93301",
+ "n_mentions": 12,
+ "quantities": [
+  "p0 3.1 in [length] \"3.1 \"\" @ 50,752,556,765 (p0.t61)",
+  "p0 3.2 in [length] \"3.2 \"\" @ 50,752,556,765 (p0.t61)",
+  "p4 222 in [length] \"222 \"\" @ 43,432,792,445 (p4.t128)",
+  "p4 1.12 to 3 in [length] \"1.1200-03 \"\" @ 43,500,795,514 (p4.t133)",
+  "p7 545 in [length] \"545 \"\" @ 50,64,556,77 (p7.t1)",
+  "p7 545 in [length] \"545 \"\" @ 50,236,556,263 (p7.t17,p7.t18)",
+  "p7 405 in [length] \"405 \"\" @ 50,518,556,531 (p7.t42)",
+  "p8 1068 in [length] \"1068 \"\" @ 50,208,556,221 (p8.t11)",
+  "p8 5.2018 in [length] \"05.2018 \"\" @ 50,642,556,655 (p8.t52)",
+  "p9 2395 in [length] \"2395-1 \"\" @ 50,567,556,580 (p9.t41)",
+  "p12 18 in [length] \"18 \"\" @ 55,712,480,726 (p12.t46)",
+  "p12 1.02 to 2 in [length] \"1.02-02\"\" @ 55,760,97,773 (p12.t49)"
+ ],
+ "note": "each row is: page, value (and 'to' value for a range), kind, qualifier, the raw wording, and where it is; units are as the page wrote them and nothing was converted",
+ "pages_not_searchable_as_text": "14-17",
+ "look": "the pages listed are scans, figures or drawing sheets: the numbers printed on them are ink, not text, so a value missing here may still be on one of them — to view it: render_page(handle, page) for a page, render_region(handle, page, bbox) for a spot; then look at the image"
+}

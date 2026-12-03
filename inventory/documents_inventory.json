@@ -1,0 +1,748 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-11-17T12:43:39.189362+00:00",
+  "script_dir": "C:\\Users\\egoshinyd\\Desktop\\Проектаня документация",
+  "documents_dir": "C:\\Users\\egoshinyd\\Desktop\\Проектаня документация\\Documents",
+  "summary": {
+    "total_projects": 2,
+    "total_documents_across_all": 59,
+    "total_xml_parsed": 2
+  },
+  "projects": [
+    {
+      "project_name": "РНС_HH8851-10-0001-000_HH8851-10-0001-001_ЗЭ_77-2-1-2-039051-2026_ПД_2026-11-17",
+      "project_code": "RNS-HH8851-10-0001-000",
+      "project_type": "РНС",
+      "sections": [
+        {
+          "section_number": 1,
+          "sub_section": null,
+          "code": "ПЗ",
+          "name_normalized": "Пояснительная записка",
+          "file_count": 8,
+          "pdf_count": 3,
+          "xml_count": 1,
+          "signature_files": 0,
+          "has_content": true,
+          "files_sample": [
+            {
+              "name": "1-1_77-314-25-П-СП.pdf",
+              "ext": ".pdf",
+              "size_bytes": 315006,
+              "hash_prefix": "ed8fece5a39179de",
+              "in_subfolder": false
+            },
+            {
+              "name": "1-2_77-314-25-П-ПЗ.pdf",
+              "ext": ".pdf",
+              "size_bytes": 479465,
+              "hash_prefix": "ba29c58e7aa7783e",
+              "in_subfolder": false
+            },
+            {
+              "name": "1-3_77-314-25-П-ИРД.pdf",
+              "ext": ".pdf",
+              "size_bytes": 37625610,
+              "hash_prefix": "612040e09ffe2858",
+              "in_subfolder": false
+            },
+            {
+              "name": "77-314-25-П-ПЗ.xml",
+              "ext": ".xml",
+              "size_bytes": 108207,
+              "hash_prefix": "b0d1bd29c88d3144",
+              "in_subfolder": false
+            },
+            {
+              "name": "1-1_77-314-25-П-СП.pdf.sig",
+              "ext": ".sig",
+              "size_bytes": 10858,
+              "hash_prefix": "a1e22ca6a6fece3c",
+              "in_subfolder": true
+            },
+            {
+              "name": "1-2_77-314-25-П-ПЗ.pdf.sig",
+              "ext": ".sig",
+              "size_bytes": 11843,
+              "hash_prefix": "1cd18bf06cf58f24",
+              "in_subfolder": true
+            },
+            {
+              "name": "1-3_77-314-25-П-ИРД.pdf.sig",
+              "ext": ".sig",
+              "size_bytes": 11843,
+              "hash_prefix": "63000b50af921cad",
+              "in_subfolder": true
+            },
+            {
+              "name": "77-314-25-П-ПЗ.xml.sig",
+              "ext": ".sig",
+              "size_bytes": 10858,
+              "hash_prefix": "d8744adcb387d057",
+              "in_subfolder": true
+            }
+          ]
+        },
+        {
+          "section_number": 10,
+          "sub_section": null,
+          "code": "ТБЭ",
+          "name_normalized": "Требования к обеспечению безопасной эксплуатации",
+          "file_count": 1,
+          "pdf_count": 1,
+          "xml_count": 0,
+          "signature_files": 0,
+          "has_content": true,
+          "files_sample": [
+            {
+              "name": "10_77-314-25-П-ТБЭ.pdf",
+              "ext": ".pdf",
+              "size_bytes": 750486,
+              "hash_prefix": "62e95289064db236",
+              "in_subfolder": false
+            }
+          ]
+        },
+        {
+          "section_number": 11,
+          "sub_section": null,
+          "code": "ОДИ",
+          "name_normalized": "Мероприятия по обеспечению доступа инвалидов",
+          "file_count": 1,
+          "pdf_count": 1,
+          "xml_count": 0,
+          "signature_files": 0,
+          "has_content": true,
+          "files_sample": [
+            {
+              "name": "11_77-314-25-П-ОДИ.pdf",
+              "ext": ".pdf",
+              "size_bytes": 7765503,
+              "hash_prefix": "3481e113d6b80194",
+              "in_subfolder": false
+            }
+          ]
+        },
+        {
+          "section_number": 2,
+          "sub_section": null,
+          "code": "ПЗУ",
+          "name_normalized": "Схема планировочной организации земельного участка",
+          "file_count": 2,
+          "pdf_count": 1,
+          "xml_count": 0,
+          "signature_files": 0,
+          "has_content": true,
+          "files_sample": [
+            {
+              "name": "2_77-314-25-П-ПЗУ.pdf",
+              "ext": ".pdf",
+              "size_bytes": 10822392,
+              "hash_prefix": "a128c4eb17d9ac46",
+              "in_subfolder": false
+            },
+            {
+              "name": "2_77-314-25-П-ПЗУ.pdf.sig",
+              "ext": ".sig",
+              "size_bytes": 12827,
+              "hash_prefix": "cadb7ea1d42f94a3",
+              "in_subfolder": true
+            }
+          ]
+        },
+        {
+          "section_number": 3,
+          "sub_section": null,
+          "code": "АР",
+          "name_normalized": "Объемно-планировочные и архитектурные решения (АР)",
+          "file_count": 4,
+          "pdf_count": 2,
+          "xml_count": 0,
+          "signature_files": 0,
+          "has_content": true,
+          "files_sample": [
+            {
+              "name": "3-1_77-314-25-П-АР.pdf",
+              "ext": ".pdf",
+              "size_bytes": 4294647,
+              "hash_prefix": "0f44870a7d090e68",
+              "in_subfolder": false
+            },
+            {
+              "name": "3-2_77-314-25-П-РИ.pdf",
+              "ext": ".pdf",
+              "size_bytes": 9739965,
+              "hash_prefix": "ad160a2708212dd6",
+              "in_subfolder": false
+            },
+            {
+              "name": "3-1_77-314-25-П-АР.pdf.sig",
+              "ext": ".sig",
+              "size_bytes": 11842,
+              "hash_prefix": "41bf28d6c16247e9",
+              "in_subfolder": true
+            },
+            {
+              "name": "3-2_77-314-25-П-РИ.pdf.sig",
+              "ext": ".sig",
+              "size_bytes": 12829,
+              "hash_prefix": "1fdee2a2f5138867",
+              "in_subfolder": true
+            }
+          ]
+        },
+        {
+          "section_number": 4,
+          "sub_section": null,
+          "code": "КР",
+          "name_normalized": "Конструктивные решения (КР)",
+          "file_count": 6,
+          "pdf_count": 3,
+          "xml_count": 0,
+          "signature_files": 0,
+          "has_content": true,
+          "files_sample": [
+            {
+              "name": "14КР03-26.КР2.pdf",
+              "ext": ".pdf",
+              "size_bytes": 4174749,
+              "hash_prefix": "b0a3ff1825ff1cd5",
+              "in_subfolder": false
+            },
+            {
+              "name": "14КР03-26.КР3 - Проект защитных мероприятий.pdf.pdf",
+              "ext": ".pdf",
+              "size_bytes": 2421262,
+              "hash_prefix": "5f01ecb14509b959",
+              "in_subfolder": false
+            },
+            {
+              "name": "4-1_77-314-25 КР1.pdf",
+              "ext": ".pdf",
+              "size_bytes": 13317863,
+              "hash_prefix": "8d3a79c114616f0c",
+              "in_subfolder": false
+            },
+            {
+              "name": "14КР03-26.КР2.pdf.sig",
+              "ext": ".sig",
+              "size_bytes": 11032,
+              "hash_prefix": "5fab064d8dad8b0f",
+              "in_subfolder": true
+            },
+            {
+              "name": "14КР03-26.КР3 - Проект защитных мероприятий.pdf.pdf.sig",
+              "ext": ".sig",
+              "size_bytes": 11155,
+              "hash_prefix": "72820eec1236716b",
+              "in_subfolder": true
+            },
+            {
+              "name": "4-1_77-314-25 КР1.pdf.sig",
+              "ext": ".sig",
+              "size_bytes": 11843,
+              "hash_prefix": "7112fa438f65cbc0",
+              "in_subfolder": true
+            }
+          ]
+        },
+        {
+          "section_number": 5,
+          "sub_section": null,
+          "code": "ИОС",
+          "name_normalized": "Сведения об инженерном оборудовании",
+          "file_count": 0,
+          "pdf_count": 0,
+          "xml_count": 0,
+          "signature_files": 0,
+          "has_content": false,
+          "files_sample": []
+        },
+        {
+          "section_number": 6,
+          "sub_section": null,
+          "code": "ТХ",
+          "name_normalized": "Технологические решения",
+          "file_count": 6,
+          "pdf_count": 3,
+          "xml_count": 0,
+          "signature_files": 0,
+          "has_content": true,
+          "files_sample": [
+            {
+              "name": "6-1_77-314-25-П-ТХ1.pdf",
+              "ext": ".pdf",
+              "size_bytes": 3812645,
+              "hash_prefix": "26376faf1fc74507",
+              "in_subfolder": false
+            },
+            {
+              "name": "6-2_77-314-25-П-ТХ2.pdf",
+              "ext": ".pdf",
+              "size_bytes": 1748550,
+              "hash_prefix": "2cf1798a845cf526",
+              "in_subfolder": false
+            },
+            {
+              "name": "6-3_77-314-25-П-ТХ3.pdf",
+              "ext": ".pdf",
+              "size_bytes": 6520589,
+              "hash_prefix": "af8ac790cd99a1b9",
+              "in_subfolder": false
+            },
+            {
+              "name": "6-1_77-314-25-П-ТХ1.pdf.sig",
+              "ext": ".sig",
+              "size_bytes": 11842,
+              "hash_prefix": "74729f850225fad6",
+              "in_subfolder": true
+            },
+            {
+              "name": "6-2_77-314-25-П-ТХ2.pdf.sig",
+              "ext": ".sig",
+              "size_bytes": 11843,
+              "hash_prefix": "71810a8ee6ebab22",
+              "in_subfolder": true
+            },
+            {
+              "name": "6-3_77-314-25-П-ТХ3.pdf.sig",
+              "ext": ".sig",
+              "size_bytes": 11844,
+              "hash_prefix": "ae9005be0d069228",
+              "in_subfolder": true
+            }
+          ]
+        },
+        {
+          "section_number": 7,
+          "sub_section": null,
+          "code": "ПОС/ПОД",
+          "name_normalized": "Проект организации строительства/демонтируемых объектов",
+          "file_count": 6,
+          "pdf_count": 3,
+          "xml_count": 0,
+          "signature_files": 0,
+          "has_content": true,
+          "files_sample": [
+            {
+              "name": "7-1_77-314-25-П-ПОС.pdf",
+              "ext": ".pdf",
+              "size_bytes": 5599103,
+              "hash_prefix": "f16fdd73186726f8",
+              "in_subfolder": false
+            },
+            {
+              "name": "7-2_77-314-25-П-ПОД.pdf",
+              "ext": ".pdf",
+              "size_bytes": 4295363,
+              "hash_prefix": "305d326bc38ca76b",
+              "in_subfolder": false
+            },
+            {
+              "name": "77-314-25-П-ПОС2.pdf",
+              "ext": ".pdf",
+              "size_bytes": 3455356,
+              "hash_prefix": "9a16c8c510800571",
+              "in_subfolder": false
+            },
+            {
+              "name": "7-1_77-314-25-П-ПОС.pdf.sig",
+              "ext": ".sig",
+              "size_bytes": 11844,
+              "hash_prefix": "76a42440d9b53db4",
+              "in_subfolder": true
+            },
+            {
+              "name": "7-2_77-314-25-П-ПОД.pdf.sig",
+              "ext": ".sig",
+              "size_bytes": 7035,
+              "hash_prefix": "ad80c7e5ce7994fe",
+              "in_subfolder": true
+            },
+            {
+              "name": "77-314-25-П-ПОС2.pdf.sig",
+              "ext": ".sig",
+              "size_bytes": 7128,
+              "hash_prefix": "a27aa07e893d592b",
+              "in_subfolder": true
+            }
+          ]
+        },
+        {
+          "section_number": 8,
+          "sub_section": null,
+          "code": "ООС",
+          "name_normalized": "Мероприятия по охране окружающей среды",
+          "file_count": 4,
+          "pdf_count": 2,
+          "xml_count": 0,
+          "signature_files": 0,
+          "has_content": true,
+          "files_sample": [
+            {
+              "name": "8-2_77-314-25-П-ООС2_Дендрология.pdf",
+              "ext": ".pdf",
+              "size_bytes": 3624890,
+              "hash_prefix": "3483cab1c025e3a8",
+              "in_subfolder": false
+            },
+            {
+              "name": "8_77-314-25-П-ООС.pdf",
+              "ext": ".pdf",
+              "size_bytes": 29373667,
+              "hash_prefix": "63776092ecb18bff",
+              "in_subfolder": false
+            },
+            {
+              "name": "8-2_77-314-25-П-ООС2_Дендрология.pdf.sig",
+              "ext": ".sig",
+              "size_bytes": 13785,
+              "hash_prefix": "1cf9ba20b8a65809",
+              "in_subfolder": true
+            },
+            {
+              "name": "8_77-314-25-П-ООС.pdf.sig",
+              "ext": ".sig",
+              "size_bytes": 11844,
+              "hash_prefix": "2a7f1ba2c50f6d30",
+              "in_subfolder": true
+            }
+          ]
+        },
+        {
+          "section_number": 9,
+          "sub_section": null,
+          "code": "ПБ",
+          "name_normalized": "Мероприятия по обеспечению пожарной безопасности",
+          "file_count": 2,
+          "pdf_count": 1,
+          "xml_count": 0,
+          "signature_files": 0,
+          "has_content": true,
+          "files_sample": [
+            {
+              "name": "9_1-77-314-П-ПБ1.pdf",
+              "ext": ".pdf",
+              "size_bytes": 8253065,
+              "hash_prefix": "138453bc2a51aea8",
+              "in_subfolder": false
+            },
+            {
+              "name": "9_1-77-314-П-ПБ1.pdf.sig",
+              "ext": ".sig",
+              "size_bytes": 11843,
+              "hash_prefix": "c6fc7861602a966c",
+              "in_subfolder": true
+            }
+          ]
+        }
+      ],
+      "other_folders": [
+        "Заключение экспертизы",
+        "Нераспознанные документы по заявлению РНС",
+        "Приказ или иной документ, утверждающий проектную документацию со стороны застройщика"
+      ],
+      "empty_subsections": [
+        "Раздел 10 _Требования к обеспечению безопасной эксплуатации объектов капитального строительства_\\Подписи",
+        "Раздел 11 _Мероприятия по обеспечению доступа инвалидов к объекту капитального строительства_\\Подписи"
+      ],
+      "file_counts": {
+        "pdf": 20,
+        "xml": 1,
+        "pdf_sig": 0,
+        "jpg": 0,
+        "docx": 0,
+        "xls": 0,
+        "total_files": 40
+      },
+      "xml_parsed_count": 1
+    },
+    {
+      "project_name": "РНС_IH4970-13-0001-000_IH4970-13-0001-001_ЗЭ_77-2-1-3-031410-2026_ПД_2026-11-17",
+      "project_code": "RNS-IH4970-13-0001-000",
+      "project_type": "РНС",
+      "sections": [
+        {
+          "section_number": 1,
+          "sub_section": null,
+          "code": "ПЗ",
+          "name_normalized": "Пояснительная записка",
+          "file_count": 4,
+          "pdf_count": 1,
+          "xml_count": 1,
+          "signature_files": 0,
+          "has_content": true,
+          "files_sample": [
+            {
+              "name": "ЖС-122-2025-П-ПЗ.1.xml",
+              "ext": ".xml",
+              "size_bytes": 48972,
+              "hash_prefix": "3486fdf295b5917a",
+              "in_subfolder": false
+            },
+            {
+              "name": "ЖС-122-2025-П-ПЗ.2 .pdf",
+              "ext": ".pdf",
+              "size_bytes": 80232110,
+              "hash_prefix": "ff70a56300cb3020",
+              "in_subfolder": false
+            },
+            {
+              "name": "ЖС-122-2025-П-ПЗ.1.xml.sig",
+              "ext": ".sig",
+              "size_bytes": 56532,
+              "hash_prefix": "82a19868c53b1d51",
+              "in_subfolder": true
+            },
+            {
+              "name": "ЖС-122-2025-П-ПЗ.2 .pdf.sig",
+              "ext": ".sig",
+              "size_bytes": 80480628,
+              "hash_prefix": "8b150274c5684459",
+              "in_subfolder": true
+            }
+          ]
+        },
+        {
+          "section_number": 10,
+          "sub_section": null,
+          "code": "ТБЭ",
+          "name_normalized": "Требования к обеспечению безопасной эксплуатации",
+          "file_count": 1,
+          "pdf_count": 1,
+          "xml_count": 0,
+          "signature_files": 0,
+          "has_content": true,
+          "files_sample": [
+            {
+              "name": "ЖС-122-2025-П-ТБЭ.pdf",
+              "ext": ".pdf",
+              "size_bytes": 786234,
+              "hash_prefix": "6a87635a8b7ef913",
+              "in_subfolder": false
+            }
+          ]
+        },
+        {
+          "section_number": 2,
+          "sub_section": null,
+          "code": "ПЗУ",
+          "name_normalized": "Схема планировочной организации земельного участка",
+          "file_count": 2,
+          "pdf_count": 1,
+          "xml_count": 0,
+          "signature_files": 0,
+          "has_content": true,
+          "files_sample": [
+            {
+              "name": "ЖС-122-2025-П-ПЗУ.ТЧ _Изм.1_от 25.06.2026.pdf",
+              "ext": ".pdf",
+              "size_bytes": 3234446,
+              "hash_prefix": "8f1d5be862207c18",
+              "in_subfolder": false
+            },
+            {
+              "name": "ЖС-122-2025-П-ПЗУ.ТЧ _Изм.1_от 25.06.2026.pdf.sig",
+              "ext": ".sig",
+              "size_bytes": 3249799,
+              "hash_prefix": "b490ada968c783ac",
+              "in_subfolder": true
+            }
+          ]
+        },
+        {
+          "section_number": 3,
+          "sub_section": null,
+          "code": "АР",
+          "name_normalized": "Объемно-планировочные и архитектурные решения (АР)",
+          "file_count": 2,
+          "pdf_count": 1,
+          "xml_count": 0,
+          "signature_files": 0,
+          "has_content": true,
+          "files_sample": [
+            {
+              "name": "ЖС-122-2025-П-АР 24.06.2026.pdf",
+              "ext": ".pdf",
+              "size_bytes": 6925760,
+              "hash_prefix": "7667d063f5363d38",
+              "in_subfolder": false
+            },
+            {
+              "name": "ЖС-122-2025-П-АР 24.06.2026.pdf.sig",
+              "ext": ".sig",
+              "size_bytes": 6941101,
+              "hash_prefix": "4f2b315e049fd0ca",
+              "in_subfolder": true
+            }
+          ]
+        },
+        {
+          "section_number": 4,
+          "sub_section": null,
+          "code": "КР",
+          "name_normalized": "Конструктивные решения (КР)",
+          "file_count": 2,
+          "pdf_count": 1,
+          "xml_count": 0,
+          "signature_files": 0,
+          "has_content": true,
+          "files_sample": [
+            {
+              "name": "Орион ЖС-122-2025-П-КР Изм.1 30-06-2026.pdf",
+              "ext": ".pdf",
+              "size_bytes": 6541796,
+              "hash_prefix": "7f094300a27f4cb4",
+              "in_subfolder": false
+            },
+            {
+              "name": "Орион ЖС-122-2025-П-КР Изм.1 30-06-2026.pdf.sig",
+              "ext": ".sig",
+              "size_bytes": 6557129,
+              "hash_prefix": "5015ce2184d3e8b4",
+              "in_subfolder": true
+            }
+          ]
+        },
+        {
+          "section_number": 5,
+          "sub_section": null,
+          "code": "ИОС",
+          "name_normalized": "Сведения об инженерном оборудовании",
+          "file_count": 0,
+          "pdf_count": 0,
+          "xml_count": 0,
+          "signature_files": 0,
+          "has_content": false,
+          "files_sample": []
+        },
+        {
+          "section_number": 6,
+          "sub_section": null,
+          "code": "ТХ",
+          "name_normalized": "Технологические решения",
+          "file_count": 2,
+          "pdf_count": 1,
+          "xml_count": 0,
+          "signature_files": 0,
+          "has_content": true,
+          "files_sample": [
+            {
+              "name": "ЖС-122-2025-П-ТХ 05-06-2025-В3.pdf",
+              "ext": ".pdf",
+              "size_bytes": 3745810,
+              "hash_prefix": "83dc815d097578e8",
+              "in_subfolder": false
+            },
+            {
+              "name": "ЖС-122-2025-П-ТХ 05-06-2025-В3.pdf.sig",
+              "ext": ".sig",
+              "size_bytes": 3760955,
+              "hash_prefix": "bd19aa76a9fe9b06",
+              "in_subfolder": true
+            }
+          ]
+        },
+        {
+          "section_number": 7,
+          "sub_section": null,
+          "code": "ПОС/ПОД",
+          "name_normalized": "Проект организации строительства/демонтируемых объектов",
+          "file_count": 2,
+          "pdf_count": 1,
+          "xml_count": 0,
+          "signature_files": 0,
+          "has_content": true,
+          "files_sample": [
+            {
+              "name": "ЖС-122-2025-П-ПОС Изм.1 30.06.2026.pdf",
+              "ext": ".pdf",
+              "size_bytes": 2781679,
+              "hash_prefix": "33762a84fecd8cdd",
+              "in_subfolder": false
+            },
+            {
+              "name": "ЖС-122-2025-П-ПОС Изм.1 30.06.2026.pdf.sig",
+              "ext": ".sig",
+              "size_bytes": 2797032,
+              "hash_prefix": "5fc90f36c7449ccb",
+              "in_subfolder": true
+            }
+          ]
+        },
+        {
+          "section_number": 8,
+          "sub_section": null,
+          "code": "ООС",
+          "name_normalized": "Мероприятия по охране окружающей среды",
+          "file_count": 2,
+          "pdf_count": 1,
+          "xml_count": 0,
+          "signature_files": 0,
+          "has_content": true,
+          "files_sample": [
+            {
+              "name": "Раздел ЖС-122-2025-П-ООС.pdf.sig",
+              "ext": ".sig",
+              "size_bytes": 30162428,
+              "hash_prefix": "cafd43a0105ecd3b",
+              "in_subfolder": true
+            },
+            {
+              "name": "Раздел ЖС-122-2025-П-ООС.pdf",
+              "ext": ".pdf",
+              "size_bytes": 30150972,
+              "hash_prefix": "c9cccf39750a50f2",
+              "in_subfolder": false
+            }
+          ]
+        },
+        {
+          "section_number": 9,
+          "sub_section": null,
+          "code": "ПБ",
+          "name_normalized": "Мероприятия по обеспечению пожарной безопасности",
+          "file_count": 2,
+          "pdf_count": 1,
+          "xml_count": 0,
+          "signature_files": 0,
+          "has_content": true,
+          "files_sample": [
+            {
+              "name": "ЖС-122-2025-П-ПБ изм.29.06.26.pdf",
+              "ext": ".pdf",
+              "size_bytes": 4931799,
+              "hash_prefix": "af33cf3ab4287a67",
+              "in_subfolder": false
+            },
+            {
+              "name": "ЖС-122-2025-П-ПБ изм.29.06.26.pdf.sig",
+              "ext": ".sig",
+              "size_bytes": 4947152,
+              "hash_prefix": "d2b1e1d77af24c36",
+              "in_subfolder": true
+            }
+          ]
+        }
+      ],
+      "other_folders": [
+        "Заключение экспертизы",
+        "Нераспознанные документы по заявлению РНС",
+        "Приказ или иной документ, утверждающий проектную документацию со стороны застройщика"
+      ],
+      "empty_subsections": [
+        "Раздел 10 _Требования к обеспечению безопасной эксплуатации объектов капитального строительства_\\Подписи"
+      ],
+      "file_counts": {
+        "pdf": 9,
+        "xml": 1,
+        "pdf_sig": 0,
+        "jpg": 0,
+        "docx": 0,
+        "xls": 0,
+        "total_files": 19
+      },
+      "xml_parsed_count": 1
+    }
+  ]
+}

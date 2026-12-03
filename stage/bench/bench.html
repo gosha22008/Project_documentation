@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Бенч: пайплайн A (текущий) vs B (planlens)</title>
+<style>
+:root{--bg:#0f1216;--card:#171c22;--line:#2a313a;--tx:#d7dee6;--dim:#8b98a5;
+--a:#4da3ff;--b:#41d99e;--gt:#ffd166;--bad:#ff6b6b;--ok:#41d99e}
+*{box-sizing:border-box}
+body{margin:0;font:14px/1.45 "Segoe UI",sans-serif;background:var(--bg);color:var(--tx)}
+h1{font-size:18px;margin:12px 16px 4px}
+h2{font-size:13px;margin:0 0 8px;color:var(--dim);text-transform:uppercase;letter-spacing:.06em}
+.sub{color:var(--dim);font-size:12px;margin:0 16px 10px}
+.tabs{display:flex;gap:6px;padding:0 16px}
+.tab{padding:8px 14px;border:1px solid var(--line);border-radius:8px 8px 0 0;cursor:pointer;
+background:var(--card);opacity:.55;font-size:13px}
+.tab.on{opacity:1;border-bottom-color:var(--card);background:#1b2330}
+.tab .fn{color:var(--dim);font-size:11px;display:block}
+main{display:grid;grid-template-columns:minmax(340px,5fr) minmax(320px,4fr) minmax(320px,4fr);
+gap:10px;padding:0 16px 16px;align-items:start}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:8px}
+button{background:#20406b;border:1px solid #2e5a94;color:#dbe7ff;border-radius:7px;
+padding:7px 14px;cursor:pointer;font-size:13px}
+button.b{background:#173d31;border-color:#2a6b52;color:#d2f5e6}
+button:disabled{opacity:.4;cursor:default}
+button:active{transform:translateY(1px)}
+.mgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:8px 0}
+.m{background:#12171d;border:1px solid var(--line);border-radius:7px;padding:6px 8px}
+.m .v{font-size:16px;font-weight:600}
+.m .k{font-size:11px;color:var(--dim)}
+.m.hit .v{color:var(--gt)}
+.log{font:12px/1.5 Consolas,monospace;background:#0b0e12;border:1px solid var(--line);
+border-radius:7px;padding:7px;height:130px;overflow-y:auto;white-space:pre-wrap;color:var(--dim)}
+table{width:100%;border-collapse:collapse;font-size:12px}
+th,td{border:1px solid var(--line);padding:3px 6px;text-align:left;vertical-align:top}
+th{position:sticky;top:0;background:#1b2330;color:var(--dim)}
+.tblwrap{max-height:330px;overflow:auto;border:1px solid var(--line);border-radius:7px}
+tr.hl{background:#20304a}
+tr.gt td:first-child::before{content:"● ";color:var(--gt)}
+.dim{color:var(--dim)} .g{color:var(--ok)} .y{color:var(--gt)} .r{color:var(--bad)}
+#pagebox{position:relative;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:#000}
+#pageimg{width:100%;display:block;user-select:none}
+rectmark{position:absolute;border:2px solid var(--gt);box-shadow:0 0 0 1px #000,0 0 12px rgba(255,209,102,.5);
+pointer-events:none;z-index:3}
+.mark-b{border-color:var(--b);box-shadow:0 0 0 1px #000,0 0 10px rgba(65,217,158,.5)}
+.legend{display:flex;gap:12px;font-size:11px;color:var(--dim);margin-top:6px}
+.sw{display:inline-block;width:10px;height:10px;border:2px solid var(--gt);margin-right:4px}
+.sw.b{border-color:var(--b)}
+.gtsec{padding:0 16px 22px}
+.chip{display:inline-block;background:#12171d;border:1px solid var(--line);border-radius:20px;
+padding:2px 9px;font-size:11px;margin:2px;cursor:pointer}
+.chip.on{background:#20406b;border-color:#2e5a94}
+input[type=checkbox]{width:16px;height:16px;accent-color:var(--gt)}
+.extras{font:11px/1.5 Consolas,monospace;color:var(--dim);margin-top:6px;white-space:pre-wrap}
+.psrc{color:var(--dim);font-size:11px;max-width:340px;overflow:hidden;text-overflow:ellipsis;
+white-space:nowrap;display:inline-block;vertical-align:bottom}
+</style>
+</head>
+<body>
+<h1>Стенд A/B: извлечение ТЭП из PDF ПД</h1>
+<div class="sub">A — текущий пайплайн (PyMuPDF: get_text без координат + find_tables).
+B — planlens (read_document with_locations: строки с bbox + page_map + drawing_geometry).
+Общий парсер ТЭП; ground truth — <span class="y">gt.json</span> (правится внизу, «глазами» — ваш чекбокс).
+Рендер: плановая страница → координаты bbox → пиксели (DPI 96).</div>
+
+<div class="tabs" id="tabs"></div>
+<main>
+  <div class="card">
+    <h2>Документ (что сканируется)</h2>
+    <div class="row"><select id="pageSel" style="background:#12171d;color:var(--tx);border:1px solid var(--line);border-radius:6px;padding:4px"></select>
+      <span class="dim" id="pageMeta"></span></div>
+    <div id="pagebox"><img id="pageimg" alt="страница">
+      <div id="marks"></div></div>
+    <div class="legend"><span><span class="sw"></span>GT (ручная выжимка)</span>
+      <span><span class="sw b"></span>нашёл конвейер (клик по ТЭП)</span></div>
+  </div>
+  <div class="card" id="colA">
+    <h2 style="color:var(--a)">A · текущий пайплайн</h2>
+    <div class="row"><button onclick="run('A')">▶ Запустить A</button>
+      <button onclick="run('A','B')">▶ A и B параллельно</button></div>
+    <div class="mgrid" id="mA"></div>
+    <div class="log" id="logA"></div>
+    <div class="tblwrap"><table id="tA"></table></div>
+  </div>
+  <div class="card" id="colB">
+    <h2 style="color:var(--b)">B · planlens</h2>
+    <div class="row"><button class="b" onclick="run('B')">▶ Запустить B</button></div>
+    <div class="mgrid" id="mB"></div>
+    <div class="extras" id="xB"></div>
+    <div class="log" id="logB"></div>
+    <div class="tblwrap"><table id="tB"></table></div>
+  </div>
+</main>
+
+<div class="gtsec card">
+  <div class="row">
+    <h2>Ground truth — «мой глазами» (текущий документ)</h2>
+    <span class="dim" id="gtSum">—</span>
+    <button onclick="saveGt()">💾 Сохранить gt.json</button>
+  </div>
+  <div class="tblwrap" style="max-height:300px;max-width:none">
+  <table id="tg"></table></div>
+</div>
+
+<script>
+let DOCS={}, CUR='pz', GT=[], st={A:null,B:null};
+function $(id){return document.getElementById(id)}
+async function init(){
+  DOCS=await (await fetch('/docs')).json();
+  GT=await (await fetch('/gt.json')).json();
+  for(const [k,v] of Object.entries(DOCS)){
+    const t=document.createElement('div');
+    t.className='tab'; t.dataset.doc=k;
+    t.innerHTML=`${v.name}<span class="fn">${v.filename} · ${v.pages.length} стр. (вид.)</span>`;
+    t.onclick=()=>setDoc(k); $('tabs').appendChild(t);
+  }
+  setDoc(localStorage.getItem('bench.doc')||'pz');
+  if(!location.search.includes('noevents')){ const es=new EventSource('/events'); es.onmessage=onEv; }
+}
+function setDoc(k){
+  CUR=k; localStorage.setItem('bench.doc',k);
+  document.querySelectorAll('.tab').forEach(t=>t.classList.toggle('on',t.dataset.doc===k));
+  st={A:null,B:null};
+  $('logA').textContent=''; $('logB').textContent=''; $('mA').innerHTML=''; $('mB').innerHTML='';
+  $('tA').innerHTML=''; $('tB').innerHTML=''; $('xB').innerHTML='';
+  const sel=$('pageSel'); sel.innerHTML='';
+  DOCS[k].pages.forEach(p=>{const o=document.createElement('option');o.value=p;o.textContent='стр. '+(p+1);sel.appendChild(o)});
+  $('pageMeta').textContent='';
+  showPage(k, DOCS[k].pages[0], []);
+  renderGt();
+}
+$('pageSel').addEventListener('change',e=>{showPage(CUR,+e.target.value, curMarks)});
+
+let curMarks=[];
+const DPI=96;                                   // render_page дпи в server.py
+const PTS2PX=DPI/72;                            // PDF-точки → пиксели рендера
+function showPage(doc,page,marks){
+  $('pageimg').src=`/img/${doc}_${page}.png`;
+  $('pageMeta').textContent=`PDF-страница ${page+1}`;
+  $('marks').innerHTML='';
+  $('pageSel').value=page;
+  const img=$('pageimg');
+  img.onload=()=>{
+    $('pageMeta').textContent=`PDF-стр. ${page+1} · ${img.naturalWidth}×${img.naturalHeight}px`;
+    drawMarks(marks);
+  };
+}
+// bbox из planlens — PDF-точки (top-left, y down); пиксели = точки * (DPI/72) * (видимый/нативный)
+function drawMarks(marks){
+  $('marks').innerHTML='';
+  const img=$('pageimg'), iw=img.clientWidth;
+  if(!img.naturalWidth) return;
+  const s=PTS2PX*(iw/img.naturalWidth);
+  for(const m of marks){
+    if(m.page!==+$('pageSel').value) continue;
+    const c=m.cls==='mark-b' ? '#41d99e' : '#ffd166';
+    const d=document.createElement('div');
+    d.style.cssText=`position:absolute;left:${m.bbox[0]*s}px;top:${m.bbox[1]*s}px;width:${(m.bbox[2]-m.bbox[0])*s}px;height:${(m.bbox[3]-m.bbox[1])*s}px;border:2px solid ${c};box-shadow:0 0 0 1px #000;`;
+    d.title=(m.label||'').slice(0,120);
+    $('marks').appendChild(d);
+  }
+}
+// ---------- events ----------
+function onEv(e){
+  const m=JSON.parse(e.data);
+  const src=m.src, doc=m.doc;
+  if(!st[src]) st[src]={doc,log:[],teps:[],m:{},extra:{}};
+  if(doc!==CUR){ return; }
+  const L=st[src].log;
+  const sec=`[${(m.t-(st[src].t0||m.t)).toFixed(1)}s]`;
+  const line=`${sec} ${m.stage} ${JSON.stringify(Object.fromEntries(Object.entries(m).filter(([k])=>!['t','src','stage','tepp','rows','quantities','extra'].includes(k))))}`;
+  const el=$('log'+src); el.textContent+= (el.textContent? '\n':'')+line; el.scrollTop=el.scrollHeight;
+  if(m.stage==='start') st[src].t0=m.t;
+  if(m.stage==='open'){ $('pageMeta').textContent='открытие файла…'; }
+  if(m.stage==='opened') st[src].m.n_pages=m.n_pages;
+  if(m.stage==='page' && m.page!=null){
+    // реальное время: переключаемся на страницу, которую сканируют
+    if(+$('pageSel').value!==m.page){ showPage(CUR,m.page,[]); $('pageMeta').textContent='…сканирует PDF-стр. '+(m.page+1); }
+  }
+  if(m.stage==='result'){
+    Object.assign(st[src].m, m);
+    st[src].teps=m.tepp||[];
+    renderMetrics(src); renderTepTable(src); renderGt();
+    if(m.tepp?.length && m.tepp.some(t=>t.gt)) { /* подсветка GT-хитов на своих страницах */ }
+    if(src==='B'&&m.extra) $('xB').textContent='planlens extras:\n'+Object.entries(m.extra).map(([k,v])=>` ${k}: ${JSON.stringify(v)}`).join('\n');
+  }
+  if(m.stage==='page_map') st[src].pageMap=m.rows;
+  if(m.stage==='find_quantities') st[src].fq=m;
+}
+function renderMetrics(src){
+  const m=st[src].m||{};
+  const cell=(k,v,cls='')=>`<div class="m ${cls}"><div class="v">${v??'—'}</div><div class="k">${k}</div></div>`;
+  $('m'+src).innerHTML=
+    cell('время', m.sec!=null? m.sec+' s':'…')+
+    cell('страниц', m.n_pages)+
+    (src==='A'? cell('строк текста', m.n_lines)+cell('таблиц (find_tables)', m.n_tables)
+              : cell('строк c bbox', m.n_boxes))+
+    cell('ТЭП извлечено', m.n_tep)+
+    cell('GT-хитов', m.gt_hits!=null? m.gt_hits+' / '+gtOf(CUR).length : '—','hit')+
+    cell('precision', m.precision!=null? (m.precision*100).toFixed(0)+'%':'—')+
+    cell('recall', m.recall!=null? (m.recall*100).toFixed(0)+'%':'—');
+}
+function renderTepTable(src){
+  const rows=st[src].teps||[];
+  $('t'+src).innerHTML='<tr><th>#</th><th>наименование</th><th>значение</th><th>ед.</th><th>стр.</th><th>источник (стр.→)</th></tr>'+
+   rows.map((t,i)=>`<tr class="${t.gt?'gt':''}" onclick="jump('${src}',${i})" ondblclick="showGtMarks('${src}')">
+    <td>${i}</td><td>${esc(t.name)}</td><td>${esc(t.value)}</td><td>${esc(t.unit)}</td>
+    <td>${t.page+1}</td>
+    <td><span class="psrc" title="${esc(t.line||'')}">${esc((t.line||'').slice(20,80))}</span></td></tr>`).join('');
+}
+function esc(s){return (s||'').replace(/[<>&"]/g,c=>({'<':'&lt;','>':'&gt;','&':'&amp;','"':'&quot;'}[c]))}
+async function jump(src,i){
+  const t=st[src].teps[i]; if(!t) return;
+  if(t.page!=null && !DOCS[CUR].pages.includes(t.page)) return;
+  $('pageSel').value=t.page;
+  showPage(CUR,t.page, t.bbox? [{...t,cls:'mark-b',label:'B: '+t.name}] : curMarks);
+  if(!t.bbox) curMarks=[];
+}
+function showGtMarks(src){ showPage(CUR,+$('pageSel').value, gtMarksFor(src)); }
+function gtMarksFor(src){
+  return (st[src]?.teps||[]).filter(t=>t.gt&&t.bbox).map(t=>({...t,cls:'mark-b',label:'GT: '+t.name}));
+}
+// ---------- GT table ----------
+function gtOf(doc){return GT.filter(g=>g.doc===doc)}
+function renderGt(){
+  const gts=gtOf(CUR);
+  $('tg').innerHTML='<tr><th>√ (глазами)</th><th>ТЭП (GT)</th><th>значение</th><th>ед.</th><th>PDF-стр.</th><th>A: откуда</th><th>B: откуда</th><th>прим.</th></tr>'+
+   gts.map((g,i)=>{
+     const a=hitOf('A',g), b=hitOf('B',g);
+     return `<tr class="${g.ok?'gt':''}">
+      <td><input type="checkbox" ${g.ok?'checked':''} onchange="GT[${gi(g)}].ok=this.checked; saveGt()" title="проверено глазами"></td>
+      <td onclick="showGtPage(${i})" style="cursor:pointer">${esc(g.name)}</td>
+      <td>${g.value}</td><td>${esc(g.unit)}</td><td>${g.page+1}</td>
+      <td>${srcCell('A',a)}</td><td>${srcCell('B',b)}</td>
+      <td><input style="width:100%;background:#12171d;color:var(--tx);border:1px solid var(--line);border-radius:4px;padding:2px" value="${esc(g.note||'')}" onchange="GT[${gi(g)}].note=this.value; saveGt()"></td></tr>`;
+   }).join('');
+  const v=gts.filter(g=>g.ok).length;
+  $('gtSum').textContent=`проверено глазами: ${v}/${gts.length}`;
+}
+function gi(g){return GT.indexOf(g)}
+function hitOf(src,g){
+  const t=(st[src]?.teps||[]).find(t=>t.page===g.page && Math.abs(t.val-parseFloat(g.value))<0.011);
+  return t;
+}
+function srcCell(src,t){
+  if(!t) return st[src]&&st[src].m.n_tep!=null? '<span class="r">нет</span>':'<span class="dim">…</span>';
+  const loc=t.bbox? `bbox [${t.bbox.map(x=>Math.round(x))}]`:'';
+  return `<span class="g">стр.${t.page+1}</span> ${loc? '<span class="dim">'+loc+'</span>':''}
+   <span class="psrc" title="${esc(t.line)}">${esc((t.line||'').slice(0,40))}</span>`;
+}
+function showGtPage(i){
+  const g=gtOf(CUR)[i]; if(!g) return;
+  $('pageSel').value=g.page;
+  const marks=[];
+  if(st.B?.teps){ const b=hitOf('B',g); if(b?.bbox) marks.push({...b,cls:'mark-b',label:'B: '+b.name}); }
+  showPage(CUR,g.page, marks);
+}
+function saveGt(){
+  fetch('/gt.json',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(GT)})
+   .then(r=>r.json()).then(()=>console.log('gt saved'));
+}
+function run(...srcs){
+  for(const s of srcs) fetch('/run',{method:'POST',headers:{'Content-Type':'application/json'},
+    body:JSON.stringify({doc:CUR,src:s})}).then(r=>r.json().then(()=>{$('log'+s).textContent='старт…'}));
+}
+init();
+setInterval(()=>{ /* перерисовка меток при ресайзе */ drawMarks(curMarks); },800);
+window.addEventListener('resize',()=>drawMarks(curMarks));
+</script>
+</body>
+</html>

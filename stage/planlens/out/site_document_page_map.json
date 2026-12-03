@@ -1,0 +1,262 @@
+{
+ "handle": "doc_f41bf93301",
+ "rows": [
+  {
+   "page": 0,
+   "kind": "text",
+   "segment": 0,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "ГРАДОСТРОИТЕЛЬНЫЙ ПЛАН ЗЕМЕЛЬНОГО УЧАСТКА",
+   "words": 237,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 1,
+   "kind": "text",
+   "segment": 1,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Информация о границах зоны планируемого размещения объекта капитального",
+   "words": 221,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 2,
+   "kind": "text",
+   "segment": 1,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Земельный участок расположен в территориальной зоне, для которой установлен",
+   "words": 156,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 3,
+   "kind": "text",
+   "segment": 1,
+   "size_in": [
+    11.7,
+    8.3
+   ],
+   "rotation": 0,
+   "heading": "2.3. Предельные (минимальные и (или) максимальные) размеры земельного участка и предельные параме...",
+   "words": 382,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 4,
+   "kind": "text",
+   "segment": 1,
+   "size_in": [
+    11.7,
+    8.3
+   ],
+   "rotation": 0,
+   "heading": "2.5. Предельные параметры разрешенного строительства, реконструкции объекта капительного строител...",
+   "words": 302,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 5,
+   "kind": "mixed",
+   "segment": 1,
+   "size_in": [
+    11.7,
+    8.3
+   ],
+   "rotation": 0,
+   "heading": "биологического воздействия на атмосферный воздух за контуром объекта и представить в Федеральную ...",
+   "words": 33,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 6,
+   "kind": "text",
+   "segment": 2,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "3. Информация о расположенных в границах земельного участка объектах капитального",
+   "words": 397,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 7,
+   "kind": "text",
+   "segment": 3,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Земельный участок полностью расположен в границах зоны регулирования застройки в",
+   "words": 436,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 8,
+   "kind": "text",
+   "segment": 4,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "объектами культурного наследия, включенными в единый государственный реестр объектов",
+   "words": 450,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 9,
+   "kind": "text",
+   "segment": 5,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "не обеспеченных сооружениями и (или) методами инженерной защиты территорий и объектов от",
+   "words": 523,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 10,
+   "kind": "text",
+   "segment": 6,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "инфильтрационных, поливомоечных и дренажных вод), обеспечивающие их очистку исходя из",
+   "words": 524,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 11,
+   "kind": "text",
+   "segment": 7,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "подключения в электрических сетях (указанное требование не распространяется на работников,",
+   "words": 504,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 12,
+   "kind": "text",
+   "segment": 8,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "7. Информация о границах публичных сервитутов",
+   "words": 235,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 13,
+   "kind": "text",
+   "segment": 9,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "11. Информация о красных линиях:",
+   "words": 279,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 14,
+   "kind": "form",
+   "segment": 10,
+   "size_in": [
+    16.5,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Примечание:",
+   "words": 62,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 15,
+   "kind": "form",
+   "segment": 10,
+   "size_in": [
+    16.5,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "ДОКУМЕНТ ПОДПИСАН",
+   "words": 16,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 16,
+   "kind": "form",
+   "segment": 10,
+   "size_in": [
+    16.5,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "ДОКУМЕНТ ПОДПИСАН",
+   "words": 16,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 17,
+   "kind": "form",
+   "segment": 11,
+   "size_in": [
+    16.5,
+    11.7
+   ],
+   "rotation": 0,
+   "words": 0,
+   "scale": "georeferenced [viewport]",
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  }
+ ],
+ "look": "pages marked look are drawings, scans, figures, forms or pages 11 x 17 in or larger: view them — to view it: render_page(handle, page) for a page, render_region(handle, page, bbox) for a spot; then look at the image"
+}

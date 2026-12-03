@@ -1,0 +1,14 @@
+{
+ "handle": "doc_4dab3dc359",
+ "sheets": [
+  {
+   "image_path": "C:\\Users\\egoshinyd\\Desktop\\Проектаня документация\\stage\\planlens\\out\\doc_4dab3dc359_thumbs_0-27.png",
+   "pages": "0-27",
+   "n_pages": 28,
+   "width_px": 610,
+   "height_px": 1158
+  }
+ ],
+ "legend": "each thumbnail is labelled 'pg <page> | PDF <pdf_page> <kind>': pg is the page counted from 0 (the tools' page), PDF is the page counted from 1 as a PDF viewer shows it (the tools' pdf_page); a name in brackets after it is the PDF's own page label; a red frame means the page carries review markups",
+ "note": "reading order is left to right, top to bottom; open the image file at image_path and look at it"
+}

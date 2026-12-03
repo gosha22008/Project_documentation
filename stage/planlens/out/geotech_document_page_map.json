@@ -1,0 +1,594 @@
+{
+ "handle": "doc_88235fe247",
+ "rows": [
+  {
+   "page": 0,
+   "label": "1",
+   "kind": "text",
+   "segment": 0,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "УТВЕРЖДАЮ",
+   "words": 240,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 1,
+   "label": "2",
+   "kind": "text",
+   "segment": 1,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Содержание",
+   "words": 298,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 2,
+   "label": "3",
+   "kind": "text",
+   "segment": 2,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "з) перечень используемых терминов и определений, перечень сокращений и обо-",
+   "words": 120,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 3,
+   "label": "4",
+   "kind": "text",
+   "segment": 3,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Введение",
+   "words": 230,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 4,
+   "label": "5",
+   "kind": "text",
+   "segment": 4,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "- Инженерно-геодезические изыскания 3/7787-24-ИГДИ",
+   "words": 243,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 5,
+   "label": "6",
+   "kind": "text",
+   "segment": 5,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Возможность опасных природных процессов и явлений и техногенных воз-",
+   "words": 326,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 6,
+   "label": "7",
+   "kind": "text",
+   "segment": 6,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Подземная автостоянка предназначена для хранения автомобилей с бензино-",
+   "words": 393,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 7,
+   "label": "8",
+   "kind": "text",
+   "segment": 7,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "заполнения в качестве светопрозрачной ограждающей конструкции со стороны",
+   "words": 293,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 8,
+   "label": "9",
+   "kind": "text",
+   "segment": 8,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "ПРОФ плотностью 40-50 кг/м3 с дюбельным креплением (или аналог) - 120 мм",
+   "words": 233,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 9,
+   "label": "10",
+   "kind": "text",
+   "segment": 9,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "щиты, нагрузки инженерных систем здания, светильники наружного освещения",
+   "words": 313,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 10,
+   "label": "11",
+   "kind": "text",
+   "segment": 10,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "водомерного узла выполнена в разделе «Наружные сети водоснабжения»).",
+   "words": 358,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 11,
+   "label": "12",
+   "kind": "text",
+   "segment": 11,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "В верхних точках систем водоснабжения предусмотрена установка автома-",
+   "words": 302,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 12,
+   "label": "13",
+   "kind": "text",
+   "segment": 12,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "батывании в помещении пожарного поста объекта, которые устанавливаются в",
+   "words": 297,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 13,
+   "label": "14",
+   "kind": "text",
+   "segment": 13,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "системы, с выводом сигнала «ЗАКРЫТО» - «ОТКРЫТО» в помещение слабо-",
+   "words": 295,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 14,
+   "label": "15",
+   "kind": "text",
+   "segment": 14,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "женной под потолком во внутриплощадочную сеть бытовой канализации.",
+   "words": 361,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 15,
+   "label": "16",
+   "kind": "text",
+   "segment": 15,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "предусмотрены трапы с электрообогревом. Внутренний водосток предусмотрен",
+   "words": 323,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 16,
+   "label": "17",
+   "kind": "text",
+   "segment": 16,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Для крепления трубопроводов к строительным конструкциям применены",
+   "words": 291,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 17,
+   "label": "18",
+   "kind": "text",
+   "segment": 17,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "На обратной подводке к отопительным приборам предусмотрена установка",
+   "words": 300,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 18,
+   "label": "19",
+   "kind": "text",
+   "segment": 18,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "стема водяного отопления. Прокладка магистральных трубопроводов преду-",
+   "words": 309,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 19,
+   "label": "20",
+   "kind": "text",
+   "segment": 19,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "духа",
+   "words": 249,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 20,
+   "label": "21",
+   "kind": "text",
+   "segment": 20,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "из оцинкованной стали согласно ГОСТ 14918-2020 плотными класса герметич-",
+   "words": 277,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 21,
+   "label": "22",
+   "kind": "text",
+   "segment": 21,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "крываются виброизолирующим материалом;",
+   "words": 274,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 22,
+   "label": "23",
+   "kind": "text",
+   "segment": 22,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Вытяжка из ПУИ, осуществляется вытяжными вентиляторами, устанавлива-",
+   "words": 255,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 23,
+   "label": "24",
+   "kind": "text",
+   "segment": 23,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "зональных систем. Внешние блоки фирмы «Mitsubishi» устанавливаются За-",
+   "words": 318,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 24,
+   "label": "25",
+   "kind": "text",
+   "segment": 24,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "тацией фирмы производителя.",
+   "words": 266,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 25,
+   "label": "26",
+   "kind": "text",
+   "segment": 25,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "ющие работоспособность транспортирования газовоздушной среды с температу-",
+   "words": 323,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 26,
+   "label": "27",
+   "kind": "text",
+   "segment": 26,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "циркуляционном контуре 1 раб.,1 рез. с автоматическим включением) с вынос-",
+   "words": 320,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 27,
+   "label": "28",
+   "kind": "text",
+   "segment": 27,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "нажный приямок.",
+   "words": 299,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 28,
+   "label": "29",
+   "kind": "text",
+   "segment": 28,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "ческое включение через определенный промежуток времени.",
+   "words": 263,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 29,
+   "label": "30",
+   "kind": "text",
+   "segment": 29,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Общее количество – 11, из них:",
+   "words": 271,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 30,
+   "label": "31",
+   "kind": "text",
+   "segment": 30,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Лифтовое оборудование должно иметь все необходимые сертификаты соот-",
+   "words": 261,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 31,
+   "label": "32",
+   "kind": "text",
+   "segment": 31,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Правительства Российской Федерации от 31.08.2023 № 1417.",
+   "words": 278,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 32,
+   "label": "33",
+   "kind": "text",
+   "segment": 32,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "СП 1.13130.2020 Системы противопожарной защиты. Эвакуацион-",
+   "words": 279,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 33,
+   "label": "34",
+   "kind": "text",
+   "segment": 33,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "роприятий, содержащихся в этой проектной документации, требованиям, уста-",
+   "words": 286,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 34,
+   "label": "35",
+   "kind": "text",
+   "segment": 34,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Соответствие архитектурных, функционально-технологических, конструк-",
+   "words": 271,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 35,
+   "label": "36",
+   "kind": "text",
+   "segment": 35,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Высота подъема платформы – 7.990м",
+   "words": 329,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 36,
+   "label": "37",
+   "kind": "text",
+   "segment": 36,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "в открытой части здания.",
+   "words": 233,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 37,
+   "label": "38",
+   "kind": "figure",
+   "segment": 37,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Приложение А",
+   "words": 5,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 38,
+   "label": "39",
+   "kind": "scanned",
+   "segment": 38,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Приложение Б",
+   "words": 3,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "needs_ocr": true,
+   "look": true
+  }
+ ],
+ "look": "pages marked look are drawings, scans, figures, forms or pages 11 x 17 in or larger: view them — to view it: render_page(handle, page) for a page, render_region(handle, page, bbox) for a spot; then look at the image"
+}

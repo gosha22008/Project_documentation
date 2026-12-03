@@ -1,0 +1,34 @@
+{
+  "version": "1.0-final",
+  "timestamp": "2026-11-17 13:34 UTC",
+  "api_models_used": {
+    "chat_model": "qwen3.6:35b",
+    "embedding_model": "bge-m3:latest",
+    "model_list": [
+      "gk-npa-review:14b-v2",
+      "gk-function-review:14b-v1",
+      "bge-m3:latest",
+      "hf.co/ai-sage/GigaChat3.1-10B-A1.8B-GGUF:Q4_K_M",
+      "qwen3.6:35b",
+      "qwen2.5vl:32b",
+      "qwen2.5:72b-instruct-q4_K_M",
+      "qwen2.5:14b-instruct-q4_K_M"
+    ]
+  },
+  "embedding_model": "bge-m3 (1024d)",
+  "projects_processed": 0,
+  "db_payload": [
+    {
+      "project_code": "RNS-HH8851-10-0001-000",
+      "project_name": "РНС_HH8851-10-0001-000_HH8851-10-0001-001_ЗЭ_77-2-1-2-039051-2026_ПД_2026-11-17",
+      "sections": [],
+      "total_files_scanned": 0
+    },
+    {
+      "project_code": "RNS-IH4970-13-0001-000",
+      "project_name": "РНС_IH4970-13-0001-000_IH4970-13-0001-001_ЗЭ_77-2-1-3-031410-2026_ПД_2026-11-17",
+      "sections": [],
+      "total_files_scanned": 0
+    }
+  ]
+}

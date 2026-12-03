@@ -1,0 +1,27 @@
+{
+ "handle": "doc_88235fe247",
+ "n_mentions": 18,
+ "quantities": [
+  "p5 10 % [percent] \"10%\" @ 72,280,565,296 (p5.t14)",
+  "p5 5 % [percent] \"5%\" @ 72,280,565,296 (p5.t14)",
+  "p5 1 % [percent] \"1%\" @ 72,299,271,314 (p5.t15)",
+  "p7 25 % [percent] \"25%\" @ 72,299,561,314 (p7.t15)",
+  "p14 45 deg [angle] \"45°\" @ 72,132,562,148 (p14.t6)",
+  "p17 40 % [percent] \"40%\" @ 72,114,496,129 (p17.t5)",
+  "p17 40 % [percent] \"40%\" @ 72,706,373,722 (p17.t37)",
+  "p19 100 % [percent] \"100%\" @ 72,706,520,722 (p19.t41)",
+  "p23 100 % [percent] \"100%\" @ 72,299,537,314 (p23.t15)",
+  "p25 400 deg [angle] \"400 °\" @ 72,58,561,74 (p25.t2)",
+  "p25 400 deg [angle] \"400 °\" @ 72,58,561,74 (p25.t2)",
+  "p25 100 % [percent] \"100%\" @ 72,799,565,814 (p25.t41)",
+  "p26 15 % [percent] \"15%\" @ 72,114,465,129 (p26.t5)",
+  "p26 10 % [percent] \"10%\" @ 72,114,465,129 (p26.t5)",
+  "p26 40 % [percent] \"40%\" @ 72,280,266,296 (p26.t14)",
+  "p27 15 % [percent] \"15%\" @ 72,151,465,166 (p27.t7)",
+  "p27 10 % [percent] \"10%\" @ 72,151,465,166 (p27.t7)",
+  "p34 35 % [percent] \"35%\" @ 72,721,419,736 (p34.t10)"
+ ],
+ "note": "each row is: page, value (and 'to' value for a range), kind, qualifier, the raw wording, and where it is; units are as the page wrote them and nothing was converted",
+ "pages_not_searchable_as_text": "37-38",
+ "look": "the pages listed are scans, figures or drawing sheets: the numbers printed on them are ink, not text, so a value missing here may still be on one of them — to view it: render_page(handle, page) for a page, render_region(handle, page, bbox) for a spot; then look at the image"
+}

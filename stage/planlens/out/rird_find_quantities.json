@@ -1,0 +1,30 @@
+{
+ "handle": "doc_1a4d07ccbf",
+ "n_mentions": 21,
+ "quantities": [
+  "p13 25 deg [angle] \"25 °\" @ 254,447,380,459 (p13.t43)",
+  "p13 30 deg [angle] \"30 °\" @ 256,498,377,510 (p13.t49)",
+  "p13 0 deg [angle] \"0 °\" @ 256,536,385,548 (p13.t53)",
+  "p13 2 deg [angle] plus_minus \"2 °\" @ 242,746,421,758 (p13.t68)",
+  "p18 50 % [percent] \"50%\" @ 225,225,350,237 (p18.t14)",
+  "p18 100 % [percent] \"100%\" @ 225,238,459,250 (p18.t15)",
+  "p18 16 deg [angle] \"16°\" @ 225,250,530,263 (p18.t16)",
+  "p27 20 % [percent] \"20%\" @ 225,125,408,137 (p27.t6)",
+  "p31 40 % [percent] \"40%\" @ 225,185,554,198 (p31.t12)",
+  "p39 3.1 in [length] \"3.1 \"\" @ 50,750,556,766 (p39.t61)",
+  "p39 3.2 in [length] \"3.2 \"\" @ 50,750,556,766 (p39.t61)",
+  "p43 222 in [length] \"222 \"\" @ 43,430,792,446 (p43.t128)",
+  "p43 1.12 to 3 in [length] \"1.1200-03 \"\" @ 43,499,795,515 (p43.t133)",
+  "p46 545 in [length] \"545 \"\" @ 50,62,556,79 (p46.t1)",
+  "p46 545 in [length] \"545 \"\" @ 50,234,556,264 (p46.t17,p46.t18)",
+  "p46 405 in [length] \"405 \"\" @ 50,516,556,532 (p46.t42)",
+  "p47 1068 in [length] \"1068 \"\" @ 50,206,556,223 (p47.t11)",
+  "p47 5.2018 in [length] \"05.2018 \"\" @ 50,640,556,656 (p47.t52)",
+  "p48 2395 in [length] \"2395-1 \"\" @ 50,565,556,581 (p48.t41)",
+  "p51 18 in [length] \"18 \"\" @ 55,711,480,727 (p51.t46)",
+  "p51 1.02 to 2 in [length] \"1.02-02\"\" @ 55,758,97,774 (p51.t49)"
+ ],
+ "note": "each row is: page, value (and 'to' value for a range), kind, qualifier, the raw wording, and where it is; units are as the page wrote them and nothing was converted",
+ "pages_not_searchable_as_text": "2,53-56",
+ "look": "the pages listed are scans, figures or drawing sheets: the numbers printed on them are ink, not text, so a value missing here may still be on one of them — to view it: render_page(handle, page) for a page, render_region(handle, page, bbox) for a spot; then look at the image"
+}

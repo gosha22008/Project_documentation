@@ -1,0 +1,36 @@
+{
+  "version": "1.0-final",
+  "completed_at": "2026-11-17T13:36:16.409262+00:00",
+  "api_models_used": {
+    "chat_model": "qwen3.6:35b",
+    "embedding_model": "bge-m3 (1024d)"
+  },
+  "db_ready_inserts": [
+    {
+      "project_code": "RNS-HH8851-10-0001-000",
+      "file_summary": "  Section ПЗ: 8 files (3 PDF, 1 XML);   Section ТБЭ: 1 files (1 PDF, 0 XML);   Section ОДИ: 1 files (1 PDF, 0 XML);   Section ПЗУ: 2 files (1 PDF, 0 XML);   Section АР: 4 files (2 PDF, 0 XML);   Section КР: 6 files (3 PDF, 0 XML);   Section ИОС: 0 files (0 PDF, 0 XML);   Section ТХ: 6 files (3 PDF, 0 XML);   Section ПОС/ПОД: 6 files (3 PDF, 0 XML);   Section ООС: 4 files (2 PDF, 0 XML);   Section ПБ: 2 files (1 PDF, 0 XML); ",
+      "empty_subsections": [
+        {
+          "section": "ИОС",
+          "note": "empty but should have content"
+        }
+      ],
+      "llm_description_sample": "",
+      "embedding_dimension": 1024,
+      "ready_for_rag_db": true
+    },
+    {
+      "project_code": "RNS-IH4970-13-0001-000",
+      "file_summary": "  Section ПЗ: 4 files (1 PDF, 1 XML);   Section ТБЭ: 1 files (1 PDF, 0 XML);   Section ПЗУ: 2 files (1 PDF, 0 XML);   Section АР: 2 files (1 PDF, 0 XML);   Section КР: 2 files (1 PDF, 0 XML);   Section ИОС: 0 files (0 PDF, 0 XML);   Section ТХ: 2 files (1 PDF, 0 XML);   Section ПОС/ПОД: 2 files (1 PDF, 0 XML);   Section ООС: 2 files (1 PDF, 0 XML);   Section ПБ: 2 files (1 PDF, 0 XML); ",
+      "empty_subsections": [
+        {
+          "section": "ИОС",
+          "note": "empty but should have content"
+        }
+      ],
+      "llm_description_sample": "",
+      "embedding_dimension": 1024,
+      "ready_for_rag_db": true
+    }
+  ]
+}

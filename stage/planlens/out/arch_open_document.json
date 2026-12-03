@@ -1,0 +1,489 @@
+{
+ "handle": "doc_4dab3dc359",
+ "source": "C:\\Users\\egoshinyd\\Desktop\\Проектаня документация\\Documents\\РНС_HH8851-10-0001-000_HH8851-10-0001-001_ЗЭ_77-2-1-2-039051-2026_ПД_2026-11-17\\Раздел 3 _Объемно-планировочные и архитектурные решения_\\3-1_77-314-25-П-АР.pdf",
+ "name": "3-1_77-314-25-П-АР.pdf",
+ "kind": "pdf",
+ "n_pages": 28,
+ "pages_by_kind": {
+  "mixed": "0-1",
+  "text": "2-12",
+  "form": "13-16",
+  "drawing_sheet": "17-27"
+ },
+ "pages_to_view": "13-27",
+ "coordinates": "PDF points, displayed page frame: top-left origin, y down; pages are 0-based",
+ "next": "document_structure for the constituent documents and their printed page numbers; document_page_map for per-page detail; search_document to find a topic; read_document to read pages; document_markups for the review record; render_page_thumbnails to see the whole document at a glance",
+ "pages_to_view_note": "these pages are drawings, scans, figures or forms, and every page 11 x 17 in or larger is among them whatever its text: a drawing's content is in its picture, so view them; read_document also returns whatever text layer a page has. pages_by_kind classes a page by its content, so a titled sheet can be classed text or mixed; a smaller page left off this list can still hold a drawing — to view it: render_page(handle, page) for a page, render_region(handle, page, bbox) for a spot; then look at the image",
+ "sheet_index": {
+  "n_sheets": 15,
+  "n_indexed": 0,
+  "pages_not_indexed": "13-27",
+  "sheets": [],
+  "more": "sheet_index for each sheet's revision, view marks and how its number was read"
+ },
+ "schedule_marks": {
+  "counts": {
+   "schedules": 0,
+   "rows": 0,
+   "rows_found": 0,
+   "no_row": 0,
+   "no_mark": 0,
+   "may_be_on_unread_sheet": 0,
+   "cannot_tell": 0
+  },
+  "note": "no schedule was found in the text of the 15 sheet(s) that could be read",
+  "more": "check_schedule_marks for every item with its box, and filters by status or pages"
+ },
+ "metadata": {
+  "producer": "iTextSharp™ 5.5.13.3 ©2000-2022 iText Group NV (AGPL-version)"
+ },
+ "segments": [
+  {
+   "id": 0,
+   "pages": "0-1",
+   "title": "ООО"
+  },
+  {
+   "id": 1,
+   "pages": "2",
+   "title": "Содержание Раздела 3 Объемно-планировочные и архитектурные решения."
+  },
+  {
+   "id": 2,
+   "pages": "3",
+   "title": "помещений от шума, вибрации и другого воздействия"
+  },
+  {
+   "id": 3,
+   "pages": "4",
+   "title": "Сорокин А.А. | 12.25 | Разработал | 1, на земельном участке с кадастровым номером | ООО «АВЕНЮ | Н.к"
+  },
+  {
+   "id": 4,
+   "pages": "5",
+   "title": "Раздел 3. Объемно-планировочные и архитектурные решения"
+  },
+  {
+   "id": 5,
+   "pages": "6-12",
+   "title": "Подземная часть здания состоит из двух этажей:"
+  },
+  {
+   "id": 6,
+   "pages": "13",
+   "title": "ООО | Разработал | Н.К. Осипова | 12.25 | Фасад в осях 13-1 | \"АВЕНЮ | Н. контр. | М.Н. Цыган | 12.2"
+  },
+  {
+   "id": 7,
+   "pages": "14",
+   "title": "ООО | Разработал | Н.К. Осипова | 12.25 | Фасад в осях 1-13 | \"АВЕНЮ | Н. контр. | М.Н. Цыган | 12.2"
+  },
+  {
+   "id": 8,
+   "pages": "15",
+   "title": "ООО | Разработал | Н.К. Осипова | 12.25 | Фасад в осях Е-А | \"АВЕНЮ | Н. контр. | М.Н. Цыган | 12.25"
+  },
+  {
+   "id": 9,
+   "pages": "16",
+   "title": "ООО | Разработал | Н.К. Осипова | 12.25 | Фасад в осях А-Е | \"АВЕНЮ | Н. контр. | М.Н. Цыган | 12.25"
+  },
+  {
+   "id": 10,
+   "pages": "17-27",
+   "title": "Drawing sheets"
+  }
+ ],
+ "toc": [
+  {
+   "level": 2,
+   "title": "01 - Фасад в осях 13-1",
+   "page": 0
+  },
+  {
+   "level": 2,
+   "title": "02 - Фасад в осях 1-13",
+   "page": 0
+  },
+  {
+   "level": 2,
+   "title": "03 - Фасад в осях Е-А",
+   "page": 0
+  },
+  {
+   "level": 2,
+   "title": "04 - Фасад в осях А-Е",
+   "page": 0
+  },
+  {
+   "level": 2,
+   "title": "05 - План этажа на отм. -7.990",
+   "page": 0
+  },
+  {
+   "level": 2,
+   "title": "06 - План этажа на отм. -4.080",
+   "page": 0
+  },
+  {
+   "level": 2,
+   "title": "07 - План этажа на отм. ±0.000",
+   "page": 0
+  },
+  {
+   "level": 2,
+   "title": "08 - План этажа на отм. +4.200, +7.950",
+   "page": 0
+  },
+  {
+   "level": 2,
+   "title": "09 - План этажа на отм. +11.700",
+   "page": 0
+  },
+  {
+   "level": 2,
+   "title": "10 - План этажа на отм. +15.450",
+   "page": 0
+  },
+  {
+   "level": 2,
+   "title": "11 - План кровли",
+   "page": 0
+  },
+  {
+   "level": 2,
+   "title": "12 - Разрез 1-1",
+   "page": 0
+  },
+  {
+   "level": 2,
+   "title": "13 - Разрез 2-2",
+   "page": 0
+  },
+  {
+   "level": 2,
+   "title": "14 - Разрез 3-3",
+   "page": 0
+  },
+  {
+   "level": 1,
+   "title": "77-314-25_AR_R24_ver1.3_2026-05-26.pdf",
+   "page": 0
+  },
+  {
+   "level": 2,
+   "title": "01 - Фасад в осях 13-1",
+   "page": 0
+  },
+  {
+   "level": 2,
+   "title": "02 - Фасад в осях 1-13",
+   "page": 0
+  },
+  {
+   "level": 2,
+   "title": "03 - Фасад в осях Е-А",
+   "page": 0
+  },
+  {
+   "level": 2,
+   "title": "04 - Фасад в осях А-Е",
+   "page": 0
+  },
+  {
+   "level": 2,
+   "title": "05 - План этажа на отм. -7.990",
+   "page": 0
+  },
+  {
+   "level": 2,
+   "title": "06 - План этажа на отм. -4.080",
+   "page": 0
+  },
+  {
+   "level": 2,
+   "title": "07 - План этажа на отм. ±0.000",
+   "page": 0
+  },
+  {
+   "level": 2,
+   "title": "08 - План этажа на отм. +4.200, +7.950",
+   "page": 0
+  },
+  {
+   "level": 2,
+   "title": "09 - План этажа на отм. +11.700",
+   "page": 0
+  },
+  {
+   "level": 2,
+   "title": "10 - План этажа на отм. +15.450",
+   "page": 0
+  },
+  {
+   "level": 2,
+   "title": "11 - План кровли",
+   "page": 0
+  },
+  {
+   "level": 2,
+   "title": "12 - Разрез 1-1",
+   "page": 0
+  },
+  {
+   "level": 2,
+   "title": "13 - Разрез 2-2",
+   "page": 0
+  },
+  {
+   "level": 2,
+   "title": "14 - Разрез 3-3",
+   "page": 0
+  },
+  {
+   "level": 2,
+   "title": "15 - Разрез 4-4",
+   "page": 0
+  },
+  {
+   "level": 1,
+   "title": "77-314-25_AR_R24_ver1.3_2026-06-09.pdf",
+   "page": 0
+  },
+  {
+   "level": 2,
+   "title": "01 - Фасад в осях 13-1",
+   "page": 0
+  },
+  {
+   "level": 2,
+   "title": "02 - Фасад в осях 1-13",
+   "page": 0
+  },
+  {
+   "level": 2,
+   "title": "03 - Фасад в осях Е-А",
+   "page": 0
+  },
+  {
+   "level": 2,
+   "title": "04 - Фасад в осях А-Е",
+   "page": 0
+  },
+  {
+   "level": 2,
+   "title": "05 - План этажа на отм. -7.990",
+   "page": 0
+  },
+  {
+   "level": 2,
+   "title": "06 - План этажа на отм. -4.080",
+   "page": 0
+  },
+  {
+   "level": 2,
+   "title": "07 - План этажа на отм. ±0.000",
+   "page": 0
+  },
+  {
+   "level": 2,
+   "title": "08 - План этажа на отм. +4.200, +7.950",
+   "page": 0
+  },
+  {
+   "level": 2,
+   "title": "09 - План этажа на отм. +11.700",
+   "page": 0
+  },
+  {
+   "level": 2,
+   "title": "10 - План этажа на отм. +15.450",
+   "page": 0
+  },
+  {
+   "level": 2,
+   "title": "11 - План кровли",
+   "page": 0
+  },
+  {
+   "level": 2,
+   "title": "12 - Разрез 1-1",
+   "page": 0
+  },
+  {
+   "level": 2,
+   "title": "13 - Разрез 2-2",
+   "page": 0
+  },
+  {
+   "level": 2,
+   "title": "14 - Разрез 3-3",
+   "page": 0
+  },
+  {
+   "level": 2,
+   "title": "15 - Разрез 4-4",
+   "page": 0
+  },
+  {
+   "level": 1,
+   "title": "77-314-25_AR_R24_ver1.3_2026-06-22.pdf",
+   "page": 0
+  },
+  {
+   "level": 2,
+   "title": "01 - Фасад в осях 13-1",
+   "page": 0
+  },
+  {
+   "level": 2,
+   "title": "02 - Фасад в осях 1-13",
+   "page": 0
+  },
+  {
+   "level": 2,
+   "title": "03 - Фасад в осях Е-А",
+   "page": 0
+  },
+  {
+   "level": 2,
+   "title": "04 - Фасад в осях А-Е",
+   "page": 0
+  },
+  {
+   "level": 2,
+   "title": "05 - План этажа на отм. -7.990",
+   "page": 0
+  },
+  {
+   "level": 2,
+   "title": "06 - План этажа на отм. -4.080",
+   "page": 0
+  },
+  {
+   "level": 2,
+   "title": "07 - План этажа на отм. ±0.000",
+   "page": 0
+  },
+  {
+   "level": 2,
+   "title": "08 - План этажа на отм. +4.200, +7.950",
+   "page": 0
+  },
+  {
+   "level": 2,
+   "title": "09 - План этажа на отм. +11.700",
+   "page": 0
+  },
+  {
+   "level": 2,
+   "title": "10 - План этажа на отм. +15.450",
+   "page": 0
+  },
+  {
+   "level": 2,
+   "title": "11 - План кровли",
+   "page": 0
+  },
+  {
+   "level": 2,
+   "title": "12 - Разрез 1-1",
+   "page": 0
+  },
+  {
+   "level": 2,
+   "title": "13 - Разрез 2-2",
+   "page": 0
+  },
+  {
+   "level": 2,
+   "title": "14 - Разрез 3-3",
+   "page": 0
+  },
+  {
+   "level": 2,
+   "title": "15 - Разрез 4-4",
+   "page": 0
+  },
+  {
+   "level": 1,
+   "title": "77-314-25_AR_R24_ver1.3_2026-06-25.pdf",
+   "page": 0
+  },
+  {
+   "level": 2,
+   "title": "01 - Фасад в осях 13-1",
+   "page": 13
+  },
+  {
+   "level": 2,
+   "title": "02 - Фасад в осях 1-13",
+   "page": 14
+  },
+  {
+   "level": 2,
+   "title": "03 - Фасад в осях Е-А",
+   "page": 15
+  },
+  {
+   "level": 2,
+   "title": "04 - Фасад в осях А-Е",
+   "page": 16
+  },
+  {
+   "level": 2,
+   "title": "05 - План этажа на отм. -7.990",
+   "page": 17
+  },
+  {
+   "level": 2,
+   "title": "06 - План этажа на отм. -4.080",
+   "page": 18
+  },
+  {
+   "level": 2,
+   "title": "07 - План этажа на отм. ±0.000",
+   "page": 19
+  },
+  {
+   "level": 2,
+   "title": "08 - План этажа на отм. +4.200, +7.950",
+   "page": 20
+  },
+  {
+   "level": 2,
+   "title": "09 - План этажа на отм. +11.700",
+   "page": 21
+  },
+  {
+   "level": 2,
+   "title": "10 - План этажа на отм. +15.450",
+   "page": 22
+  },
+  {
+   "level": 2,
+   "title": "11 - План кровли",
+   "page": 23
+  },
+  {
+   "level": 2,
+   "title": "12 - Разрез 1-1",
+   "page": 24
+  },
+  {
+   "level": 2,
+   "title": "13 - Разрез 2-2",
+   "page": 25
+  },
+  {
+   "level": 2,
+   "title": "14 - Разрез 3-3",
+   "page": 26
+  },
+  {
+   "level": 2,
+   "title": "15 - Разрез 4-4",
+   "page": 27
+  }
+ ]
+}

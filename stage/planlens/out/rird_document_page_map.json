@@ -1,0 +1,7367 @@
+{
+ "handle": "doc_1a4d07ccbf",
+ "rows": [
+  {
+   "page": 0,
+   "kind": "mixed",
+   "segment": 0,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Заказчик:",
+   "words": 51,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 1,
+   "kind": "mixed",
+   "segment": 0,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Заказчик:",
+   "words": 59,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 2,
+   "kind": "scanned",
+   "segment": 1,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 270,
+   "words": 0,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "needs_ocr": true,
+   "look": true
+  },
+  {
+   "page": 3,
+   "kind": "text",
+   "segment": 1,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Перечень основных",
+   "words": 344,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 4,
+   "kind": "text",
+   "segment": 1,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Перечень основных",
+   "words": 276,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 5,
+   "kind": "text",
+   "segment": 1,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Перечень основных",
+   "words": 245,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 6,
+   "kind": "text",
+   "segment": 1,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "В соответствии с Договором № АЖ-С/03.26 от «16» марта 2026 г.",
+   "words": 336,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 7,
+   "kind": "text",
+   "segment": 1,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Перечень основных",
+   "words": 270,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 8,
+   "kind": "text",
+   "segment": 1,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Перечень основных",
+   "words": 264,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 9,
+   "kind": "text",
+   "segment": 1,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Перечень основных",
+   "words": 300,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 10,
+   "kind": "text",
+   "segment": 1,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Перечень основных",
+   "words": 250,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 11,
+   "kind": "text",
+   "segment": 1,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Перечень основных",
+   "words": 310,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 12,
+   "kind": "text",
+   "segment": 1,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Максимальная грузоподъемность – более 2 600 кг",
+   "words": 216,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 13,
+   "kind": "text",
+   "segment": 1,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "оборудование преимущественно разместить в подземной части и на",
+   "words": 245,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 14,
+   "kind": "text",
+   "segment": 1,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Нормы воздухообмена квартир:",
+   "words": 305,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 15,
+   "kind": "text",
+   "segment": 1,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "• для отопления 80-60oС;",
+   "words": 304,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 16,
+   "kind": "text",
+   "segment": 1,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Заказчиком.",
+   "words": 334,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 17,
+   "kind": "text",
+   "segment": 1,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Акустические требова-",
+   "words": 326,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 18,
+   "kind": "text",
+   "segment": 1,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Места установки наружных блоков систем VRV/VRF – на технической",
+   "words": 309,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 19,
+   "kind": "text",
+   "segment": 1,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "• поддержание стабильного гидравлического режима в системах теп-",
+   "words": 307,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 20,
+   "kind": "text",
+   "segment": 1,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Предусмотреть погружной насос для перекачивания пропиленгликоля",
+   "words": 321,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 21,
+   "kind": "text",
+   "segment": 1,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "утвержденных",
+   "words": 267,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 22,
+   "kind": "text",
+   "segment": 1,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Схема уборки механизированной автостоянки уточняется в процессе",
+   "words": 301,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 23,
+   "kind": "text",
+   "segment": 1,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Предусмотреть заземление на контур заземления здания всех выпус-",
+   "words": 311,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 24,
+   "kind": "text",
+   "segment": 1,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "3. На вводах холодной воды квартир предусмотреть пожарный кран.",
+   "words": 329,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 25,
+   "kind": "text",
+   "segment": 1,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "от приборов учета сточных вод в канализационных контрольных",
+   "words": 306,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 26,
+   "kind": "text",
+   "segment": 1,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Перечень систем",
+   "words": 233,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 27,
+   "kind": "text",
+   "segment": 1,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "В распределительных ВРУ предусмотреть место для установки",
+   "words": 321,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 28,
+   "kind": "text",
+   "segment": 1,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Молниезащиту объекта выполнить в соответствии с требованиями РД",
+   "words": 280,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 29,
+   "kind": "text",
+   "segment": 1,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Перечень систем, разра-",
+   "words": 335,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 30,
+   "kind": "text",
+   "segment": 1,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Оборудование пожарной сигнализации должно обеспечивать:",
+   "words": 294,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 31,
+   "kind": "text",
+   "segment": 1,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "• система телеприёма.",
+   "words": 322,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 32,
+   "kind": "text",
+   "segment": 1,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "В помещениях дежурства персонала (помещение поста пожарной",
+   "words": 282,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 33,
+   "kind": "text",
+   "segment": 1,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Проектом разработать электронную пропускную систему контроля и",
+   "words": 319,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 34,
+   "kind": "text",
+   "segment": 1,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "регистрацию основных технологических параметров по каждому",
+   "words": 326,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 35,
+   "kind": "text",
+   "segment": 1,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "течение 24 часов после исчезновения электроэнергии в основной сети",
+   "words": 277,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 36,
+   "kind": "text",
+   "segment": 1,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "При отсутствии комплектной автоматики реализовать следующие",
+   "words": 284,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 37,
+   "kind": "text",
+   "segment": 1,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "между диспетчерским пунктом, лифтовой кабиной, первым посадоч-",
+   "words": 353,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 38,
+   "kind": "text",
+   "segment": 1,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "коммерческого учета",
+   "words": 153,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 39,
+   "kind": "text",
+   "segment": 2,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "ГРАДОСТРОИТЕЛЬНЫЙ ПЛАН ЗЕМЕЛЬНОГО УЧАСТКА",
+   "words": 237,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 40,
+   "kind": "text",
+   "segment": 3,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Информация о границах зоны планируемого размещения объекта капитального",
+   "words": 221,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 41,
+   "kind": "text",
+   "segment": 3,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Земельный участок расположен в территориальной зоне, для которой установлен",
+   "words": 156,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 42,
+   "kind": "text",
+   "segment": 3,
+   "size_in": [
+    11.7,
+    8.3
+   ],
+   "rotation": 0,
+   "heading": "2.3. Предельные (минимальные и (или) максимальные) размеры земельного участка и предельные параме...",
+   "words": 382,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 43,
+   "kind": "text",
+   "segment": 3,
+   "size_in": [
+    11.7,
+    8.3
+   ],
+   "rotation": 0,
+   "heading": "2.5. Предельные параметры разрешенного строительства, реконструкции объекта капительного строител...",
+   "words": 302,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 44,
+   "kind": "mixed",
+   "segment": 3,
+   "size_in": [
+    11.7,
+    8.3
+   ],
+   "rotation": 0,
+   "heading": "биологического воздействия на атмосферный воздух за контуром объекта и представить в Федеральную ...",
+   "words": 33,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 45,
+   "kind": "text",
+   "segment": 4,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "3. Информация о расположенных в границах земельного участка объектах капитального",
+   "words": 397,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 46,
+   "kind": "text",
+   "segment": 5,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Земельный участок полностью расположен в границах зоны регулирования застройки в",
+   "words": 436,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 47,
+   "kind": "text",
+   "segment": 6,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "объектами культурного наследия, включенными в единый государственный реестр объектов",
+   "words": 450,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 48,
+   "kind": "text",
+   "segment": 7,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "не обеспеченных сооружениями и (или) методами инженерной защиты территорий и объектов от",
+   "words": 523,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 49,
+   "kind": "text",
+   "segment": 8,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "инфильтрационных, поливомоечных и дренажных вод), обеспечивающие их очистку исходя из",
+   "words": 524,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 50,
+   "kind": "text",
+   "segment": 9,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "подключения в электрических сетях (указанное требование не распространяется на работников,",
+   "words": 504,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 51,
+   "kind": "text",
+   "segment": 10,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "7. Информация о границах публичных сервитутов",
+   "words": 235,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 52,
+   "kind": "text",
+   "segment": 11,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "11. Информация о красных линиях:",
+   "words": 279,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 53,
+   "kind": "form",
+   "segment": 12,
+   "size_in": [
+    16.5,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Примечание:",
+   "words": 62,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 54,
+   "kind": "form",
+   "segment": 12,
+   "size_in": [
+    16.5,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "ДОКУМЕНТ ПОДПИСАН",
+   "words": 16,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 55,
+   "kind": "form",
+   "segment": 12,
+   "size_in": [
+    16.5,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "ДОКУМЕНТ ПОДПИСАН",
+   "words": 16,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 56,
+   "kind": "form",
+   "segment": 13,
+   "size_in": [
+    16.5,
+    11.7
+   ],
+   "rotation": 0,
+   "words": 0,
+   "scale": "georeferenced [viewport]",
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 57,
+   "kind": "text",
+   "segment": 14,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "$!26A6CB-gdheai!",
+   "words": 365,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 58,
+   "kind": "text",
+   "segment": 15,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "- протяженность каждой КЛ в траншее с благоустройством – 0,010 км;",
+   "words": 411,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 59,
+   "kind": "text",
+   "segment": 15,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "монтаж осуществлять в соответствии с действующим законодательством, нормами и правилами",
+   "words": 220,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 60,
+   "kind": "text",
+   "segment": 16,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "\"МОСВОДОКАНАЛ\"",
+   "words": 232,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 61,
+   "kind": "text",
+   "segment": 16,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Исполнитель Стрионова Ю.С.",
+   "words": 251,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 62,
+   "kind": "figure",
+   "segment": 16,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "АО \"Мосводоканал\" Технические условия подключения (С 1 МАРТА 2022, ПП №",
+   "words": 19,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 63,
+   "kind": "text",
+   "segment": 16,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "\"МОСВОДОКАНАЛ\"",
+   "words": 239,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 64,
+   "kind": "text",
+   "segment": 16,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Исполнитель Стрионова Ю.С.",
+   "words": 229,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 65,
+   "kind": "figure",
+   "segment": 16,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "АО \"Мосводоканал\" Технические условия подключения (С 1 МАРТА 2022, ПП №",
+   "words": 19,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 66,
+   "kind": "text",
+   "segment": 17,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "ТЕХНИЧЕСКИЕ УСЛОВИЯ",
+   "words": 185,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 67,
+   "kind": "figure",
+   "segment": 18,
+   "size_in": [
+    11.7,
+    8.3
+   ],
+   "rotation": 0,
+   "heading": "3/2",
+   "words": 77,
+   "scale": "georeferenced [viewport]",
+   "layers": [
+    "egko2024_delPrjObj_771_подписи_зданий_4k - 2k",
+    "egko2024_delPrjObj_771_дороги_подписи_2к - 8k-2k",
+    "labels_ДД эксп - L1000",
+    "labels_ДД эксп - D1000",
+    "Other",
+    "Other 2"
+   ],
+   "n_markups": 1,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 68,
+   "kind": "scanned",
+   "segment": 19,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 270,
+   "words": 0,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "needs_ocr": true,
+   "look": true
+  },
+  {
+   "page": 69,
+   "kind": "scanned",
+   "segment": 19,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 270,
+   "words": 0,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "needs_ocr": true,
+   "look": true
+  },
+  {
+   "page": 70,
+   "kind": "scanned",
+   "segment": 19,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 270,
+   "words": 0,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "needs_ocr": true,
+   "look": true
+  },
+  {
+   "page": 71,
+   "kind": "scanned",
+   "segment": 19,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 270,
+   "words": 0,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "needs_ocr": true,
+   "look": true
+  },
+  {
+   "page": 72,
+   "kind": "scanned",
+   "segment": 19,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 270,
+   "words": 0,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "needs_ocr": true,
+   "look": true
+  },
+  {
+   "page": 73,
+   "kind": "text",
+   "segment": 20,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Единый Технический Центр",
+   "words": 515,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 74,
+   "kind": "text",
+   "segment": 21,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "1.14.",
+   "words": 536,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 75,
+   "kind": "text",
+   "segment": 22,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Антенну настроить на частоту 470 МГц, согласно паспорта на изделие. Для установки антенны допуска...",
+   "words": 575,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 76,
+   "kind": "text",
+   "segment": 23,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "ТРЕБОВАНИЯ К ПРОЕКТНОЙ ДОКУМЕНТАЦИИ",
+   "words": 544,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 77,
+   "kind": "text",
+   "segment": 24,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Руководитель ЕТЦ",
+   "words": 97,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 78,
+   "kind": "text",
+   "segment": 24,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Единый Технический Центр",
+   "words": 397,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "text_unreliable": true,
+   "unmapped_fraction": 0.11,
+   "needs_ocr": true
+  },
+  {
+   "page": 79,
+   "kind": "text",
+   "segment": 24,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Абонентская распределительная сеть (АРС).",
+   "words": 432,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 80,
+   "kind": "text",
+   "segment": 24,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "2) Лист «Ситуационный план (зона действия)» в масштабе М1:2000 с указанием прилегающих улиц и сущ...",
+   "words": 312,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 81,
+   "kind": "scanned",
+   "segment": 25,
+   "size_in": [
+    11.7,
+    8.3
+   ],
+   "rotation": 90,
+   "heading": "стр. 4",
+   "words": 2,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "needs_ocr": true,
+   "look": true
+  },
+  {
+   "page": 82,
+   "kind": "text",
+   "segment": 25,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Типовая форма технических условий подключения",
+   "words": 197,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 83,
+   "kind": "text",
+   "segment": 25,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "наружного воздуха минус 17 0С для ГЭС-1, РТС и КТС, работающих по графику 150/70°С,",
+   "words": 409,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 84,
+   "kind": "text",
+   "segment": 25,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "5. В ЦТП (ИТП) предусмотреть аварийную перемычку после головных задвижек,",
+   "words": 354,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 85,
+   "kind": "text",
+   "segment": 25,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "расширительные баки мембранного типа или установки автоматического",
+   "words": 411,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 86,
+   "kind": "text",
+   "segment": 25,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "документами.",
+   "words": 386,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 87,
+   "kind": "text",
+   "segment": 25,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Требования и рекомендации к расположению организации учета тепловой",
+   "words": 353,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 88,
+   "kind": "text",
+   "segment": 25,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "1) наименование организации – Заявителя;",
+   "words": 359,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 89,
+   "kind": "text",
+   "segment": 25,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "3.5. Метрологические характеристики устанавливаемых средств измерений",
+   "words": 382,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 90,
+   "kind": "text",
+   "segment": 25,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "5. Требования к монтажу узла учета тепловой энергии, теплоносителя.",
+   "words": 401,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 91,
+   "kind": "text",
+   "segment": 25,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "ПАО «МОЭК» в соответствии с автоматизированной системой управления",
+   "words": 443,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 92,
+   "kind": "mixed",
+   "segment": 26,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "А.Д. Радкевич",
+   "words": 33,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 93,
+   "kind": "form",
+   "segment": 27,
+   "size_in": [
+    11.0,
+    8.5
+   ],
+   "rotation": 0,
+   "heading": "Ранее присвоенный государственный учетный номер:",
+   "words": 251,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 94,
+   "kind": "form",
+   "segment": 27,
+   "size_in": [
+    11.0,
+    8.5
+   ],
+   "rotation": 0,
+   "heading": "Виды разрешенного использования:",
+   "words": 132,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 95,
+   "kind": "form",
+   "segment": 27,
+   "size_in": [
+    11.0,
+    8.5
+   ],
+   "rotation": 0,
+   "heading": "Правообладатель (правообладатели):",
+   "words": 245,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 96,
+   "kind": "figure",
+   "segment": 27,
+   "size_in": [
+    11.0,
+    8.5
+   ],
+   "rotation": 0,
+   "heading": "Схема расположения объекта недвижимости (части объекта недвижимости) на земельном участке(ах)",
+   "words": 84,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 97,
+   "kind": "form",
+   "segment": 27,
+   "size_in": [
+    11.0,
+    8.5
+   ],
+   "rotation": 0,
+   "heading": "1. Сведения о координатах характерных точек контура объекта недвижимости",
+   "words": 213,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 98,
+   "kind": "form",
+   "segment": 27,
+   "size_in": [
+    11.0,
+    8.5
+   ],
+   "rotation": 0,
+   "heading": "3. Сведения о характерных точках пересечения контура объекта недвижимости с контуром (контурами) ...",
+   "words": 133,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 99,
+   "kind": "form",
+   "segment": 27,
+   "size_in": [
+    11.0,
+    8.5
+   ],
+   "rotation": 0,
+   "heading": "п/п",
+   "words": 169,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 100,
+   "kind": "text",
+   "segment": 27,
+   "size_in": [
+    11.0,
+    8.5
+   ],
+   "rotation": 0,
+   "heading": "полное наименование должности",
+   "words": 77,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 101,
+   "kind": "mixed",
+   "segment": 27,
+   "size_in": [
+    11.0,
+    8.5
+   ],
+   "rotation": 0,
+   "heading": "Масштаб 1",
+   "words": 61,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 102,
+   "kind": "mixed",
+   "segment": 27,
+   "size_in": [
+    11.0,
+    8.5
+   ],
+   "rotation": 0,
+   "heading": "Масштаб 1",
+   "words": 61,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 103,
+   "kind": "mixed",
+   "segment": 27,
+   "size_in": [
+    11.0,
+    8.5
+   ],
+   "rotation": 0,
+   "heading": "Масштаб 1",
+   "words": 61,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 104,
+   "kind": "mixed",
+   "segment": 27,
+   "size_in": [
+    11.0,
+    8.5
+   ],
+   "rotation": 0,
+   "heading": "Масштаб 1",
+   "words": 61,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 105,
+   "kind": "mixed",
+   "segment": 27,
+   "size_in": [
+    11.0,
+    8.5
+   ],
+   "rotation": 0,
+   "heading": "Масштаб 1",
+   "words": 61,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 106,
+   "kind": "mixed",
+   "segment": 27,
+   "size_in": [
+    11.0,
+    8.5
+   ],
+   "rotation": 0,
+   "heading": "Масштаб 1",
+   "words": 61,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 107,
+   "kind": "scanned",
+   "segment": 28,
+   "size_in": [
+    6.5,
+    9.3
+   ],
+   "rotation": 0,
+   "words": 0,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "needs_ocr": true,
+   "look": true
+  },
+  {
+   "page": 108,
+   "kind": "scanned",
+   "segment": 28,
+   "size_in": [
+    6.7,
+    9.6
+   ],
+   "rotation": 0,
+   "words": 0,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "needs_ocr": true,
+   "look": true
+  },
+  {
+   "page": 109,
+   "kind": "scanned",
+   "segment": 28,
+   "size_in": [
+    6.7,
+    9.6
+   ],
+   "rotation": 0,
+   "words": 0,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "needs_ocr": true,
+   "look": true
+  },
+  {
+   "page": 110,
+   "kind": "scanned",
+   "segment": 28,
+   "size_in": [
+    6.7,
+    9.6
+   ],
+   "rotation": 0,
+   "words": 0,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "needs_ocr": true,
+   "look": true
+  },
+  {
+   "page": 111,
+   "kind": "scanned",
+   "segment": 28,
+   "size_in": [
+    6.7,
+    10.2
+   ],
+   "rotation": 0,
+   "words": 0,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "needs_ocr": true,
+   "look": true
+  },
+  {
+   "page": 112,
+   "kind": "scanned",
+   "segment": 28,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 270,
+   "words": 0,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "needs_ocr": true,
+   "look": true
+  },
+  {
+   "page": 113,
+   "kind": "scanned",
+   "segment": 28,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 270,
+   "words": 0,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "needs_ocr": true,
+   "look": true
+  },
+  {
+   "page": 114,
+   "kind": "scanned",
+   "segment": 28,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 270,
+   "words": 0,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "needs_ocr": true,
+   "look": true
+  },
+  {
+   "page": 115,
+   "kind": "scanned",
+   "segment": 28,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 270,
+   "words": 0,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "needs_ocr": true,
+   "look": true
+  },
+  {
+   "page": 116,
+   "kind": "scanned",
+   "segment": 28,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "words": 0,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "needs_ocr": true,
+   "look": true
+  },
+  {
+   "page": 117,
+   "kind": "scanned",
+   "segment": 28,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "words": 0,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "needs_ocr": true,
+   "look": true
+  },
+  {
+   "page": 118,
+   "kind": "scanned",
+   "segment": 28,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "words": 0,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "needs_ocr": true,
+   "look": true
+  },
+  {
+   "page": 119,
+   "kind": "scanned",
+   "segment": 28,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "words": 0,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "needs_ocr": true,
+   "look": true
+  },
+  {
+   "page": 120,
+   "kind": "scanned",
+   "segment": 28,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "words": 0,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "needs_ocr": true,
+   "look": true
+  },
+  {
+   "page": 121,
+   "kind": "scanned",
+   "segment": 28,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "words": 0,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "needs_ocr": true,
+   "look": true
+  },
+  {
+   "page": 122,
+   "kind": "scanned",
+   "segment": 28,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "words": 0,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "needs_ocr": true,
+   "look": true
+  },
+  {
+   "page": 123,
+   "kind": "text",
+   "segment": 29,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Содержание",
+   "words": 206,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 124,
+   "kind": "text",
+   "segment": 30,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "1. Общие положения",
+   "words": 237,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 125,
+   "kind": "text",
+   "segment": 31,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Российской Федерации и нормативными документами по пожарной безопасности,",
+   "words": 280,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 126,
+   "kind": "text",
+   "segment": 32,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Ф5.1 – технические помещения;",
+   "words": 319,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 127,
+   "kind": "text",
+   "segment": 33,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "1.10.2. СП 1.13130.2020 «Системы противопожарной защиты. Эвакуационные",
+   "words": 303,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 128,
+   "kind": "text",
+   "segment": 34,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "- устройству лестничных клеток, имеющих смещение внутренних стен от",
+   "words": 366,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 129,
+   "kind": "text",
+   "segment": 35,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "не выше 57 ºС. Допускается увеличение температуры срабатывания исходя из",
+   "words": 404,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 130,
+   "kind": "text",
+   "segment": 36,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "типа Н2) с учетом параметров наружного воздуха в зимнее время года, направлении",
+   "words": 374,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 131,
+   "kind": "text",
+   "segment": 37,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "коммуникаций, а также встроенными в уровне первого этажа вспомогательными",
+   "words": 365,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 132,
+   "kind": "text",
+   "segment": 38,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "мобильности с аккумуляторными батареями и размещение электрических розеток в",
+   "words": 375,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 133,
+   "kind": "text",
+   "segment": 39,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "размещения инженерного оборудования и без постоянного пребывания людей, при",
+   "words": 368,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 134,
+   "kind": "text",
+   "segment": 40,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "- покрытие полов террас следует предусматривать из негорючих материалов;",
+   "words": 396,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 135,
+   "kind": "text",
+   "segment": 41,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "в) устройство выступов из негорючих материалов с пределом огнестойкости не",
+   "words": 392,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 136,
+   "kind": "text",
+   "segment": 42,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "нормативно-правовому регулированию в области пожарной безопасности, при",
+   "words": 407,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 137,
+   "kind": "text",
+   "segment": 43,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "отделение",
+   "words": 371,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 138,
+   "kind": "text",
+   "segment": 44,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "При этом террасы должны иметь ширину не менее 0,6 м и предусматриваться",
+   "words": 294,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 139,
+   "kind": "text",
+   "segment": 45,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "6.2.2.",
+   "words": 327,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 140,
+   "kind": "text",
+   "segment": 46,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "6.4.",
+   "words": 145,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 141,
+   "kind": "scanned",
+   "segment": 47,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "words": 0,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "needs_ocr": true,
+   "look": true
+  },
+  {
+   "page": 142,
+   "kind": "text",
+   "segment": 48,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "УТВЕРЖДАЮ",
+   "words": 240,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 143,
+   "kind": "text",
+   "segment": 49,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Содержание",
+   "words": 298,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 144,
+   "kind": "text",
+   "segment": 50,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "з) перечень используемых терминов и определений, перечень сокращений и обо-",
+   "words": 120,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 145,
+   "kind": "text",
+   "segment": 51,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Введение",
+   "words": 230,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 146,
+   "kind": "text",
+   "segment": 52,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "- Инженерно-геодезические изыскания 3/7787-24-ИГДИ",
+   "words": 243,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 147,
+   "kind": "text",
+   "segment": 53,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Возможность опасных природных процессов и явлений и техногенных воз-",
+   "words": 326,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 148,
+   "kind": "text",
+   "segment": 54,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Подземная автостоянка предназначена для хранения автомобилей с бензино-",
+   "words": 393,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 149,
+   "kind": "text",
+   "segment": 55,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "заполнения в качестве светопрозрачной ограждающей конструкции со стороны",
+   "words": 293,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 150,
+   "kind": "text",
+   "segment": 56,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "ПРОФ плотностью 40-50 кг/м3 с дюбельным креплением (или аналог) - 120 мм",
+   "words": 233,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 151,
+   "kind": "text",
+   "segment": 57,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "щиты, нагрузки инженерных систем здания, светильники наружного освещения",
+   "words": 313,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 152,
+   "kind": "text",
+   "segment": 58,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "водомерного узла выполнена в разделе «Наружные сети водоснабжения»).",
+   "words": 358,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 153,
+   "kind": "text",
+   "segment": 59,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "В верхних точках систем водоснабжения предусмотрена установка автома-",
+   "words": 302,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 154,
+   "kind": "text",
+   "segment": 60,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "батывании в помещении пожарного поста объекта, которые устанавливаются в",
+   "words": 297,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 155,
+   "kind": "text",
+   "segment": 61,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "системы, с выводом сигнала «ЗАКРЫТО» - «ОТКРЫТО» в помещение слабо-",
+   "words": 295,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 156,
+   "kind": "text",
+   "segment": 62,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "женной под потолком во внутриплощадочную сеть бытовой канализации.",
+   "words": 361,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 157,
+   "kind": "text",
+   "segment": 63,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "предусмотрены трапы с электрообогревом. Внутренний водосток предусмотрен",
+   "words": 323,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 158,
+   "kind": "text",
+   "segment": 64,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Для крепления трубопроводов к строительным конструкциям применены",
+   "words": 291,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 159,
+   "kind": "text",
+   "segment": 65,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "На обратной подводке к отопительным приборам предусмотрена установка",
+   "words": 300,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 160,
+   "kind": "text",
+   "segment": 66,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "стема водяного отопления. Прокладка магистральных трубопроводов преду-",
+   "words": 309,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 161,
+   "kind": "text",
+   "segment": 67,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "духа",
+   "words": 249,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 162,
+   "kind": "text",
+   "segment": 68,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "из оцинкованной стали согласно ГОСТ 14918-2020 плотными класса герметич-",
+   "words": 277,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 163,
+   "kind": "text",
+   "segment": 69,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "крываются виброизолирующим материалом;",
+   "words": 274,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 164,
+   "kind": "text",
+   "segment": 70,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Вытяжка из ПУИ, осуществляется вытяжными вентиляторами, устанавлива-",
+   "words": 255,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 165,
+   "kind": "text",
+   "segment": 71,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "зональных систем. Внешние блоки фирмы «Mitsubishi» устанавливаются За-",
+   "words": 318,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 166,
+   "kind": "text",
+   "segment": 72,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "тацией фирмы производителя.",
+   "words": 266,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 167,
+   "kind": "text",
+   "segment": 73,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "ющие работоспособность транспортирования газовоздушной среды с температу-",
+   "words": 323,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 168,
+   "kind": "text",
+   "segment": 74,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "циркуляционном контуре 1 раб.,1 рез. с автоматическим включением) с вынос-",
+   "words": 320,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 169,
+   "kind": "text",
+   "segment": 75,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "нажный приямок.",
+   "words": 299,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 170,
+   "kind": "text",
+   "segment": 76,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "ческое включение через определенный промежуток времени.",
+   "words": 263,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 171,
+   "kind": "text",
+   "segment": 77,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Общее количество – 11, из них:",
+   "words": 271,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 172,
+   "kind": "text",
+   "segment": 78,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Лифтовое оборудование должно иметь все необходимые сертификаты соот-",
+   "words": 261,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 173,
+   "kind": "text",
+   "segment": 79,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Правительства Российской Федерации от 31.08.2023 № 1417.",
+   "words": 278,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 174,
+   "kind": "text",
+   "segment": 80,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "СП 1.13130.2020 Системы противопожарной защиты. Эвакуацион-",
+   "words": 279,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 175,
+   "kind": "text",
+   "segment": 81,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "роприятий, содержащихся в этой проектной документации, требованиям, уста-",
+   "words": 286,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 176,
+   "kind": "text",
+   "segment": 82,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Соответствие архитектурных, функционально-технологических, конструк-",
+   "words": 271,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 177,
+   "kind": "text",
+   "segment": 83,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Высота подъема платформы – 7.990м",
+   "words": 329,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 178,
+   "kind": "text",
+   "segment": 84,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "в открытой части здания.",
+   "words": 233,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 179,
+   "kind": "figure",
+   "segment": 85,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Приложение А",
+   "words": 5,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 180,
+   "kind": "scanned",
+   "segment": 86,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Приложение Б",
+   "words": 3,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "needs_ocr": true,
+   "look": true
+  },
+  {
+   "page": 181,
+   "kind": "text",
+   "segment": 87,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "ТЕХНИЧЕСКОЕ ЗАКЛЮЧЕНИЕ",
+   "words": 77,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 182,
+   "kind": "scanned",
+   "segment": 87,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 270,
+   "words": 0,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "needs_ocr": true,
+   "look": true
+  },
+  {
+   "page": 183,
+   "kind": "mixed",
+   "segment": 88,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Оглавление",
+   "words": 248,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 184,
+   "kind": "mixed",
+   "segment": 89,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "1. Введение",
+   "words": 323,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 185,
+   "kind": "mixed",
+   "segment": 90,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "2. Инженерно-геологическое строение участка",
+   "words": 348,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 186,
+   "kind": "mixed",
+   "segment": 91,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Верхнечетвертичные аллювиальные отложения поймы (a IV) залегают под техногенными",
+   "words": 305,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 187,
+   "kind": "figure",
+   "segment": 92,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "изучены с целью оптимизировать объемы полевых и лабораторных работ, необходимые для",
+   "words": 138,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 188,
+   "kind": "mixed",
+   "segment": 93,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Современное звено – техногенные (t IV) отложения – (ИГЭ-1). Техногенные грунты,",
+   "words": 320,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 189,
+   "kind": "mixed",
+   "segment": 94,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "прочности, трещиноватыми, интервалами сильнотрещиноватыми, кавернозными с тонкими",
+   "words": 320,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 190,
+   "kind": "mixed",
+   "segment": 95,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Гидрогеологические условия",
+   "words": 245,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 191,
+   "kind": "mixed",
+   "segment": 96,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Второй от поверхности Водоносный горизонт приурочен к трещиноватым известнякам",
+   "words": 326,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 192,
+   "kind": "figure",
+   "segment": 97,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Третий от поверхности Водоносный горизонт приурочен к трещиноватым известнякам",
+   "words": 161,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 193,
+   "kind": "mixed",
+   "segment": 98,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Рис. 2.1. Выкопировка из листа М-9 (Карта распространения геологических процессов и",
+   "words": 289,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 194,
+   "kind": "mixed",
+   "segment": 99,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "морозной пучинистости техногенные отложения, представленные песками, характеризуются",
+   "words": 268,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 195,
+   "kind": "figure",
+   "segment": 100,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "инженерно-геологическим элементам (текстовое приложение Д). Нормативные и расчетные",
+   "words": 92,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 196,
+   "kind": "scanned",
+   "segment": 101,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "words": 1,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "needs_ocr": true,
+   "look": true
+  },
+  {
+   "page": 197,
+   "kind": "scanned",
+   "segment": 101,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "words": 1,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "needs_ocr": true,
+   "look": true
+  },
+  {
+   "page": 198,
+   "kind": "mixed",
+   "segment": 102,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "3. Краткое описание проектируемого здания.",
+   "words": 311,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 199,
+   "kind": "mixed",
+   "segment": 103,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Монолитные железобетонные конструкции - с армированием отдельными стержнями,",
+   "words": 272,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 200,
+   "kind": "mixed",
+   "segment": 104,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "5. Краткая характеристика существующих зданий, сооружений и коммуникаций,",
+   "words": 214,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 201,
+   "kind": "mixed",
+   "segment": 105,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Оконные",
+   "words": 194,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 202,
+   "kind": "figure",
+   "segment": 106,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "5.2. Краткое описание существующего здания по адресу г. Москва, Садовническая",
+   "words": 89,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 203,
+   "kind": "figure",
+   "segment": 107,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Наименование",
+   "words": 206,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 204,
+   "kind": "figure",
+   "segment": 108,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Прогоны (балки, ригели)",
+   "words": 192,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 205,
+   "kind": "figure",
+   "segment": 109,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Благоустройство, отмостки,",
+   "words": 62,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 206,
+   "kind": "figure",
+   "segment": 110,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "5.3. Краткое описание существующего здания по адресу г. Москва, Садовническая",
+   "words": 186,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 207,
+   "kind": "mixed",
+   "segment": 111,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Оконные",
+   "words": 227,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 208,
+   "kind": "figure",
+   "segment": 112,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Внутренняя отделка",
+   "words": 90,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 209,
+   "kind": "figure",
+   "segment": 113,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "5.4. Краткое описание существующего здания по адресу г. Москва, Садовническая",
+   "words": 204,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 210,
+   "kind": "figure",
+   "segment": 114,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Наружные двери выполнены металлическими и",
+   "words": 189,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 211,
+   "kind": "figure",
+   "segment": 115,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Внутренняя отделка",
+   "words": 88,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 212,
+   "kind": "figure",
+   "segment": 116,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "5.5. Краткое описание существующего здания по адресу г. Москва, Садовническая",
+   "words": 185,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 213,
+   "kind": "mixed",
+   "segment": 117,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Междуэтажные перекрытия Междуэтажные перекрытия выполнены из сборных",
+   "words": 199,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 214,
+   "kind": "figure",
+   "segment": 118,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Категория",
+   "words": 55,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 215,
+   "kind": "figure",
+   "segment": 119,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "5.6. Краткое описание существующего здания по адресу г. Москва, Садовническая",
+   "words": 173,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 216,
+   "kind": "figure",
+   "segment": 120,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Конструкция кровли",
+   "words": 157,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 217,
+   "kind": "mixed",
+   "segment": 121,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "6. Проведение расчетов деформаций окружающей застройки",
+   "words": 253,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 218,
+   "kind": "mixed",
+   "segment": 122,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "6.2 Геотехническая модель основания",
+   "words": 263,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 219,
+   "kind": "mixed",
+   "segment": 123,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "6.3 Методика проведения расчетов в ПК PLAXIS без защитных мероприятий",
+   "words": 276,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 220,
+   "kind": "mixed",
+   "segment": 124,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "7.  Результаты расчетов дополнительных деформаций существующих зданий и",
+   "words": 215,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 221,
+   "kind": "figure",
+   "segment": 125,
+   "size_in": [
+    11.7,
+    8.3
+   ],
+   "rotation": 90,
+   "heading": "Таблица №7.1. Расчётные дополнительные деформации фундаментов существующих зданий от влияния стро...",
+   "words": 188,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 222,
+   "kind": "figure",
+   "segment": 126,
+   "size_in": [
+    11.7,
+    8.3
+   ],
+   "rotation": 90,
+   "heading": "Таблица №7.2. Расчётные дополнительные деформации существующих подземных коммуникаций от влияния ...",
+   "words": 173,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 223,
+   "kind": "figure",
+   "segment": 127,
+   "size_in": [
+    11.7,
+    8.3
+   ],
+   "rotation": 90,
+   "heading": "Газопровод",
+   "words": 171,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 224,
+   "kind": "figure",
+   "segment": 128,
+   "size_in": [
+    11.7,
+    8.3
+   ],
+   "rotation": 90,
+   "heading": "* 10,3 – жирным шрифтом выделены значения, превышающие нормативные",
+   "words": 89,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 225,
+   "kind": "mixed",
+   "segment": 129,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "В сечение 6-6 попадает канализация самотечная d=200мм, чуг. для которой были",
+   "words": 294,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 226,
+   "kind": "mixed",
+   "segment": 130,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "8. Проектные решения по устройству защиты зданий окружающей застройки",
+   "words": 300,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 227,
+   "kind": "mixed",
+   "segment": 131,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "9. Технологическая последовательность выполнения работ",
+   "words": 303,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 228,
+   "kind": "mixed",
+   "segment": 132,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "9.1 Методика проведения расчетов в ПК PLAXIS с учетом защитных мероприятий",
+   "words": 259,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 229,
+   "kind": "mixed",
+   "segment": 133,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "10.  Результаты расчетов дополнительных деформаций существующих зданий и",
+   "words": 179,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 230,
+   "kind": "figure",
+   "segment": 134,
+   "size_in": [
+    11.7,
+    8.3
+   ],
+   "rotation": 90,
+   "heading": "Таблица №7.4. Расчётные дополнительные деформации фундаментов существующих зданий от влияния стро...",
+   "words": 131,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 231,
+   "kind": "mixed",
+   "segment": 134,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "11. Выводы",
+   "words": 280,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 232,
+   "kind": "figure",
+   "segment": 135,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "На основании проведенных поверочных расчетов для сечения 6-6 в соответствии",
+   "words": 169,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 233,
+   "kind": "figure",
+   "segment": 136,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "12. Список используемой литературы",
+   "words": 76,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 234,
+   "kind": "mixed",
+   "segment": 137,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "ПРИЛОЖЕНИЕ А",
+   "words": 2,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 235,
+   "kind": "figure",
+   "segment": 138,
+   "size_in": [
+    16.5,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Рис. 2. Предварительная и расчетная (без защитных мероприятий) зоны влияния",
+   "words": 10,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 236,
+   "kind": "figure",
+   "segment": 139,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Сечение 1-1",
+   "words": 12,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 237,
+   "kind": "figure",
+   "segment": 140,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Этап откопки котлована. Перемещения ограждения котлована.",
+   "words": 14,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 238,
+   "kind": "figure",
+   "segment": 140,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Этап откопки котлована. Дополнительные перемещения - водосток d=458мм, ппл.",
+   "words": 22,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 239,
+   "kind": "figure",
+   "segment": 141,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Этап откопки котлована. Дополнительные перемещения - газопровод",
+   "words": 21,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 240,
+   "kind": "figure",
+   "segment": 142,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Этап откопки котлована. Дополнительные перемещения фундаментов здания по адресу: ул.",
+   "words": 21,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 241,
+   "kind": "figure",
+   "segment": 142,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Этап эксплуатационных нагрузок. Общие перемещения.",
+   "words": 11,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 242,
+   "kind": "figure",
+   "segment": 142,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Этап эксплуатационных нагрузок. Изгибающие моменты в ограждении котлована.",
+   "words": 17,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 243,
+   "kind": "figure",
+   "segment": 143,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Этап эксплуатационных нагрузок. Дополнительные перемещения - водопровод ф-р d=400мм,",
+   "words": 22,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 244,
+   "kind": "figure",
+   "segment": 144,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Этап эксплуатационных нагрузок. Дополнительные перемещения - канализация самотечная",
+   "words": 27,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 245,
+   "kind": "figure",
+   "segment": 145,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Сечение 2-2",
+   "words": 12,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 246,
+   "kind": "figure",
+   "segment": 146,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Этап откопки котлована. Перемещения ограждения котлована.",
+   "words": 14,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 247,
+   "kind": "figure",
+   "segment": 146,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Этап откопки котлована. Дополнительные перемещения - водосток d=458мм, ппл.",
+   "words": 22,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 248,
+   "kind": "figure",
+   "segment": 147,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Этап откопки котлована. Дополнительные перемещения - газопровод",
+   "words": 21,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 249,
+   "kind": "figure",
+   "segment": 148,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Этап откопки котлована. Дополнительные перемещения фундаментов здания по адресу: ул.",
+   "words": 22,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 250,
+   "kind": "figure",
+   "segment": 149,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Этап эксплуатационных нагрузок. Общие перемещения.",
+   "words": 11,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 251,
+   "kind": "figure",
+   "segment": 149,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Этап эксплуатационных нагрузок. Изгибающие моменты в ограждении котлована.",
+   "words": 17,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 252,
+   "kind": "figure",
+   "segment": 150,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Этап эксплуатационных нагрузок. Дополнительные перемещения - водопровод ф-р d=400мм,",
+   "words": 22,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 253,
+   "kind": "figure",
+   "segment": 151,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Этап эксплуатационных нагрузок. Дополнительные перемещения - канализация самотечная",
+   "words": 28,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 254,
+   "kind": "figure",
+   "segment": 152,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Сечение 3-3",
+   "words": 12,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 255,
+   "kind": "figure",
+   "segment": 153,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Этап откопки котлована. Перемещения ограждения котлована.",
+   "words": 14,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 256,
+   "kind": "figure",
+   "segment": 153,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Этап откопки котлована. Дополнительные перемещения - водосток d=458мм, ппл.",
+   "words": 22,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 257,
+   "kind": "figure",
+   "segment": 154,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Этап откопки котлована. Дополнительные перемещения - газопровод",
+   "words": 21,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 258,
+   "kind": "figure",
+   "segment": 155,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Этап откопки котлована. Дополнительные перемещения фундаментов здания по адресу: ул.",
+   "words": 21,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 259,
+   "kind": "figure",
+   "segment": 155,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Этап эксплуатационных нагрузок. Общие перемещения.",
+   "words": 11,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 260,
+   "kind": "figure",
+   "segment": 155,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Этап эксплуатационных нагрузок. Изгибающие моменты в ограждении котлована.",
+   "words": 17,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 261,
+   "kind": "figure",
+   "segment": 156,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Этап эксплуатационных нагрузок. Дополнительные перемещения - водопровод ф-р d=400мм,",
+   "words": 22,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 262,
+   "kind": "figure",
+   "segment": 157,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Этап эксплуатационных нагрузок. Дополнительные перемещения - канализация самотечная",
+   "words": 27,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 263,
+   "kind": "figure",
+   "segment": 158,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Сечение 4-4",
+   "words": 12,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 264,
+   "kind": "figure",
+   "segment": 159,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Этап откопки котлована. Перемещения ограждения котлована.",
+   "words": 14,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 265,
+   "kind": "figure",
+   "segment": 159,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Этап откопки котлована. Дополнительные перемещения фундаментов здания по адресу:",
+   "words": 21,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 266,
+   "kind": "figure",
+   "segment": 159,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Этап эксплуатационных нагрузок. Общие перемещения.",
+   "words": 11,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 267,
+   "kind": "figure",
+   "segment": 159,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Этап эксплуатационных нагрузок. Изгибающие моменты в ограждении котлована.",
+   "words": 24,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 268,
+   "kind": "figure",
+   "segment": 160,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Сечение 5-5",
+   "words": 12,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 269,
+   "kind": "figure",
+   "segment": 161,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Этап откопки котлована. Перемещения ограждения котлована.",
+   "words": 14,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 270,
+   "kind": "figure",
+   "segment": 161,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Этап откопки котлована. Дополнительные перемещения фундаментов здания по адресу:",
+   "words": 21,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 271,
+   "kind": "figure",
+   "segment": 161,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Этап эксплуатационных нагрузок. Общие перемещения.",
+   "words": 11,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 272,
+   "kind": "figure",
+   "segment": 161,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Этап эксплуатационных нагрузок. Изгибающие моменты в ограждении котлована.",
+   "words": 24,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 273,
+   "kind": "figure",
+   "segment": 162,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Сечение 6-6",
+   "words": 12,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 274,
+   "kind": "figure",
+   "segment": 163,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Этап откопки котлована. Перемещения ограждения котлована.",
+   "words": 14,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 275,
+   "kind": "figure",
+   "segment": 163,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Этап откопки котлована. Дополнительные перемещения - канализация самотечная d=200мм,",
+   "words": 20,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 276,
+   "kind": "figure",
+   "segment": 163,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Этап откопки котлована. Дополнительные перемещения - водопровод d=50мм, ст.",
+   "words": 19,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 277,
+   "kind": "figure",
+   "segment": 163,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Этап эксплуатационных нагрузок. Расчетная схема.",
+   "words": 10,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 278,
+   "kind": "figure",
+   "segment": 163,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Этап эксплуатационных нагрузок. Перемещения ограждения котлована.",
+   "words": 14,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 279,
+   "kind": "figure",
+   "segment": 163,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Этап эксплуатационных нагрузок. Дополнительные перемещения - канализация самотечная",
+   "words": 18,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 280,
+   "kind": "figure",
+   "segment": 163,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Этап эксплуатационных нагрузок. Дополнительные перемещения - водопровод d=50мм, ст.",
+   "words": 19,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 281,
+   "kind": "figure",
+   "segment": 164,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Сечение 7-7",
+   "words": 12,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 282,
+   "kind": "figure",
+   "segment": 165,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Этап откопки котлована. Перемещения ограждения котлована.",
+   "words": 14,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 283,
+   "kind": "figure",
+   "segment": 165,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Этап откопки котлована. Дополнительные перемещения - канализация самотечная d=200мм,",
+   "words": 20,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 284,
+   "kind": "figure",
+   "segment": 165,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Этап откопки котлована. Дополнительные перемещения - водопровод d=50мм, ст.",
+   "words": 19,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 285,
+   "kind": "figure",
+   "segment": 165,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Этап эксплуатационных нагрузок. Расчетная схема.",
+   "words": 10,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 286,
+   "kind": "figure",
+   "segment": 165,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Этап эксплуатационных нагрузок. Изгибающие моменты в ограждении котлована.",
+   "words": 16,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 287,
+   "kind": "figure",
+   "segment": 165,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Этап эксплуатационных нагрузок. Дополнительные перемещения - теплосеть 2430х2060",
+   "words": 19,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 288,
+   "kind": "figure",
+   "segment": 165,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Этап эксплуатационных нагрузок. Дополнительные перемещения - теплосеть 1150х685",
+   "words": 12,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 289,
+   "kind": "figure",
+   "segment": 166,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Этап откопки котлована. Расчетная схема.",
+   "words": 16,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 290,
+   "kind": "figure",
+   "segment": 167,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Этап откопки котлована. Изгибающие моменты в ограждении котлована.",
+   "words": 17,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 291,
+   "kind": "figure",
+   "segment": 167,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Этап откопки котлована. Дополнительные перемещения фундаментов здания по адресу:",
+   "words": 22,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 292,
+   "kind": "figure",
+   "segment": 167,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Этап эксплуатационных нагрузок. Общие перемещения.",
+   "words": 11,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 293,
+   "kind": "figure",
+   "segment": 167,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Этап эксплуатационных нагрузок. Изгибающие моменты в ограждении котлована.",
+   "words": 18,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 294,
+   "kind": "figure",
+   "segment": 168,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Этап откопки котлована. Дополнительные перемещения фундаментов здания по адресу:",
+   "words": 24,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 295,
+   "kind": "figure",
+   "segment": 169,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Этап откопки котлована. Общие перемещения.",
+   "words": 11,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 296,
+   "kind": "figure",
+   "segment": 169,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Этап откопки котлована. Изгибающие моменты в ограждении котлована.",
+   "words": 17,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 297,
+   "kind": "figure",
+   "segment": 170,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Этап откопки котлована. Дополнительные перемещения - теплосеть 1480х920, d=2х219",
+   "words": 14,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 298,
+   "kind": "figure",
+   "segment": 171,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Этап эксплуатационных нагрузок. Общие перемещения.",
+   "words": 11,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 299,
+   "kind": "figure",
+   "segment": 171,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Этап эксплуатационных нагрузок. Изгибающие моменты в ограждении котлована.",
+   "words": 16,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 300,
+   "kind": "mixed",
+   "segment": 171,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Этап эксплуатационных нагрузок. Дополнительные перемещения - теплосеть 1480х920,",
+   "words": 8,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 301,
+   "kind": "figure",
+   "segment": 172,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Сечение 10-10",
+   "words": 12,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 302,
+   "kind": "figure",
+   "segment": 173,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Этап откопки котлована. Перемещения ограждения котлована.",
+   "words": 14,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 303,
+   "kind": "figure",
+   "segment": 173,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Этап откопки котлована. Дополнительные перемещения - водопровод d=125мм, ст.",
+   "words": 19,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 304,
+   "kind": "figure",
+   "segment": 173,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Этап откопки котлована. Дополнительные осадки фундаментов здания",
+   "words": 22,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 305,
+   "kind": "figure",
+   "segment": 173,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Этап эксплуатационных нагрузок. Общие перемещения.",
+   "words": 11,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 306,
+   "kind": "figure",
+   "segment": 173,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Этап эксплуатационных нагрузок. Изгибающие моменты в ограждении котлована.",
+   "words": 17,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 307,
+   "kind": "figure",
+   "segment": 173,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Этап откопки котлована. Дополнительные перемещения – канализация самотечная d=200мм,",
+   "words": 27,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 308,
+   "kind": "figure",
+   "segment": 174,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Сечение 11-11",
+   "words": 12,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 309,
+   "kind": "figure",
+   "segment": 175,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Этап откопки котлована. Перемещения ограждения котлована.",
+   "words": 14,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 310,
+   "kind": "figure",
+   "segment": 176,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Этап откопки котлована. Дополнительные осадки фундаментов здания",
+   "words": 22,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 311,
+   "kind": "figure",
+   "segment": 177,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Этап эксплуатационных нагрузок. Общие перемещения.",
+   "words": 11,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 312,
+   "kind": "figure",
+   "segment": 177,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Этап эксплуатационных нагрузок. Изгибающие моменты в ограждении котлована.",
+   "words": 25,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 313,
+   "kind": "figure",
+   "segment": 177,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Скв.4. Расчетная зона влияния 20,8м",
+   "words": 10,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 314,
+   "kind": "figure",
+   "segment": 177,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Скв.3. Расчетная зона влияния 19,14м",
+   "words": 10,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 315,
+   "kind": "mixed",
+   "segment": 177,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "ПРИЛОЖЕНИЕ Б",
+   "words": 2,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 316,
+   "kind": "figure",
+   "segment": 178,
+   "size_in": [
+    16.5,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Рис.3. Предварительная и расчетная (с защитными мероприятиями) зоны влияния",
+   "words": 9,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 317,
+   "kind": "figure",
+   "segment": 178,
+   "size_in": [
+    16.5,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Рис.4. Защитные мероприятия методом компенсационного нагнетания. Участок №1.",
+   "words": 8,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 318,
+   "kind": "figure",
+   "segment": 178,
+   "size_in": [
+    16.5,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Рис.5. Защитные мероприятия методом компенсационного нагнетания. Участок №2.",
+   "words": 8,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 319,
+   "kind": "figure",
+   "segment": 179,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Сечение 4-4",
+   "words": 12,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 320,
+   "kind": "figure",
+   "segment": 180,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Этап откопки котлована. Перемещения ограждения котлована.",
+   "words": 14,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 321,
+   "kind": "figure",
+   "segment": 180,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Этап откопки котлована. Дополнительные перемещения фундаментов здания по адресу:",
+   "words": 21,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 322,
+   "kind": "figure",
+   "segment": 180,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Этап эксплуатационных нагрузок. Общие перемещения.",
+   "words": 11,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 323,
+   "kind": "figure",
+   "segment": 180,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Этап эксплуатационных нагрузок. Изгибающие моменты в ограждении котлована.",
+   "words": 24,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 324,
+   "kind": "figure",
+   "segment": 181,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Сечение 11-11",
+   "words": 12,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 325,
+   "kind": "figure",
+   "segment": 182,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Этап откопки котлована. Перемещения ограждения котлована.",
+   "words": 14,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 326,
+   "kind": "figure",
+   "segment": 182,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Этап откопки котлована. Дополнительные осадки фундаментов здания",
+   "words": 22,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 327,
+   "kind": "figure",
+   "segment": 182,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Этап эксплуатационных нагрузок. Общие перемещения.",
+   "words": 11,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 328,
+   "kind": "figure",
+   "segment": 182,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Этап эксплуатационных нагрузок. Изгибающие моменты в ограждении котлована.",
+   "words": 25,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 329,
+   "kind": "figure",
+   "segment": 182,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Скв.1-4. Расчетная зона влияния с учетом защитных мероприятий = 17,70м",
+   "words": 19,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 330,
+   "kind": "text",
+   "segment": 182,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "ТЕХНИЧЕСКОЕ ЗАКЛЮЧЕНИЕ",
+   "words": 74,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 331,
+   "kind": "scanned",
+   "segment": 182,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 270,
+   "heading": "Москва, 2026 год",
+   "words": 3,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "needs_ocr": true,
+   "look": true
+  },
+  {
+   "page": 332,
+   "kind": "text",
+   "segment": 182,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "СОДЕРЖАНИЕ",
+   "words": 65,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 333,
+   "kind": "text",
+   "segment": 182,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "ВВЕДЕНИЕ",
+   "words": 212,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 334,
+   "kind": "text",
+   "segment": 182,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Решение поставленных задач осуществлялось на основе методов математиче-",
+   "words": 100,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 335,
+   "kind": "text",
+   "segment": 182,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "1. ГЕОЛОГИЧЕСКОЕ СТРОЕНИЕ И ГИДРОГЕОЛОГИЧЕСКИЕ УСЛОВИЯ",
+   "words": 222,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 336,
+   "kind": "text",
+   "segment": 182,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "В геоморфологическом отношении рассматриваемый в работе район полно-",
+   "words": 220,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 337,
+   "kind": "text",
+   "segment": 182,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Аллювиальные отложения поймы (aIV) развиты повсеместно под техноген-",
+   "words": 280,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 338,
+   "kind": "text",
+   "segment": 182,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "явления в ее подошве крупных и гравелистых песков, а местами и гравийно-галечни-",
+   "words": 271,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 339,
+   "kind": "text",
+   "segment": 182,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "новном трещиноватыми, интервалами сильнотрещиноватыми кавернозными извест-",
+   "words": 230,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 340,
+   "kind": "text",
+   "segment": 182,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "водоносный горизонт в песчаных отложениях различного возраста и гене-",
+   "words": 227,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 341,
+   "kind": "text",
+   "segment": 183,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "участка строительства располагалась ныне ликвидированная режимная скважина",
+   "words": 276,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 342,
+   "kind": "text",
+   "segment": 184,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "119,6 м) характерны для северо-восточной, ближайшей к р. Москве, части площадки,",
+   "words": 267,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 343,
+   "kind": "text",
+   "segment": 184,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "По результатам обработки одиночных откачек, проведенных на территории",
+   "words": 170,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 344,
+   "kind": "text",
+   "segment": 184,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "- гравийно-галечниковые грунты с песчаным заполнителем - 18 м/сут.",
+   "words": 248,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 345,
+   "kind": "text",
+   "segment": 184,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Уровень подземных вод перхуровского горизонта в рассматриваемом районе",
+   "words": 234,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 346,
+   "kind": "text",
+   "segment": 184,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Уровень подземных вод ратмировского горизонта в целом по району согласно",
+   "words": 84,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 347,
+   "kind": "text",
+   "segment": 184,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "2. ПОСТРОЕНИЕ ГЕОФИЛЬТРАЦИОННОЙ МОДЕЛИ РАЙОНА",
+   "words": 194,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 348,
+   "kind": "text",
+   "segment": 184,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Моделирование потока подземных вод в ратмировском горизонте не проводи-",
+   "words": 248,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 349,
+   "kind": "text",
+   "segment": 184,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "современным положением (120,2 м). Параметр, учитывающий несовершенство вре-",
+   "words": 269,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 350,
+   "kind": "text",
+   "segment": 184,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "В качестве геофильтрационных параметров модели рассматривались осред-",
+   "words": 241,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 351,
+   "kind": "text",
+   "segment": 184,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Под верификацией модели понимается решение обратной задачи с целью уточ-",
+   "words": 220,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 352,
+   "kind": "text",
+   "segment": 184,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Более существенные изменения коснулись величины параметра перетока обра-",
+   "words": 120,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 353,
+   "kind": "figure",
+   "segment": 184,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Таблица 1. Соотношение модельных и натурных уровней подземных вод",
+   "words": 275,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 354,
+   "kind": "figure",
+   "segment": 184,
+   "size_in": [
+    11.7,
+    8.3
+   ],
+   "rotation": 0,
+   "heading": "График 1. Соотношение модельных и натурных уровней подземных вод надкаменноугольного горизонта",
+   "words": 12,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 355,
+   "kind": "mixed",
+   "segment": 184,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Таблица 2. Баланс подземных вод до начала строительства",
+   "words": 85,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 356,
+   "kind": "text",
+   "segment": 184,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "РАСЧЕТЫ БАРРАЖНОГО ЭФФЕКТА ПРИ УСТРОЙСТВЕ",
+   "words": 264,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 357,
+   "kind": "mixed",
+   "segment": 184,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "подземных вод) южной стороны проектируемого здания. Здесь около контура «стены",
+   "words": 74,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 358,
+   "kind": "text",
+   "segment": 184,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "ВЫВОДЫ",
+   "words": 249,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 359,
+   "kind": "mixed",
+   "segment": 184,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "7. Как следует из полученных результатов, устройство «стены в грунте» на",
+   "words": 32,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 360,
+   "kind": "text",
+   "segment": 184,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "ЛИТЕРАТУРА",
+   "words": 251,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 361,
+   "kind": "mixed",
+   "segment": 184,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "ИЛЛЮСТРАЦИИ",
+   "words": 2,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 362,
+   "kind": "scanned",
+   "segment": 185,
+   "size_in": [
+    16.5,
+    11.7
+   ],
+   "rotation": 0,
+   "words": 1,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "needs_ocr": true,
+   "look": true
+  },
+  {
+   "page": 363,
+   "kind": "scanned",
+   "segment": 185,
+   "size_in": [
+    16.5,
+    11.7
+   ],
+   "rotation": 0,
+   "words": 1,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "needs_ocr": true,
+   "look": true
+  },
+  {
+   "page": 364,
+   "kind": "scanned",
+   "segment": 185,
+   "size_in": [
+    16.5,
+    11.7
+   ],
+   "rotation": 0,
+   "words": 1,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "needs_ocr": true,
+   "look": true
+  },
+  {
+   "page": 365,
+   "kind": "scanned",
+   "segment": 186,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "words": 1,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "needs_ocr": true,
+   "look": true
+  },
+  {
+   "page": 366,
+   "kind": "scanned",
+   "segment": 187,
+   "size_in": [
+    16.5,
+    11.7
+   ],
+   "rotation": 0,
+   "words": 1,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "needs_ocr": true,
+   "look": true
+  },
+  {
+   "page": 367,
+   "kind": "scanned",
+   "segment": 187,
+   "size_in": [
+    16.5,
+    11.7
+   ],
+   "rotation": 0,
+   "words": 1,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "needs_ocr": true,
+   "look": true
+  },
+  {
+   "page": 368,
+   "kind": "scanned",
+   "segment": 187,
+   "size_in": [
+    16.5,
+    11.7
+   ],
+   "rotation": 0,
+   "words": 1,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "needs_ocr": true,
+   "look": true
+  },
+  {
+   "page": 369,
+   "kind": "figure",
+   "segment": 188,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "words": 1,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 370,
+   "kind": "mixed",
+   "segment": 188,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "ПРИЛОЖЕНИЕ 1. КАТАЛОГ ИНЖЕНЕРНО-ГЕОЛОГИЧЕСКИХ СКВАЖИН",
+   "words": 357,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 371,
+   "kind": "text",
+   "segment": 188,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Программа геотехнического мониторинга",
+   "words": 98,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 372,
+   "kind": "scanned",
+   "segment": 188,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 270,
+   "words": 0,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "needs_ocr": true,
+   "look": true
+  },
+  {
+   "page": 373,
+   "kind": "mixed",
+   "segment": 188,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "1. Введение ........................................................................................",
+   "words": 231,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 374,
+   "kind": "mixed",
+   "segment": 189,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "1. Введение",
+   "words": 296,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 375,
+   "kind": "mixed",
+   "segment": 190,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "2. Инженерно-геологическое строение участка",
+   "words": 349,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 376,
+   "kind": "mixed",
+   "segment": 191,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Техногенные отложения (t IV), представлены насыпными грунтами песчаными с",
+   "words": 298,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 377,
+   "kind": "figure",
+   "segment": 192,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "и оказывают решающее влияние на выбор проектных решений, строительство и эксплуатацию",
+   "words": 133,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 378,
+   "kind": "mixed",
+   "segment": 193,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "В геологическом строении площадки до разведанной глубины 40,0 м (абс. отм. 82,30-",
+   "words": 312,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 379,
+   "kind": "mixed",
+   "segment": 194,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "прослоями мергелей, редкими прослоями известняков. Вскрываются отложения всеми",
+   "words": 311,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 380,
+   "kind": "mixed",
+   "segment": 195,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Гидрогеологические условия",
+   "words": 294,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 381,
+   "kind": "mixed",
+   "segment": 196,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Таблица 2.2",
+   "words": 362,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 382,
+   "kind": "figure",
+   "segment": 197,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Величина напора составляет 8,6-9,4м. Водовмещающими породами являются трещиноватые",
+   "words": 156,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 383,
+   "kind": "mixed",
+   "segment": 198,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Гидродинамический режим грунтовых вод находится в стабильном состоянии.",
+   "words": 279,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 384,
+   "kind": "mixed",
+   "segment": 199,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Специфические грунты.",
+   "words": 284,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 385,
+   "kind": "figure",
+   "segment": 200,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "В сравнительную таблицу 2.7.1 сведены средние характеристики физико-механических",
+   "words": 58,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 386,
+   "kind": "scanned",
+   "segment": 201,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "words": 1,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "needs_ocr": true,
+   "look": true
+  },
+  {
+   "page": 387,
+   "kind": "mixed",
+   "segment": 202,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "3. Краткое описание проектируемого здания.",
+   "words": 311,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 388,
+   "kind": "mixed",
+   "segment": 203,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Монолитные железобетонные конструкции - с армированием отдельными стержнями,",
+   "words": 256,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 389,
+   "kind": "mixed",
+   "segment": 204,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "5. Краткая характеристика существующих зданий, сооружений и коммуникаций,",
+   "words": 219,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 390,
+   "kind": "figure",
+   "segment": 205,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Общая толщина стен 780-820мм.",
+   "words": 187,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 391,
+   "kind": "figure",
+   "segment": 206,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Внутренняя отделка",
+   "words": 92,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 392,
+   "kind": "mixed",
+   "segment": 207,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "5.2. Краткое описание существующего здания по адресу г. Москва, Садовническая",
+   "words": 214,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 393,
+   "kind": "figure",
+   "segment": 208,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "пролета",
+   "words": 194,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 394,
+   "kind": "figure",
+   "segment": 209,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Балконы, лоджии, эркеры",
+   "words": 67,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 395,
+   "kind": "figure",
+   "segment": 210,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "5.3. Краткое описание существующего здания по адресу г. Москва, Садовническая",
+   "words": 186,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 396,
+   "kind": "mixed",
+   "segment": 211,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Оконные",
+   "words": 227,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 397,
+   "kind": "figure",
+   "segment": 212,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Внутренняя отделка",
+   "words": 90,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 398,
+   "kind": "figure",
+   "segment": 213,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "5.4. Краткое описание существующего здания по адресу г. Москва, Садовническая",
+   "words": 204,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 399,
+   "kind": "figure",
+   "segment": 214,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Наружные двери выполнены металлическими и",
+   "words": 189,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 400,
+   "kind": "figure",
+   "segment": 215,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Внутренняя отделка",
+   "words": 88,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 401,
+   "kind": "figure",
+   "segment": 216,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "5.5. Краткое описание существующего здания по адресу г. Москва, Садовническая",
+   "words": 185,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 402,
+   "kind": "mixed",
+   "segment": 217,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Междуэтажные перекрытия Междуэтажные перекрытия выполнены из сборных",
+   "words": 199,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 403,
+   "kind": "figure",
+   "segment": 218,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Категория",
+   "words": 55,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 404,
+   "kind": "figure",
+   "segment": 219,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "5.6. Краткое описание существующего здания по адресу г. Москва, Садовническая",
+   "words": 173,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 405,
+   "kind": "figure",
+   "segment": 220,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Конструкция кровли",
+   "words": 157,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 406,
+   "kind": "mixed",
+   "segment": 221,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "6. Состав и сроки работ по геотехническому мониторингу.",
+   "words": 233,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 407,
+   "kind": "mixed",
+   "segment": 222,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "- Дополнительные осадки фундаментов и их относительная разность с",
+   "words": 310,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 408,
+   "kind": "mixed",
+   "segment": 223,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "геометрического нивелирования II класса точности (класс точности по ГОСТ 24846-",
+   "words": 277,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 409,
+   "kind": "mixed",
+   "segment": 224,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "погрешность измерения горизонтальных смещений в соответствии с II классом",
+   "words": 262,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 410,
+   "kind": "mixed",
+   "segment": 225,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "деформаций оснований зданий и сооружений»), двойным горизонтом прибора,",
+   "words": 270,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 411,
+   "kind": "mixed",
+   "segment": 226,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "- инструментальные геодезические наблюдения за вертикальными и",
+   "words": 297,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 412,
+   "kind": "mixed",
+   "segment": 227,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "сооружений окружающей застройки, расположенных в границах нормативной",
+   "words": 226,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 413,
+   "kind": "figure",
+   "segment": 228,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "наблюдения за уровнями подземных вод и располагаются в зоне прогнозируемого",
+   "words": 141,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 414,
+   "kind": "scanned",
+   "segment": 229,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "ПРИЛОЖЕНИЕ",
+   "words": 2,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "needs_ocr": true,
+   "look": true
+  },
+  {
+   "page": 415,
+   "kind": "figure",
+   "segment": 229,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 180,
+   "heading": "Рис.6.1. Схема расположения марок на строящемся здании.",
+   "words": 56,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 416,
+   "kind": "figure",
+   "segment": 229,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 180,
+   "heading": "Строящееся здание",
+   "words": 31,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 417,
+   "kind": "figure",
+   "segment": 229,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 180,
+   "heading": "Рис.6.3. Схема расположения марок на конструкциях инженерных коммуникаций,",
+   "words": 28,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 418,
+   "kind": "figure",
+   "segment": 229,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 180,
+   "heading": "Рис.6.4. Схема расположения марок на существующих зданиях.",
+   "words": 59,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 419,
+   "kind": "mixed",
+   "segment": 229,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "ТЕХНИЧЕСКОЕ ЗАКЛЮЧЕНИЕ",
+   "words": 65,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 420,
+   "kind": "scanned",
+   "segment": 229,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 270,
+   "words": 0,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "needs_ocr": true,
+   "look": true
+  },
+  {
+   "page": 421,
+   "kind": "mixed",
+   "segment": 229,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Оглавление",
+   "words": 175,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 422,
+   "kind": "mixed",
+   "segment": 230,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "1. Введение",
+   "words": 321,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 423,
+   "kind": "mixed",
+   "segment": 231,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "2. Инженерно-геологическое строение участка",
+   "words": 324,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 424,
+   "kind": "mixed",
+   "segment": 232,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "аллювиальных отложений составляет 3,8-5,4 м. Аллювиальные отложения поймы р. Москвы",
+   "words": 292,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 425,
+   "kind": "figure",
+   "segment": 233,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "В административном отношении участок изысканий расположен в Центральном",
+   "words": 159,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 426,
+   "kind": "mixed",
+   "segment": 234,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "грунтов дана по результатам бурения, возможно изменение мощности и литологического",
+   "words": 315,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 427,
+   "kind": "mixed",
+   "segment": 235,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Кревякинская свита, воскресенская подсвита (C3 kr2) – (ИГЭ-8) вскрыта всеми",
+   "words": 319,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 428,
+   "kind": "mixed",
+   "segment": 236,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Гидрогеологические условия",
+   "words": 297,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 429,
+   "kind": "mixed",
+   "segment": 237,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Второй от поверхности Водоносный горизонт приурочен к трещиноватым известнякам",
+   "words": 299,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 430,
+   "kind": "figure",
+   "segment": 238,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Для оценки территории исследований по степени развития карстово-суффозионных",
+   "words": 167,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 431,
+   "kind": "mixed",
+   "segment": 239,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "При бурении толщи известняков провалов бурового инструмента не отмечалось, что",
+   "words": 262,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 432,
+   "kind": "mixed",
+   "segment": 240,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Физико-механические свойства грунтов изучались полевыми и лабораторными",
+   "words": 287,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 433,
+   "kind": "scanned",
+   "segment": 241,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Таблица 2.4",
+   "words": 3,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "needs_ocr": true,
+   "look": true
+  },
+  {
+   "page": 434,
+   "kind": "scanned",
+   "segment": 242,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "words": 1,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "needs_ocr": true,
+   "look": true
+  },
+  {
+   "page": 435,
+   "kind": "mixed",
+   "segment": 243,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "3. Краткое описание проектируемых инженерных сетей",
+   "words": 283,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 436,
+   "kind": "mixed",
+   "segment": 244,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "h=S∙Q2",
+   "words": 300,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 437,
+   "kind": "mixed",
+   "segment": 245,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "3.2. Внутриплощадочные сети хозяйственно-бытовой канализации",
+   "words": 292,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 438,
+   "kind": "mixed",
+   "segment": 246,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Канализационные выпуски – однолинейные из труб высокопрочного чугуна с",
+   "words": 287,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 439,
+   "kind": "mixed",
+   "segment": 247,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "До начала выполнения работ должен быть разработан проект производства работ (ППР).",
+   "words": 341,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 440,
+   "kind": "mixed",
+   "segment": 248,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "3.3. Внутриплощадочные сети водостока",
+   "words": 312,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 441,
+   "kind": "text",
+   "segment": 249,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": " Насыпной грунт с супесчаным заполнителем, с редким вкл. дресвы, щебня, обломков",
+   "words": 290,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 442,
+   "kind": "figure",
+   "segment": 250,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "4. Краткая характеристика существующих зданий и сооружений, расположенных в",
+   "words": 197,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 443,
+   "kind": "mixed",
+   "segment": 251,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Оконные",
+   "words": 194,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 444,
+   "kind": "figure",
+   "segment": 252,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Архитектурная",
+   "words": 74,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 445,
+   "kind": "mixed",
+   "segment": 253,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "4.2. Краткое описание существующего здания по адресу г. Москва, Садовническая",
+   "words": 214,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 446,
+   "kind": "figure",
+   "segment": 254,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "пролета",
+   "words": 194,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 447,
+   "kind": "figure",
+   "segment": 255,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Балконы, лоджии, эркеры",
+   "words": 67,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 448,
+   "kind": "figure",
+   "segment": 256,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "4.3. Краткое описание существующего здания по адресу г. Москва, Садовническая",
+   "words": 185,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 449,
+   "kind": "mixed",
+   "segment": 257,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Междуэтажные перекрытия Междуэтажные перекрытия выполнены из сборных",
+   "words": 199,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 450,
+   "kind": "figure",
+   "segment": 258,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Категория",
+   "words": 55,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 451,
+   "kind": "figure",
+   "segment": 259,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "4.4. Краткое описание существующего здания по адресу г. Москва, Садовническая",
+   "words": 168,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 452,
+   "kind": "figure",
+   "segment": 260,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Размещение",
+   "words": 124,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 453,
+   "kind": "mixed",
+   "segment": 261,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "5. Проведение расчетов деформаций окружающей застройки",
+   "words": 239,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 454,
+   "kind": "mixed",
+   "segment": 262,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "5.2 Геотехническая модель основания",
+   "words": 265,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 455,
+   "kind": "mixed",
+   "segment": 263,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "5.3 Методика проведения расчетов в ПК PLAXIS",
+   "words": 262,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 456,
+   "kind": "mixed",
+   "segment": 264,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Результаты расчетов дополнительных деформаций существующих зданий и",
+   "words": 164,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 457,
+   "kind": "figure",
+   "segment": 265,
+   "size_in": [
+    11.7,
+    8.3
+   ],
+   "rotation": 90,
+   "heading": "Таблица №6.1. Расчётные дополнительные деформации фундаментов существующих зданий от влияния стро...",
+   "words": 142,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 458,
+   "kind": "figure",
+   "segment": 265,
+   "size_in": [
+    11.7,
+    8.3
+   ],
+   "rotation": 90,
+   "heading": "1в-1в",
+   "words": 129,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 459,
+   "kind": "figure",
+   "segment": 265,
+   "size_in": [
+    11.7,
+    8.3
+   ],
+   "rotation": 90,
+   "heading": "(отм. тр. 122,86 м)",
+   "words": 142,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 460,
+   "kind": "figure",
+   "segment": 265,
+   "size_in": [
+    11.7,
+    8.3
+   ],
+   "rotation": 90,
+   "heading": "d=2х50",
+   "words": 86,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 461,
+   "kind": "mixed",
+   "segment": 266,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "7. Выводы",
+   "words": 288,
+   "n_markups": 0,
+   "n_cad_text": 0
+  },
+  {
+   "page": 462,
+   "kind": "figure",
+   "segment": 267,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "8. Список используемой литературы",
+   "words": 45,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 463,
+   "kind": "scanned",
+   "segment": 268,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "ПРИЛОЖЕНИЕ",
+   "words": 2,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "needs_ocr": true,
+   "look": true
+  },
+  {
+   "page": 464,
+   "kind": "figure",
+   "segment": 269,
+   "size_in": [
+    11.7,
+    8.3
+   ],
+   "rotation": 90,
+   "heading": "Рис. 2. Предварительная и расчетная зоны влияния от устройства траншеи для хозяйственно-бытовой к...",
+   "words": 17,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 465,
+   "kind": "scanned",
+   "segment": 270,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Сечение 5к-5к",
+   "words": 7,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "needs_ocr": true,
+   "look": true
+  },
+  {
+   "page": 466,
+   "kind": "figure",
+   "segment": 271,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Перемещения ограждения траншеи хозяйственно-бытовой канализации",
+   "words": 13,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 467,
+   "kind": "figure",
+   "segment": 272,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Дополнительные перемещения фундаментов здания по адресу: Садовническая ул. д.12",
+   "words": 18,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 468,
+   "kind": "figure",
+   "segment": 273,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Общие перемещения.",
+   "words": 8,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 469,
+   "kind": "figure",
+   "segment": 274,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Этап откопки котлована. Дополнительные перемещения - теплосеть 1150х685",
+   "words": 19,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 470,
+   "kind": "figure",
+   "segment": 275,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Этап откопки котлована. Дополнительные перемещения - теплосеть 2430х2060",
+   "words": 14,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 471,
+   "kind": "figure",
+   "segment": 275,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Общие перемещения.",
+   "words": 8,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 472,
+   "kind": "figure",
+   "segment": 275,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Этап откопки котлована. Дополнительные перемещения - теплосеть 2430х2060",
+   "words": 19,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 473,
+   "kind": "figure",
+   "segment": 276,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Этап откопки котлована. Дополнительные перемещения - теплосеть 1150х685",
+   "words": 14,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 474,
+   "kind": "figure",
+   "segment": 277,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Общие перемещения",
+   "words": 8,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 475,
+   "kind": "figure",
+   "segment": 277,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Дополнительные перемещения - теплосеть колодец 3900х7100 d=2х50",
+   "words": 22,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 476,
+   "kind": "scanned",
+   "segment": 278,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Сечение 9к-9к",
+   "words": 7,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "needs_ocr": true,
+   "look": true
+  },
+  {
+   "page": 477,
+   "kind": "figure",
+   "segment": 279,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Перемещения ограждения траншеи хозяйственно-бытовой канализации.",
+   "words": 15,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 478,
+   "kind": "figure",
+   "segment": 279,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Этап откопки котлована. Дополнительные перемещения - теплосеть 1480х920, d=2х219",
+   "words": 14,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 479,
+   "kind": "figure",
+   "segment": 279,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Общие перемещения.",
+   "words": 8,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 480,
+   "kind": "figure",
+   "segment": 279,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Дополнительные перемещения - водопровод d=125мм, ст.",
+   "words": 14,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 481,
+   "kind": "figure",
+   "segment": 279,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Этап откопки котлована. Дополнительные осадки фундаментов здания",
+   "words": 24,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 482,
+   "kind": "figure",
+   "segment": 279,
+   "size_in": [
+    11.7,
+    8.3
+   ],
+   "rotation": 90,
+   "heading": "Рис.3. Предварительная и расчетная зоны влияния от устройства траншеи для водостока (сечение 4-4 ...",
+   "words": 15,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 483,
+   "kind": "figure",
+   "segment": 280,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Сечение 3вдс-3вдс",
+   "words": 7,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 484,
+   "kind": "figure",
+   "segment": 281,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Перемещения ограждения траншеи для устройства водостока.",
+   "words": 16,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 485,
+   "kind": "figure",
+   "segment": 281,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Дополнительные перемещения - газопровод",
+   "words": 14,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 486,
+   "kind": "scanned",
+   "segment": 281,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Скв.3. Расчетная зона влияния 2,3м",
+   "words": 6,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "needs_ocr": true,
+   "look": true
+  },
+  {
+   "page": 487,
+   "kind": "figure",
+   "segment": 281,
+   "size_in": [
+    11.7,
+    8.3
+   ],
+   "rotation": 90,
+   "heading": "Рис.4. Предварительная и расчетная зоны влияния от устройства траншей водопровода (сечение 1-1 [7])",
+   "words": 14,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 488,
+   "kind": "figure",
+   "segment": 282,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Сечение 8вдп-8вдп",
+   "words": 7,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 489,
+   "kind": "figure",
+   "segment": 283,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Перемещения ограждения траншеи водопровода.",
+   "words": 12,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 490,
+   "kind": "figure",
+   "segment": 283,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Дополнительные перемещения фундаментов здания по адресу: Садовническая ул., д.12 стр.4",
+   "words": 19,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 491,
+   "kind": "figure",
+   "segment": 283,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Общие перемещения.",
+   "words": 6,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 492,
+   "kind": "figure",
+   "segment": 283,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Дополнительные перемещения – теплосеть 1000х1000, d=2х219",
+   "words": 13,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 493,
+   "kind": "figure",
+   "segment": 284,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Сечение 11вдп-11вдп",
+   "words": 7,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 494,
+   "kind": "figure",
+   "segment": 285,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Перемещения ограждения траншеи под устройство водопровода.",
+   "words": 21,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 495,
+   "kind": "scanned",
+   "segment": 285,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "Скв.4. Расчетная зона влияния 1,5 м",
+   "words": 7,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "needs_ocr": true,
+   "look": true
+  },
+  {
+   "page": 496,
+   "kind": "figure",
+   "segment": 285,
+   "size_in": [
+    11.7,
+    8.3
+   ],
+   "rotation": 90,
+   "heading": "Рис.4. Предварительная и расчетная зоны влияния от устройства траншей водопровода (сечение 2-2, 3...",
+   "words": 16,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 497,
+   "kind": "figure",
+   "segment": 286,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "100",
+   "words": 8,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 498,
+   "kind": "figure",
+   "segment": 287,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "101",
+   "words": 13,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 499,
+   "kind": "figure",
+   "segment": 287,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "102",
+   "words": 22,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 500,
+   "kind": "figure",
+   "segment": 287,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "103",
+   "words": 20,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 501,
+   "kind": "figure",
+   "segment": 287,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "104",
+   "words": 21,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 502,
+   "kind": "figure",
+   "segment": 287,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "105",
+   "words": 10,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 503,
+   "kind": "figure",
+   "segment": 287,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "106",
+   "words": 21,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "look": true
+  },
+  {
+   "page": 504,
+   "kind": "scanned",
+   "segment": 287,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "heading": "107",
+   "words": 7,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "needs_ocr": true,
+   "look": true
+  },
+  {
+   "page": 505,
+   "kind": "scanned",
+   "segment": 287,
+   "size_in": [
+    8.3,
+    11.7
+   ],
+   "rotation": 0,
+   "words": 0,
+   "n_markups": 0,
+   "n_cad_text": 0,
+   "needs_ocr": true,
+   "look": true
+  }
+ ],
+ "look": "pages marked look are drawings, scans, figures, forms or pages 11 x 17 in or larger: view them — to view it: render_page(handle, page) for a page, render_region(handle, page, bbox) for a spot; then look at the image"
+}

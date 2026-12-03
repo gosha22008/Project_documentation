@@ -1,0 +1,18 @@
+{
+ "handle": "doc_4dab3dc359",
+ "n_pages": 28,
+ "n_sheets": 15,
+ "n_indexed": 0,
+ "not_indexed": [
+  {
+   "pages": "13-27",
+   "reason": "no sheet number found in the title block's text"
+  }
+ ],
+ "look": "a sheet under not_indexed has no number here: read its title block by viewing it — to view it: render_page(handle, page) for a page, render_region(handle, page, bbox) for a spot; then look at the image",
+ "notes": [
+  "15 of 15 sheets could not be indexed from their text"
+ ],
+ "note": "page is the 0-based PDF page these tools take; sheet, title and rev are as the sheet's own title block prints them; views are the view marks recognised on the sheet",
+ "sheets": []
+}

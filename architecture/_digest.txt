@@ -1,0 +1,32 @@
+TABLE: projects — проект (верхний уровень иерархии)
+  cols: id [PK], owner_org, access_level, name, code [UQ], oks_type, fno_group_code, fno_classification, lifecycle_phase, location, attributes, created_at, updated_at, created_by
+
+TABLE: buildings — строение / секция / линейный объект; стилобат — строка с kind='stilobate'
+  cols: id [PK], project_id [FK], parent_building_id [FK?], stilobate_id [FK?], stage_id [FK?], kind, name, code, floors_count, height_m, attributes, created_at, updated_at
+
+TABLE: stages — этап строительства
+  cols: id [PK], project_id [FK], stilobate_id [FK?], name, stage_number, status, start_date, end_date, attributes, created_at, updated_at
+
+TABLE: entrances — подъезды / помещения / части
+  cols: id [PK], building_id [FK], entrance_number, name, floors_count, apartments_count, lifts_count, attributes, created_at, updated_at
+
+TABLE: documents — карточка документа (шифр/раздел ПД); группирует версии
+  cols: id [PK], project_id [FK], building_id [FK?], stage_id [FK?], code, title, doc_type, section_code, fno_group_code, current_version_id [FK?], attributes, created_at, updated_at
+
+TABLE: document_versions — выпуски ПД: v1, v2, v3… — каждая новая версия автоматически становится актуальной (отката нет)
+  cols: id [PK], document_id [FK], project_id [FK], building_id [FK?], stage_id [FK?], version_number, version_label [gen], parent_version_id [FK?], status, lifecycle_phase, change_reason, file_path, file_hash, file_size, mime_type, source_kind, valid_from, valid_to, created_at, created_by, approved_at, approved_by, metadata
+
+TABLE: v_tec_fields_current — view (read-only): актуальные поля ТЭП для RAG — поля версии current_version_id (view)
+  cols: field_code, field_name, field_data, confidence, needs_review, document_version_id, version_number, status, project_id, building_id, stage_id, entrance_id
+
+TABLE: tec_field_catalog — справочник кодов полей ТЭП (93 кода; значения НЕ нормализуются)
+  cols: field_code [PK], field_name, field_group, unit, value_type, fno_groups, norm_ref, description, created_at
+
+TABLE: tec_fields — значения ТЭП в разрезе версии ПД и уровня иерархии (снапшот на версию)
+  cols: id [PK], document_version_id [FK], project_id [FK], building_id [FK?], stage_id [FK?], entrance_id [FK?], field_code [FK], field_group, field_data, value_type, unit, confidence, extraction_method, source_page, source_fragment, source_bbox, needs_review, review_status, reviewed_by, reviewed_at, embedding, extraction_run_id, created_at, updated_at
+
+TABLE: tec_field_variants — варианты значения поля от LLM (2–3 строки на поле; авто-выбор max confidence)
+  cols: id [PK], tec_field_id [FK], variant_index, value, confidence, extraction_method, source_document_version_id [FK?], source_page, source_fragment, source_bbox, model_name, prompt_version, is_selected, created_at
+
+TABLE: tec_field_history — append-only журнал правок (llm/manual/ocr/xml/vlm/import)
+  cols: id [PK], tec_field_id [без FK], document_version_id [без FK], project_id, field_code, operation, old_data, new_data, changed_fields, old_confidence, new_confidence, actor_id, actor_type, change_source, comment, changed_at

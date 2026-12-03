@@ -1,0 +1,220 @@
+{
+ "handle": "doc_88235fe247",
+ "source": "C:\\Users\\egoshinyd\\Desktop\\Проектаня документация\\Documents\\РНС_HH8851-10-0001-000_HH8851-10-0001-001_ЗЭ_77-2-1-2-039051-2026_ПД_2026-11-17\\Нераспознанные документы по заявлению РНС\\20_Отчёт_РПСО_2026-07-01.pdf",
+ "name": "20_Отчёт_РПСО_2026-07-01.pdf",
+ "kind": "pdf",
+ "n_pages": 39,
+ "pages_by_kind": {
+  "text": "0-36",
+  "figure": "37",
+  "scanned": "38"
+ },
+ "pages_to_view": "37-38",
+ "pages_without_text_layer": "38",
+ "coordinates": "PDF points, displayed page frame: top-left origin, y down; pages are 0-based",
+ "next": "document_structure for the constituent documents and their printed page numbers; document_page_map for per-page detail; search_document to find a topic; read_document to read pages; document_markups for the review record; render_page_thumbnails to see the whole document at a glance",
+ "pages_to_view_note": "these pages are drawings, scans, figures or forms, and every page 11 x 17 in or larger is among them whatever its text: a drawing's content is in its picture, so view them; read_document also returns whatever text layer a page has. pages_by_kind classes a page by its content, so a titled sheet can be classed text or mixed; a smaller page left off this list can still hold a drawing — to view it: render_page(handle, page) for a page, render_region(handle, page, bbox) for a spot; then look at the image",
+ "metadata": {
+  "title": "<4D6963726F736F667420576F7264202D20CEF2F7B8F25FCEE1EEF1EDEEE2E0EDE8E55FD1E0E4EEE2EDE8F7E5F1EAE0FF5F323032362D30372D30312E646F6378>",
+  "author": "<EFEEEBFCE7EEE2E0F2E5EBFC>",
+  "creator": "PScript5.dll Version 5.2.2",
+  "producer": "Acrobat Distiller 11.0 (Windows)"
+ },
+ "segments": [
+  {
+   "id": 0,
+   "pages": "0",
+   "title": "УТВЕРЖДАЮ"
+  },
+  {
+   "id": 1,
+   "pages": "1",
+   "title": "Содержание"
+  },
+  {
+   "id": 2,
+   "pages": "2",
+   "title": "з) перечень используемых терминов и определений, перечень сокращений и обо-"
+  },
+  {
+   "id": 3,
+   "pages": "3",
+   "title": "1 | Введение"
+  },
+  {
+   "id": 4,
+   "pages": "4",
+   "title": "- Инженерно-геодезические изыскания 3/7787-24-ИГДИ"
+  },
+  {
+   "id": 5,
+   "pages": "5",
+   "title": "Возможность опасных природных процессов и явлений и техногенных воз-"
+  },
+  {
+   "id": 6,
+   "pages": "6",
+   "title": "Подземная автостоянка предназначена для хранения автомобилей с бензино-"
+  },
+  {
+   "id": 7,
+   "pages": "7",
+   "title": "заполнения в качестве светопрозрачной ограждающей конструкции со стороны"
+  },
+  {
+   "id": 8,
+   "pages": "8",
+   "title": "ПРОФ плотностью 40-50 кг/м3 с дюбельным креплением (или аналог) - 120 мм"
+  },
+  {
+   "id": 9,
+   "pages": "9",
+   "title": "щиты, нагрузки инженерных систем здания, светильники наружного освещения"
+  },
+  {
+   "id": 10,
+   "pages": "10",
+   "title": "водомерного узла выполнена в разделе «Наружные сети водоснабжения»)."
+  },
+  {
+   "id": 11,
+   "pages": "11",
+   "title": "В верхних точках систем водоснабжения предусмотрена установка автома-"
+  },
+  {
+   "id": 12,
+   "pages": "12",
+   "title": "батывании в помещении пожарного поста объекта, которые устанавливаются в"
+  },
+  {
+   "id": 13,
+   "pages": "13",
+   "title": "системы, с выводом сигнала «ЗАКРЫТО» - «ОТКРЫТО» в помещение слабо-"
+  },
+  {
+   "id": 14,
+   "pages": "14",
+   "title": "женной под потолком во внутриплощадочную сеть бытовой канализации."
+  },
+  {
+   "id": 15,
+   "pages": "15",
+   "title": "предусмотрены трапы с электрообогревом. Внутренний водосток предусмотрен"
+  },
+  {
+   "id": 16,
+   "pages": "16",
+   "title": "Для крепления трубопроводов к строительным конструкциям применены"
+  },
+  {
+   "id": 17,
+   "pages": "17",
+   "title": "На обратной подводке к отопительным приборам предусмотрена установка"
+  },
+  {
+   "id": 18,
+   "pages": "18",
+   "title": "стема водяного отопления. Прокладка магистральных трубопроводов преду-"
+  },
+  {
+   "id": 19,
+   "pages": "19",
+   "title": "духа"
+  },
+  {
+   "id": 20,
+   "pages": "20",
+   "title": "из оцинкованной стали согласно ГОСТ 14918-2020 плотными класса герметич-"
+  },
+  {
+   "id": 21,
+   "pages": "21",
+   "title": "крываются виброизолирующим материалом;"
+  },
+  {
+   "id": 22,
+   "pages": "22",
+   "title": "Вытяжка из ПУИ, осуществляется вытяжными вентиляторами, устанавлива-"
+  },
+  {
+   "id": 23,
+   "pages": "23",
+   "title": "зональных систем. Внешние блоки фирмы «Mitsubishi» устанавливаются За-"
+  },
+  {
+   "id": 24,
+   "pages": "24",
+   "title": "тацией фирмы производителя."
+  },
+  {
+   "id": 25,
+   "pages": "25",
+   "title": "ющие работоспособность транспортирования газовоздушной среды с температу-"
+  },
+  {
+   "id": 26,
+   "pages": "26",
+   "title": "циркуляционном контуре 1 раб.,1 рез. с автоматическим включением) с вынос-"
+  },
+  {
+   "id": 27,
+   "pages": "27",
+   "title": "нажный приямок."
+  },
+  {
+   "id": 28,
+   "pages": "28",
+   "title": "ческое включение через определенный промежуток времени."
+  },
+  {
+   "id": 29,
+   "pages": "29",
+   "title": "Общее количество – 11, из них:"
+  },
+  {
+   "id": 30,
+   "pages": "30",
+   "title": "Лифтовое оборудование должно иметь все необходимые сертификаты соот-"
+  },
+  {
+   "id": 31,
+   "pages": "31",
+   "title": "Правительства Российской Федерации от 31.08.2023 № 1417."
+  },
+  {
+   "id": 32,
+   "pages": "32",
+   "title": "6. | СП 1.13130.2020 Системы противопожарной защиты. Эвакуацион-"
+  },
+  {
+   "id": 33,
+   "pages": "33",
+   "title": "роприятий, содержащихся в этой проектной документации, требованиям, уста-"
+  },
+  {
+   "id": 34,
+   "pages": "34",
+   "title": "СП 113.13330.2023 Стоянки ав- | томобилей СНиП 21-02-99* (с"
+  },
+  {
+   "id": 35,
+   "pages": "35",
+   "title": "Высота подъема платформы – 7.990м"
+  },
+  {
+   "id": 36,
+   "pages": "36",
+   "title": "в открытой части здания."
+  },
+  {
+   "id": 37,
+   "pages": "37",
+   "title": "Приложение А"
+  },
+  {
+   "id": 38,
+   "pages": "38",
+   "title": "Приложение Б"
+  }
+ ]
+}

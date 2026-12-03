@@ -1,0 +1,343 @@
+{
+ "project": "РНС_HH8851-10-0001-000_HH8851-10-0001-001_ЗЭ_77-2-1-2-039051-2026_ПД_2026-11-17",
+ "docs": {
+  "rird": {
+   "file": "1-3_77-314-25-П-ИРД.pdf",
+   "handle": "doc_1a4d07ccbf"
+  },
+  "arch": {
+   "file": "3-1_77-314-25-П-АР.pdf",
+   "handle": "doc_4dab3dc359"
+  },
+  "geotech": {
+   "file": "20_Отчёт_РПСО_2026-07-01.pdf",
+   "handle": "doc_88235fe247"
+  },
+  "site": {
+   "file": "02_ГПЗУ_РФ-77-4-52-3-76-2026-05750-0.pdf",
+   "handle": "doc_f41bf93301"
+  }
+ },
+ "calls": [
+  {
+   "doc": "_",
+   "tool": "inventory",
+   "chars": 72,
+   "ok": true,
+   "err": "",
+   "sec": 0.0
+  },
+  {
+   "doc": "rird",
+   "tool": "open_document",
+   "chars": 31787,
+   "ok": true,
+   "err": "",
+   "sec": 3.0
+  },
+  {
+   "doc": "arch",
+   "tool": "open_document",
+   "chars": 8039,
+   "ok": true,
+   "err": "",
+   "sec": 2.6
+  },
+  {
+   "doc": "geotech",
+   "tool": "open_document",
+   "chars": 5272,
+   "ok": true,
+   "err": "",
+   "sec": 0.1
+  },
+  {
+   "doc": "site",
+   "tool": "open_document",
+   "chars": 3351,
+   "ok": true,
+   "err": "",
+   "sec": 1.0
+  },
+  {
+   "doc": "rird",
+   "tool": "document_page_map",
+   "chars": 103292,
+   "ok": true,
+   "err": "",
+   "sec": 0.0
+  },
+  {
+   "doc": "rird",
+   "tool": "document_structure",
+   "chars": 71320,
+   "ok": true,
+   "err": "",
+   "sec": 0.0
+  },
+  {
+   "doc": "arch",
+   "tool": "document_page_map",
+   "chars": 5812,
+   "ok": true,
+   "err": "",
+   "sec": 0.0
+  },
+  {
+   "doc": "arch",
+   "tool": "document_structure",
+   "chars": 3979,
+   "ok": true,
+   "err": "",
+   "sec": 0.0
+  },
+  {
+   "doc": "geotech",
+   "tool": "document_page_map",
+   "chars": 8618,
+   "ok": true,
+   "err": "",
+   "sec": 0.0
+  },
+  {
+   "doc": "geotech",
+   "tool": "document_structure",
+   "chars": 11754,
+   "ok": true,
+   "err": "",
+   "sec": 0.0
+  },
+  {
+   "doc": "site",
+   "tool": "document_page_map",
+   "chars": 4063,
+   "ok": true,
+   "err": "",
+   "sec": 0.0
+  },
+  {
+   "doc": "site",
+   "tool": "document_structure",
+   "chars": 2977,
+   "ok": true,
+   "err": "",
+   "sec": 0.0
+  },
+  {
+   "doc": "rird",
+   "tool": "find_quantities",
+   "chars": 1871,
+   "ok": true,
+   "err": "",
+   "sec": 0.1
+  },
+  {
+   "doc": "rird",
+   "tool": "search_document",
+   "chars": 8017,
+   "ok": true,
+   "err": "",
+   "sec": 0.0
+  },
+  {
+   "doc": "rird",
+   "tool": "search_document",
+   "chars": 1577,
+   "ok": true,
+   "err": "",
+   "sec": 0.0
+  },
+  {
+   "doc": "rird",
+   "tool": "read_document",
+   "chars": 13109,
+   "ok": true,
+   "err": "",
+   "sec": 0.1
+  },
+  {
+   "doc": "rird",
+   "tool": "document_roles",
+   "chars": 82759,
+   "ok": true,
+   "err": "",
+   "sec": 0.3
+  },
+  {
+   "doc": "rird",
+   "tool": "render_page_thumbnails",
+   "chars": 653,
+   "ok": true,
+   "err": "",
+   "sec": 0.1
+  },
+  {
+   "doc": "rird",
+   "tool": "annotate_document",
+   "chars": 933,
+   "ok": true,
+   "err": "",
+   "sec": 0.3
+  },
+  {
+   "doc": "rird",
+   "tool": "document_markups",
+   "chars": 103,
+   "ok": true,
+   "err": "",
+   "sec": 0.0
+  },
+  {
+   "doc": "arch",
+   "tool": "sheet_index",
+   "chars": 643,
+   "ok": true,
+   "err": "",
+   "sec": 0.0
+  },
+  {
+   "doc": "arch",
+   "tool": "check_cross_references",
+   "chars": 431,
+   "ok": true,
+   "err": "",
+   "sec": 0.0
+  },
+  {
+   "doc": "arch",
+   "tool": "check_schedule_marks",
+   "chars": 697,
+   "ok": true,
+   "err": "",
+   "sec": 0.0
+  },
+  {
+   "doc": "arch",
+   "tool": "drawing_geometry",
+   "chars": 64564,
+   "ok": true,
+   "err": "",
+   "sec": 2.1
+  },
+  {
+   "doc": "arch",
+   "tool": "drawing_geometry",
+   "chars": 81939,
+   "ok": true,
+   "err": "",
+   "sec": 1.2
+  },
+  {
+   "doc": "arch",
+   "tool": "render_page",
+   "chars": 662,
+   "ok": true,
+   "err": "",
+   "sec": 0.1
+  },
+  {
+   "doc": "arch",
+   "tool": "render_page_thumbnails",
+   "chars": 654,
+   "ok": true,
+   "err": "",
+   "sec": 0.5
+  },
+  {
+   "doc": "geotech",
+   "tool": "document_roles",
+   "chars": 8258,
+   "ok": true,
+   "err": "",
+   "sec": 0.0
+  },
+  {
+   "doc": "geotech",
+   "tool": "find_quantities",
+   "chars": 1579,
+   "ok": true,
+   "err": "",
+   "sec": 0.0
+  },
+  {
+   "doc": "geotech",
+   "tool": "search_document",
+   "chars": 3371,
+   "ok": true,
+   "err": "",
+   "sec": 0.0
+  },
+  {
+   "doc": "geotech",
+   "tool": "document_structure",
+   "chars": 11754,
+   "ok": true,
+   "err": "",
+   "sec": 0.0
+  },
+  {
+   "doc": "geotech",
+   "tool": "render_page",
+   "chars": 862,
+   "ok": true,
+   "err": "",
+   "sec": 0.0
+  },
+  {
+   "doc": "geotech",
+   "tool": "log_grid",
+   "chars": 1834,
+   "ok": true,
+   "err": "",
+   "sec": 0.0
+  },
+  {
+   "doc": "site",
+   "tool": "drawing_geometry",
+   "chars": 1258,
+   "ok": true,
+   "err": "",
+   "sec": 0.0
+  },
+  {
+   "doc": "site",
+   "tool": "drawing_geometry",
+   "chars": 1456,
+   "ok": true,
+   "err": "",
+   "sec": 0.0
+  },
+  {
+   "doc": "site",
+   "tool": "plan_symbols",
+   "chars": 994,
+   "ok": true,
+   "err": "",
+   "sec": 0.0
+  },
+  {
+   "doc": "site",
+   "tool": "find_quantities",
+   "chars": 1314,
+   "ok": true,
+   "err": "",
+   "sec": 0.0
+  },
+  {
+   "doc": "site",
+   "tool": "search_document",
+   "chars": 2248,
+   "ok": true,
+   "err": "",
+   "sec": 0.0
+  },
+  {
+   "doc": "site",
+   "tool": "render_page",
+   "chars": 656,
+   "ok": true,
+   "err": "",
+   "sec": 0.0
+  }
+ ]
+}

@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Схема базы данных ПД</title>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500;600&family=Noto+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --paper:#f5f5f5; --ink:#2d3142; --muted:#4f5d75; --soft:#5a6580;
+      --accent:#bf4520; --accent-tint:rgba(191,69,32,0.08);
+      --sans:'Geist',system-ui,sans-serif; --serif:'Instrument Serif','Noto Serif',serif; --mono:'Geist Mono',ui-monospace,monospace;
+    }
+    body{font-family:var(--sans);background:var(--paper);color:var(--ink);min-height:100vh;display:flex;align-items:center;justify-content:center;padding:3rem 2rem;}
+    .frame{max-width:1280px;width:100%;}
+    .diagram-container{width:100%;overflow-x:auto;}
+    .eyebrow{font-family:var(--mono);font-size:.66rem;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin-bottom:.5rem;}
+    h1{font-family:var(--serif);font-size:clamp(1.5rem,2.4vw + .75rem,2rem);font-weight:400;letter-spacing:-.02em;line-height:1.15;margin-bottom:1rem;}
+    .sub{font-family:var(--sans);font-size:.9rem;color:var(--muted);margin-bottom:1.4rem;}
+    svg{width:100%;min-width:1240px;display:block;}
+    svg text{font-family:'Geist Mono',ui-monospace,monospace;}
+    svg text.n{font-family:'Geist',system-ui,sans-serif;}
+    @media print{.diagram-container{overflow-x:visible;} svg{min-width:0;}}
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <p class="eyebrow">ER · База данных</p>
+    <h1>Как устроена база данных ПД (Supabase · pgvector)</h1>
+    <p class="sub">10 таблиц + 1 view · 3 зоны: иерархия объекта, версионность документов, извлечённые ТЭП. Ядро схемы — <b>document_versions</b> (оранжевый)</p>
+
+    <div class="diagram-container">
+    <svg viewBox="0 0 1240 820" xmlns="www.w3.org/2000/svg" role="img" aria-labelledby="db-er-title db-er-desc">
+      <title id="db-er-title">Схема базы данных проектной документации</title>
+      <desc id="db-er-desc">ER-модель: иерархия объекта (проект, строение, этап, подъезд), версии документов с родительской цепочкой, значения ТЭП с вариантами и аудитом.</desc>
+      <defs>
+        <marker id="er-arr" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0,8 3,0 6" fill="#4f5d75"/></marker>
+      </defs>
+
+      <rect width="100%" height="100%" fill="#f5f5f5"/>
+
+      <!-- ZONES -->
+      <rect x="40" y="108" width="440" height="648" rx="8" fill="rgba(45,49,66,0.02)" stroke="rgba(45,49,66,0.10)" stroke-width="0.8"/>
+      <rect x="60" y="114" width="120" height="12" rx="2" fill="#f5f5f5"/>
+      <text x="120" y="123" fill="#5a6580" font-size="7" text-anchor="middle" letter-spacing="0.14em">ИЕРАРХИЯ ОКС</text>
+
+      <rect x="560" y="108" width="520" height="236" rx="8" fill="rgba(45,49,66,0.02)" stroke="rgba(45,49,66,0.10)" stroke-width="0.8"/>
+      <rect x="580" y="114" width="150" height="12" rx="2" fill="#f5f5f5"/>
+      <text x="655" y="123" fill="#5a6580" font-size="7" text-anchor="middle" letter-spacing="0.14em">ДОКУМЕНТАЦИЯ · ВЕРСИИ</text>
+
+      <rect x="560" y="360" width="660" height="416" rx="8" fill="rgba(45,49,66,0.02)" stroke="rgba(45,49,66,0.10)" stroke-width="0.8"/>
+      <rect x="580" y="366" width="150" height="12" rx="2" fill="#f5f5f5"/>
+      <text x="655" y="375" fill="#5a6580" font-size="7" text-anchor="middle" letter-spacing="0.14em">ТЭП · ЭКСТРАКЦИЯ</text>
+
+      <!-- EDGES (до блоков) -->
+      <!-- projects -> buildings -->
+      <line x1="158" y1="280" x2="158" y2="420" stroke="#4f5d75" stroke-width="1.2" marker-end="url(#er-arr)"/>
+      <text x="150" y="296" fill="#4f5d75" font-size="8" text-anchor="end">1</text>
+      <text x="150" y="412" fill="#4f5d75" font-size="8" text-anchor="end">N</text>
+      <!-- projects -> stages -->
+      <line x1="248" y1="200" x2="296" y2="200" stroke="#4f5d75" stroke-width="1.2" marker-end="url(#er-arr)"/>
+      <text x="252" y="194" fill="#4f5d75" font-size="8">1</text>
+      <text x="288" y="194" fill="#4f5d75" font-size="8" text-anchor="end">N</text>
+      <!-- stages -> buildings (стилобат) -->
+      <path d="M296,240 H272 V460 H248" fill="none" stroke="#4f5d75" stroke-width="1" marker-end="url(#er-arr)"/>
+      <rect x="278" y="340" width="48" height="12" rx="2" fill="#f5f5f5"/>
+      <text x="302" y="349" fill="#5a6580" font-size="7" text-anchor="middle">stilobate</text>
+      <!-- buildings self parent -->
+      <path d="M68,452 H44 V492 H68" fill="none" stroke="#4f5d75" stroke-width="1" marker-end="url(#er-arr)"/>
+      <rect x="8" y="464" width="32" height="12" rx="2" fill="#f5f5f5"/>
+      <text x="24" y="473" fill="#5a6580" font-size="7" text-anchor="middle">parent</text>
+      <!-- buildings -> entrances -->
+      <line x1="248" y1="484" x2="296" y2="484" stroke="#4f5d75" stroke-width="1.2" marker-end="url(#er-arr)"/>
+      <text x="252" y="478" fill="#4f5d75" font-size="8">1</text>
+      <text x="288" y="478" fill="#4f5d75" font-size="8" text-anchor="end">N</text>
+      <!-- projects -> documents (верхний коридор) -->
+      <path d="M158,156 V140 H668 V156" fill="none" stroke="#4f5d75" stroke-width="1" marker-end="url(#er-arr)"/>
+      <rect x="152" y="132" width="12" height="12" rx="1" fill="#f5f5f5"/>
+      <text x="158" y="141" fill="#4f5d75" font-size="8" text-anchor="middle">1</text>
+      <rect x="652" y="131" width="12" height="12" rx="1" fill="#f5f5f5"/>
+      <text x="658" y="141" fill="#4f5d75" font-size="8" text-anchor="middle">N</text>
+      <!-- documents -> document_versions -->
+      <line x1="760" y1="240" x2="788" y2="240" stroke="#4f5d75" stroke-width="1.2" marker-end="url(#er-arr)"/>
+      <text x="762" y="234" fill="#4f5d75" font-size="8">1</text>
+      <text x="786" y="234" fill="#4f5d75" font-size="8" text-anchor="end">N</text>
+      <!-- document_versions self parent -->
+      <path d="M992,200 H1008 V230 H992" fill="none" stroke="#4f5d75" stroke-width="1" marker-end="url(#er-arr)"/>
+      <rect x="1010" y="206" width="52" height="12" rx="2" fill="#f5f5f5"/>
+      <text x="1036" y="215" fill="#5a6580" font-size="7" text-anchor="middle">parent</text>
+      <!-- document_versions -> tec_fields -->
+      <line x1="888" y1="312" x2="888" y2="420" stroke="#4f5d75" stroke-width="1.2" marker-end="url(#er-arr)"/>
+      <text x="880" y="328" fill="#4f5d75" font-size="8" text-anchor="end">1</text>
+      <text x="880" y="412" fill="#4f5d75" font-size="8" text-anchor="end">N</text>
+      <!-- catalog -> tec_fields -->
+      <line x1="758" y1="476" x2="788" y2="476" stroke="#4f5d75" stroke-width="1.2" marker-end="url(#er-arr)"/>
+      <text x="760" y="470" fill="#4f5d75" font-size="8">1</text>
+      <text x="786" y="470" fill="#4f5d75" font-size="8" text-anchor="end">N</text>
+      <!-- tec_fields -> variants -->
+      <line x1="988" y1="476" x2="1024" y2="476" stroke="#4f5d75" stroke-width="1.2" marker-end="url(#er-arr)"/>
+      <text x="990" y="470" fill="#4f5d75" font-size="8">1</text>
+      <text x="1022" y="470" fill="#4f5d75" font-size="8" text-anchor="end">N</text>
+      <!-- tec_fields -> history (пунктир, без FK) -->
+      <line x1="888" y1="574" x2="888" y2="620" stroke="#4f5d75" stroke-width="1" stroke-dasharray="4,3" marker-end="url(#er-arr)"/>
+      <text x="880" y="602" fill="#4f5d75" font-size="8" text-anchor="end">1:N</text>
+      <!-- tec_fields -> view (пунктир) -->
+      <path d="M960,574 V588 Q960,596 968,596 H1096 Q1104,596 1104,604 V620" fill="none" stroke="#4f5d75" stroke-width="1" stroke-dasharray="4,3" marker-end="url(#er-arr)"/>
+
+      <!-- ============ БЛОКИ ============ -->
+      <!-- projects -->
+      <rect x="68" y="156" width="180" height="124" rx="6" fill="#ffffff" stroke="#2d3142" stroke-width="1"/>
+      <rect x="68" y="156" width="180" height="26" rx="6" fill="rgba(45,49,66,0.05)"/>
+      <text class="n" x="80" y="173" font-size="11" font-weight="600" fill="#2d3142">PROJECTS · проект</text>
+      <g font-size="8" fill="#4f5d75">
+        <text x="80" y="198" fill="#2d3142"># id · uuid</text>
+        <text x="80" y="213">code · unique</text>
+        <text x="80" y="228">name</text>
+        <text x="80" y="243">oks_type</text>
+        <text x="80" y="258">fno_group_code</text>
+        <text x="80" y="273">lifecycle_phase</text>
+      </g>
+
+      <!-- stages -->
+      <rect x="296" y="156" width="160" height="109" rx="6" fill="#ffffff" stroke="#2d3142" stroke-width="1"/>
+      <rect x="296" y="156" width="160" height="26" rx="6" fill="rgba(45,49,66,0.05)"/>
+      <text class="n" x="308" y="173" font-size="11" font-weight="600" fill="#2d3142">STAGES · этапы</text>
+      <g font-size="8" fill="#4f5d75">
+        <text x="308" y="198" fill="#2d3142"># id</text>
+        <text x="308" y="213">→ project_id</text>
+        <text x="308" y="228">→ stilobate_id</text>
+        <text x="308" y="243">stage_number</text>
+        <text x="308" y="258">status</text>
+      </g>
+
+      <!-- buildings -->
+      <rect x="68" y="420" width="180" height="139" rx="6" fill="#ffffff" stroke="#2d3142" stroke-width="1"/>
+      <rect x="68" y="420" width="180" height="26" rx="6" fill="rgba(45,49,66,0.05)"/>
+      <text class="n" x="80" y="437" font-size="11" font-weight="600" fill="#2d3142">BUILDINGS · строения</text>
+      <g font-size="8" fill="#4f5d75">
+        <text x="80" y="462" fill="#2d3142"># id</text>
+        <text x="80" y="477">→ project_id</text>
+        <text x="80" y="492">parent_building_id</text>
+        <text x="80" y="507">→ stilobate_id</text>
+        <text x="80" y="522">→ stage_id</text>
+        <text x="80" y="537">kind: стилобат/секция</text>
+        <text x="80" y="552">floors_count</text>
+      </g>
+
+      <!-- entrances -->
+      <rect x="296" y="420" width="160" height="109" rx="6" fill="#ffffff" stroke="#2d3142" stroke-width="1"/>
+      <rect x="296" y="420" width="160" height="26" rx="6" fill="rgba(45,49,66,0.05)"/>
+      <text class="n" x="308" y="437" font-size="11" font-weight="600" fill="#2d3142">ENTRANCES · подъезды</text>
+      <g font-size="8" fill="#4f5d75">
+        <text x="308" y="462" fill="#2d3142"># id</text>
+        <text x="308" y="477">→ building_id</text>
+        <text x="308" y="492">entrance_number</text>
+        <text x="308" y="507">apartments_count</text>
+        <text x="308" y="522">lifts_count</text>
+      </g>
+
+      <!-- documents -->
+      <rect x="576" y="156" width="184" height="124" rx="6" fill="#ffffff" stroke="#2d3142" stroke-width="1"/>
+      <rect x="576" y="156" width="184" height="26" rx="6" fill="rgba(45,49,66,0.05)"/>
+      <text class="n" x="588" y="173" font-size="11" font-weight="600" fill="#2d3142">DOCUMENTS · документы</text>
+      <g font-size="8" fill="#4f5d75">
+        <text x="588" y="198" fill="#2d3142"># id</text>
+        <text x="588" y="213">→ project_id</text>
+        <text x="588" y="228">→ building_id</text>
+        <text x="588" y="243">→ stage_id</text>
+        <text x="588" y="258">code · unique</text>
+        <text x="588" y="273">→ current_version_id</text>
+      </g>
+
+      <!-- document_versions (ядро) -->
+      <rect x="788" y="156" width="204" height="156" rx="6" fill="rgba(191,69,32,0.08)" stroke="#bf4520" stroke-width="1.2"/>
+      <rect x="788" y="156" width="204" height="26" rx="6" fill="rgba(191,69,32,0.14)"/>
+      <text class="n" x="800" y="173" font-size="11" font-weight="600" fill="#bf4520">DOCUMENT_VERSIONS</text>
+      <text x="800" y="189" font-size="8" fill="#bf4520">версии ПД (v1, v2, v3…)</text>
+      <g font-size="8" fill="#4f5d75">
+        <text x="800" y="206" fill="#2d3142"># id</text>
+        <text x="800" y="221">→ document_id · project_id</text>
+        <text x="800" y="251">status · approved / sup.</text>
+        <text x="800" y="266">file_path</text>
+        <text x="800" y="281">valid_from · valid_to</text>
+        <text x="800" y="296">metadata · jsonb</text>
+      </g>
+
+      <!-- tec_field_catalog -->
+      <rect x="588" y="420" width="170" height="140" rx="6" fill="#ffffff" stroke="#2d3142" stroke-width="1"/>
+      <rect x="588" y="420" width="170" height="26" rx="6" fill="rgba(45,49,66,0.05)"/>
+      <text class="n" x="600" y="437" font-size="11" font-weight="600" fill="#2d3142">TEC_FIELD_CATALOG</text>
+      <text x="600" y="453" font-size="8" fill="#4f5d75">справочник ТЭП · 93</text>
+      <g font-size="8" fill="#4f5d75">
+        <text x="600" y="468" fill="#2d3142"># field_code</text>
+        <text x="600" y="483">field_name</text>
+        <text x="600" y="498">field_group · 7</text>
+        <text x="600" y="513">unit · value_type</text>
+        <text x="600" y="528">fno_groups · 928/пр</text>
+        <text x="600" y="543">norm_ref</text>
+      </g>
+
+      <!-- tec_fields -->
+      <rect x="788" y="420" width="200" height="154" rx="6" fill="#ffffff" stroke="#2d3142" stroke-width="1"/>
+      <rect x="788" y="420" width="200" height="26" rx="6" fill="rgba(45,49,66,0.05)"/>
+      <text class="n" x="800" y="437" font-size="11" font-weight="600" fill="#2d3142">TEC_FIELDS · значения ТЭП</text>
+      <g font-size="8" fill="#4f5d75">
+        <text x="800" y="462" fill="#2d3142"># id</text>
+        <text x="800" y="477">→ document_version_id</text>
+        <text x="800" y="492">→ project_id · building</text>
+        <text x="800" y="522">field_code → catalog</text>
+        <text x="800" y="537">field_data · jsonb</text>
+        <text x="800" y="552">confidence · needs_review</text>
+        <text x="800" y="567">embedding · HNSW 1024</text>
+      </g>
+
+      <!-- tec_field_variants -->
+      <rect x="1024" y="420" width="160" height="124" rx="6" fill="rgba(45,49,66,0.02)" stroke="rgba(45,49,66,0.30)" stroke-width="1" stroke-dasharray="4,3"/>
+      <rect x="1024" y="420" width="160" height="26" rx="6" fill="rgba(45,49,66,0.04)"/>
+      <text class="n" x="1036" y="437" font-size="11" font-weight="600" fill="#2d3142">TEC_FIELD_VARIANTS</text>
+      <g font-size="8" fill="#4f5d75">
+        <text x="1036" y="462" fill="#2d3142"># id · варианты LLM</text>
+        <text x="1036" y="477">→ tec_field_id</text>
+        <text x="1036" y="492">variant_index</text>
+        <text x="1036" y="507">value · jsonb</text>
+        <text x="1036" y="522">confidence</text>
+        <text x="1036" y="537">is_selected</text>
+      </g>
+
+      <!-- tec_field_history -->
+      <rect x="788" y="620" width="200" height="76" rx="6" fill="rgba(45,49,66,0.05)" stroke="#4f5d75" stroke-width="1"/>
+      <text class="n" x="800" y="637" font-size="10" font-weight="600" fill="#2d3142">TEC_FIELD_HISTORY</text>
+      <text x="800" y="651" font-size="8" fill="#4f5d75">аудит правок · append-only</text>
+      <g font-size="8" fill="#4f5d75">
+        <text x="800" y="669" fill="#2d3142"># id · bigserial</text>
+        <text x="800" y="684">operation · old/new · actor</text>
+      </g>
+
+      <!-- view -->
+      <rect x="1024" y="620" width="160" height="76" rx="6" fill="rgba(45,49,66,0.02)" stroke="#4f5d75" stroke-width="1" stroke-dasharray="4,3"/>
+      <text class="n" x="1036" y="637" font-size="10" font-weight="600" fill="#2d3142">v_tec_fields_current</text>
+      <text x="1036" y="651" font-size="8" fill="#4f5d75">view · актуальные ТЭП</text>
+      <g font-size="8" fill="#4f5d75">
+        <text x="1036" y="669">по current_version_id</text>
+        <text x="1036" y="684">→ чтение инспектора</text>
+      </g>
+
+      <!-- legend -->
+      <g font-size="8" fill="#5a6580">
+        <rect x="40" y="794" width="10" height="10" rx="2" fill="#ffffff" stroke="#2d3142"/>
+        <text x="56" y="803">таблица</text>
+        <rect x="120" y="794" width="10" height="10" rx="2" fill="rgba(191,69,32,0.08)" stroke="#bf4520"/>
+        <text x="136" y="803">ядро версионности</text>
+        <rect x="256" y="794" width="10" height="10" rx="2" fill="rgba(45,49,66,0.02)" stroke="#4f5d75" stroke-dasharray="3,2"/>
+        <text x="272" y="803">view / варианты / аудит</text>
+        <text x="456" y="803"># PK</text>
+        <text x="496" y="803">→ FK</text>
+        <text x="540" y="803">пунктир = без hard-FK</text>
+        <text x="820" y="803">1—2 — один стилобат = один этап (unique) · uq_tec_field_target — одно значение на цель</text>
+      </g>
+    </svg>
+    </div>
+  </div>
+</body>
+</html>
