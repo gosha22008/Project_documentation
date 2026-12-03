@@ -32,7 +32,9 @@ SYNONYMS = {
     "floors_count": ["этажность", "этажей", "сколько этажей", "этажность здания"],
     "floors_underground_count": ["подземных этажей", "подвальных этажей", "подземный этаж", "сколько подвальных"],
     "total_area": ["общая площадь", "общая площадь здания", "площадь здания"],
-    "residential_area": ["жилая площадь", "площадь жилых", "жилые площади"],
+    "residential_area": ["жилая площадь", "площадь жилых", "жилые площади",
+                         "общая площадь квартир", "площадь квартир",
+                         "общая площадь жилых помещений", "площадь жилых помещений"],
     "residential_premises_count": ["количество квартир", "квартир", "квартиров"],
     "apartments_1k": ["однокомнатных", "1-комнатных", "однушек"],
     "apartments_2k": ["двухкомнатных", "2-комнатных"],
@@ -78,6 +80,13 @@ SYNONYMS = {
 def _norm(s: str) -> str:
     return " ".join(s.lower().replace("—", " ").split())
 
+
+def _canon_unit(u: str) -> str:
+    u = (u or "").replace(" ", "").lower()
+    return {"кв.м": "м²", "м2": "м²", "м²": "м²", "куб.м": "м³", "м3": "м³", "м³": "м³"}.get(u, u)
+
+
+
 _SYNONYMS_NORM = {}
 for code, syns in SYNONYMS.items():
     for s in syns:
@@ -94,6 +103,12 @@ def match_field_codes(query: str) -> list:
     # «общая площадь участка» -> только участок, не площадь здания
     if "участ" in q:
         hits = [h for h in hits if h["field_code"] != "total_area"]
+    # «площадь квартир» -> площадь, а не количество; residential_area — первым
+    if "площад" in q:
+        hits = [h for h in hits if not h["field_code"].endswith("_count")]
+        if "квартир" in q:
+            hits = [h for h in hits if h["field_code"] not in ("residential_area", "total_area", "living_area")]
+            hits.insert(0, {"field_code": "residential_area", "synonym": "площадь квартир"})
     return hits
 
 
@@ -120,8 +135,8 @@ def structural_search(cur, query: str, project: str = None, oks_kind: str = None
     out = []
     ph = ",".join(["%s"] * len(codes))
     q = f"""
-        select distinct on (c.field_code, c.project)
-               c.field_code, c.field_value, c.doc_key, c.project, c.page, c.chunk_text
+        select c.field_code, c.field_value, c.doc_key, c.project, c.page, c.chunk_text,
+               k.field_name as cat_name, k.unit as cat_unit
         from rag_chunks c
         join tec_field_catalog k on k.field_code = c.field_code
         where c.doc_type = 'tep_field' and c.field_code in ({ph})
@@ -135,21 +150,36 @@ def structural_search(cur, query: str, project: str = None, oks_kind: str = None
         q += " and k.oks_types && %s"
         params.append(arr)
     q += (
-        " order by c.field_code, c.project,"
+        " order by c.field_code,"
         " (c.field_value->>'confidence')::float desc nulls last,"
         " coalesce((c.field_value->>'needs_review')::boolean, true),"
-        " c.doc_key"
+        " c.doc_key, c.page"
     )
     cur.execute(q, params)
-    for code, fv, doc_key, proj, page, text in cur.fetchall():
+    seen, per_code = set(), {}
+    import re as _re
+    for code, fv, doc_key, proj, page, text, cat_name, cat_unit in cur.fetchall():
+        fv = fv or {}
+        fname = fv.get("field_name")
+        raw = fv.get("raw_name") or (fname if fname and fname != cat_name else None)
+        unit = fv.get("unit") or cat_unit
+        nr = fv.get("needs_review")
+        if raw and "в т.ч" in raw.lower() and len(_re.findall(r"\d+[.,]\d+", raw)) >= 2:
+            nr = True
+        key = (code, fv.get("value"), _canon_unit(unit))
+        if key in seen or per_code.get(code, 0) >= 5:
+            continue
+        seen.add(key)
+        per_code[code] = per_code.get(code, 0) + 1
         out.append({
             "field_code": code,
-            "value": fv.get("value") if fv else None,
-            "unit": (fv or {}).get("unit"),
-            "items": (fv or {}).get("items"),
-            "needs_review": (fv or {}).get("needs_review"),
-            "confidence": (fv or {}).get("confidence"),
-            "field_name": (fv or {}).get("field_name"),
+            "value": fv.get("value"),
+            "unit": unit,
+            "items": fv.get("items"),
+            "needs_review": nr,
+            "confidence": fv.get("confidence"),
+            "field_name": cat_name or fname,
+            "raw_name": raw,
             "project": proj,
             "source": doc_key.split("/")[-1],
             "full_doc_key": doc_key,

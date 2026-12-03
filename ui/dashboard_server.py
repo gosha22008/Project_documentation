@@ -45,6 +45,17 @@ def _project_code(pj):
     return parts[1].split("-")[0] if len(parts) > 1 else ""
 
 
+def _canon_unit(u):
+    u = (u or "").replace(" ", "").lower()
+    return {"кв.м": "м²", "м2": "м²", "м²": "м²", "куб.м": "м³", "м3": "м³", "м³": "м³"}.get(u, u)
+
+
+def _unit(u):
+    """«—»/«-» в каталоге — заглушка «единицы нет», а не единица для показа."""
+    u = (u or "").strip()
+    return "" if u in ("—", "–", "-") else u
+
+
 def _file_bytes(rel_key):
     """Файл ROOT/rel_key в байтах; None, если его нет.
 
@@ -291,7 +302,7 @@ def _connect():
 
 
 def _item_str(i):
-    u = (i.get("unit") or "").strip()
+    u = _unit(i.get("unit"))
     v = i.get("value")
     base = f"{i.get('name','')}={v}"
     return base + f" {u}" if u else base
@@ -398,7 +409,7 @@ def _fmt_value(fv):
     items = fv.get("items")
     vals = fv.get("values")
     if val is not None:
-        u = fv.get("unit") or ""
+        u = _unit(fv.get("unit"))
         alt = fv.get("alt_values")
         s = f"{val} {u}".strip()
         if alt:
@@ -532,8 +543,8 @@ def _cad_digits(s) -> str:
 
 
 def _extract_cadastrals(text: str) -> list:
-    """Кадастровые номера РФ в вопросе: 77:03:0007004:1003 (с разделителями)."""
-    return re.findall(r"\b\d{2}:\d{2}:\d{6,7}:\d{1,6}\b", text or "")
+    """Кадастровые номера РФ в вопросе (участок — 3 части, ОКС — 4)."""
+    return re.findall(r"\b\d{2}:\d{2}:\d{6,7}(?::\d{1,6})?\b", text or "")
 
 
 def resolve_project(query: str) -> dict:
@@ -611,6 +622,13 @@ _SECTION_ORDER = {str(i): i for i in range(1, 13)}
 _SECTION_ORDER["10.1"] = 10.5
 
 
+def _tep_sort_key(r):
+    """Раздел ПД → обязательные (О) → остальные → название."""
+    return (_SECTION_ORDER.get(r.get("section"), 99),
+            0 if r.get("status") == "О" else 1,
+            (r.get("name") or "").lower())
+
+
 def _oks_kind_for(conn, project):
     code = _project_code(project) or ("OTHER" if project == "Прочее" else "")
     cur = conn.cursor()
@@ -650,14 +668,27 @@ def api_tep(project=None, all_fields=True, query=None):
             project = resolution["candidates"][0]["project"]
     conn = _connect()
     cur = conn.cursor()
+    cur.execute("select field_code, field_name, unit, status from tec_field_catalog")
+    cat_map = {c: (n, u, s) for c, n, u, s in cur.fetchall()}
     q = """
         select c.field_code,
                cat.field_name as cat_name, cat.field_group, cat.unit as cat_unit,
                c.field_value, c.project, c.doc_key, c.page, c.chunk_text,
                coalesce(c.section_code, c.field_value->>'section_code') as section_code,
-               cat.status
+               cat.status,
+               pg.ps->>'section_code' as page_section,
+               pg.ps->>'section_status' as page_status
         from rag_chunks c
         left join tec_field_catalog cat on cat.field_code = c.field_code
+        left join lateral (
+            select p.page_sections -> c.page::text as ps
+            from rag_chunks p
+            where p.doc_type = 'pdf_page' and p.doc_key = c.doc_key
+              and c.page is not null
+              and (p.page = c.page or p.pages @> jsonb_build_array(c.page))
+            order by (p.page = c.page) desc
+            limit 1
+        ) pg on true
         where c.doc_type = 'tep_field'
     """
     params = []
@@ -671,53 +702,74 @@ def api_tep(project=None, all_fields=True, query=None):
           " (c.field_value->>'value') is null, c.doc_key, c.id")
     cur.execute(q, params)
     rows, seen = [], set()
-    for code, cname, group, cunit, fv, proj, doc_key, page, ctext, section, status in cur.fetchall():
+    for (code, cname, group, cunit, fv, proj, doc_key, page, ctext,
+         section, status, page_section, page_status) in cur.fetchall():
         fv = fv or {}
         base_name = cname or fv.get("field_name") or code
-        base_unit = fv.get("unit") or cunit
+        base_unit = _unit(fv.get("unit")) or _unit(cunit)
         conf = fv.get("confidence")
         nr = fv.get("needs_review") or False
         src = (doc_key or "").split("/")[-1]
-        section = section or "other"
+        doc_section = section or "other"
+        # Раздел показываем по странице-источнику, если она размечена;
+        # иначе — раздел документа. Страница без раздела — отдельная пометка.
+        section = page_section or doc_section
+        unclassified_page = page_status == "unclassified"
         # Несколько значений (values/items) — каждое отдельной строкой с именем и источником.
         subs = fv.get("values") or fv.get("items")
         if subs:
             for v in subs:
                 val = v.get("value")
                 raw = v.get("raw_value")
-                unit = v.get("unit") if v.get("unit") is not None else base_unit
+                unit = _unit(v.get("unit")) if v.get("unit") is not None else base_unit
                 display = val if val is not None else raw
-                name = v.get("name") or base_name
+                sub_name = v.get("name") or base_name
+                sub_code = ("residential_area" if code == "total_area" and "квартир" in sub_name.lower()
+                            else code)
+                cat_name, cat_unit, cat_status = cat_map.get(sub_code, (None, None, None))
+                unit = unit or _unit(cat_unit)
                 row = {
-                    "field_code": code, "name": name, "field_name": name, "group": group,
+                    "field_code": sub_code, "name": cat_name or sub_name,
+                    "field_name": cat_name or sub_name,
+                    "raw_name": sub_name, "group": group,
                     "section": section, "section_name": _SECTION_NAMES.get(section, section),
-                    "status": status, "custom": code.startswith("custom_"),
+                    "doc_section": doc_section, "page_section": page_section,
+                    "page_status": page_status, "unclassified_page": unclassified_page,
+                    "status": cat_status or status, "custom": sub_code.startswith("custom_"),
                     "unit": unit,
                     "value": (f"{display} {unit or ''}".strip() if display is not None else None),
                     "json_value": {"value": val, "unit": unit, "raw_value": raw,
                                    "confidence": conf, "needs_review": nr},
                     "confidence": conf, "needs_review": nr, "project": proj, "source": src,
                     "doc": doc_key or "", "page": page,
-                    "text": (f"Показатель (ТЭП): {name} = "
+                    "text": (f"Показатель (ТЭП): {sub_name} = "
                              f"{display if display is not None else ''} {unit or ''}".strip()),
                 }
-                key = (proj, code, row["value"], unit)
+                key = (proj, sub_code, val if val is not None else raw, _canon_unit(unit))
                 if key not in seen:
                     seen.add(key); rows.append(row)
         else:
+            display_name = cname or fv.get("field_name") or code
+            fname = fv.get("field_name")
+            raw = fv.get("raw_name") or (fname if fname and fname != display_name else None)
+            if raw and "в т.ч" in raw.lower() and len(re.findall(r"\d+[.,]\d+", raw)) >= 2:
+                nr = True
             row = {
-                "field_code": code, "name": base_name,
-                "field_name": fv.get("field_name") or cname or code, "group": group,
+                "field_code": code, "name": display_name,
+                "field_name": display_name, "raw_name": raw or display_name, "group": group,
                 "section": section, "section_name": _SECTION_NAMES.get(section, section),
+                "doc_section": doc_section, "page_section": page_section,
+                "page_status": page_status, "unclassified_page": unclassified_page,
                 "status": status, "custom": code.startswith("custom_"),
                 "unit": base_unit, "value": _fmt_value(fv), "json_value": fv,
                 "confidence": conf, "needs_review": nr, "project": proj, "source": src,
                 "doc": doc_key or "", "page": page, "text": ctext or "",
             }
-            key = (proj, code, row["value"], base_unit)
+            key = (proj, code, fv.get("value") if fv.get("value") is not None else fv.get("raw_value"),
+                   _canon_unit(base_unit))
             if key not in seen:
                 seen.add(key); rows.append(row)
-    rows.sort(key=lambda r: (_SECTION_ORDER.get(r["section"], 99), r["name"]))
+    rows.sort(key=_tep_sort_key)
     grouped = {}
     for r in rows:
         code = _project_code(r.get("project") or "?") or ("OTHER" if r.get("project") == "Прочее" else "?")
@@ -732,10 +784,15 @@ def api_tep(project=None, all_fields=True, query=None):
             sec_map.setdefault(r["section"], []).append(r)
         sections = []
         for s in sorted(sec_map, key=lambda x: _SECTION_ORDER.get(x, 99)):
-            fields = sec_map[s]
+            # Внутри раздела: сначала обязательные (О), затем все остальные.
+            fields = sorted(sec_map[s], key=lambda r: (
+                0 if r.get("status") == "О" else 1,
+                (r.get("name") or "").lower()))
             sections.append({
                 "section": s, "name": _SECTION_NAMES.get(s, s),
                 "count": len(fields), "fields": fields,
+                "mandatory_count": sum(1 for f in fields if f.get("status") == "О"),
+                "other_count": sum(1 for f in fields if f.get("status") != "О"),
                 "mandatory_total": total.get(s, 0),
                 "mandatory_found": found.get(s, 0),
             })
@@ -1135,27 +1192,53 @@ function subRowsHtml(items,r){
 function ctxTepLine(f){
   const items=f.items||((f.json_value||{}).items)||null;
   const head=`- ${f.name} (${f.field_code})`+(f.confidence!=null?` [conf ${f.confidence}]`:'')
-    +(f.needs_review?' [ПРОВЕРИТЬ]':'')+` [проект: ${projCode(f.project)}] [источник: ${f.source||''}]`;
+    +(f.needs_review?' [ПРОВЕРИТЬ]':'')+` [раздел: ${f.section||'other'}]`
+    +(f.unclassified_page?' [страница без раздела]':'')
+    +` [проект: ${projCode(f.project)}] [источник: ${f.source||''}]`;
   if(items&&items.length)
     return head+':\n'+items.map(i=>`    • ${i.name||''} = ${i.value??''}${i.unit?' '+i.unit:''}`).join('\n');
   return head+` = ${f.value??''}`;
+}
+let _secSeq=0;
+function tepRowHtml(f){
+  const iv=(f.json_value||{}).items||(f.json_value||{}).values;
+  const st=f.status||'';
+  const stb=st==='О'?'<span class="badge b-ok">О</span>':st==='У'?'<span class="badge b-info">У</span>':st?'<span class="badge">'+esc(st)+'</span>':'';
+  const rn=(f.raw_name&&f.raw_name!==f.name)?`<div class="small mut">вариант: ${esc(f.raw_name)}</div>`:'';
+  const uncl=f.unclassified_page?'<span class="badge b-warn" title="Страница-источник не отнесена к разделу ПД">страница без раздела</span>':'';
+  const sec=f.section_name?`<div class="small mut">раздел: ${esc(f.section_name)}</div>`:'';
+  const needUnit=f.unit&&!String(f.value||'').includes(f.unit);
+  return `<tr><td><code>${esc(f.field_code)}</code> ${stb}${f.custom?'<span class="badge b-warn">custom</span>':''}${f.needs_review?'<span class="badge b-warn">review</span>':''}${uncl}<div class="small">${esc(f.name)}</div>${rn}${sec}</td>
+    <td><b>${esc(f.value)}</b>${(!iv&&needUnit)?` <span class="mut small">${esc(f.unit)}</span>`:''}</td>
+    <td class="src">${srcLink(f)}</td></tr>`;
+}
+function toggleOthers(id,btn){
+  const el=document.getElementById(id);
+  const open=el.style.display==='none';
+  el.style.display=open?'':'none';
+  btn.textContent=(open?'скрыть':'показать')+' остальные ('+(btn.dataset.n||'')+')';
 }
 function renderProjectSections(g){
   const secs=(g.sections||[]).map(s=>{
     const cov=s.mandatory_total?`${s.mandatory_found}/${s.mandatory_total}`:'—';
     const done=s.mandatory_total>0 && s.mandatory_found>=s.mandatory_total;
-    const rows=(s.fields||[]).map(f=>{
-      const iv=(f.json_value||{}).items||(f.json_value||{}).values;
-      const st=f.status||'';
-      const stb=st==='О'?'<span class="badge b-ok">О</span>':st==='У'?'<span class="badge b-info">У</span>':st?'<span class="badge">'+esc(st)+'</span>':'';
-      return `<tr><td><code>${esc(f.field_code)}</code> ${stb}${f.custom?'<span class="badge b-warn">custom</span>':''}${f.needs_review?'<span class="badge b-warn">review</span>':''}<div class="small">${esc(f.name)}</div></td>
-        <td><b>${esc(f.value)}</b>${(!iv&&f.unit)?` <span class="mut small">${esc(f.unit)}</span>`:''}</td>
-        <td class="src">${srcLink(f)}</td></tr>`;
-    }).join('');
+    const fields=s.fields||[];
+    const mand=fields.filter(f=>f.status==='О');
+    const others=fields.filter(f=>f.status!=='О');
+    const head='<tr><th>показатель / код / статус</th><th>значение</th><th>источник</th></tr>';
+    const mrows=mand.length?`<table>${head}${mand.map(tepRowHtml).join('')}</table>`
+      :'<div class="small mut" style="margin:4px 0">обязательных ТЭПов в разделе не найдено</div>';
+    let otherBlock='';
+    if(others.length){
+      const id='sec-'+g.code+'-'+(++_secSeq);
+      otherBlock=`<div class="row" style="margin:8px 0 4px">
+        <button class="act" type="button" data-n="${others.length}" onclick="toggleOthers('${id}',this)">показать остальные (${others.length})</button></div>
+        <div id="${id}" style="display:none"><table>${head}${others.map(tepRowHtml).join('')}</table></div>`;
+    }
     return `<div class="panelbox" style="margin:8px 0">
       <h3>${esc(s.name)} <span class="mut small">— ${s.count} показ.; обязательных ${cov}</span>
       ${s.mandatory_total?(done?'<span class="badge b-ok">все обязательные найдены</span>':'<span class="badge b-warn">не все обязательные</span>'):''}</h3>
-      <table><tr><th>показатель / код / статус</th><th>значение</th><th>источник</th></tr>${rows}</table></div>`;
+      ${mrows}${otherBlock}</div>`;
   }).join('');
   return `<div class="row" style="margin:10px 0 4px"><span class="badge b-info">проект ${esc(g.code)}</span>
     <span class="small">${esc(g.name)}</span>
@@ -1172,7 +1255,8 @@ function renderStruct(rows){
     `<div class="row" style="margin:8px 0 4px"><span class="badge b-info">проект ${esc(code)}</span><span class="mut small">${rs.length} показ.</span></div>
      <table><tr><th>field_code</th><th>значение</th><th class="num">conf</th><th>флаг</th><th>источник</th></tr>`+
     rs.map(r=>{const items=r.items||((r.json_value||{}).items)||((r.json_value||{}).values)||null;
-      return `<tr><td><code>${esc(r.field_code)}</code>${(items&&items.length)?` <span class="badge b-info">${items.length} под-ТЭП</span>`:''}</td>
+      const rn=(r.raw_name&&r.raw_name!==r.field_name)?`<div class="small mut">вариант: ${esc(r.raw_name)}</div>`:'';
+      return `<tr><td><code>${esc(r.field_code)}</code>${rn}${(items&&items.length)?` <span class="badge b-info">${items.length} под-ТЭП</span>`:''}</td>
      <td>${(items&&items.length)?'<span class="mut">↓</span>':`<b>${fmtVal(r.value)}</b>`}${(!items&&r.unit)?` <span class="mut small">${esc(r.unit)}</span>`:''}</td>
      <td class="num">${fmtN(r.conf!=null?r.conf:(r.confidence!=null?r.confidence:null))}</td>
      <td>${r.needs_review?'<span class="badge b-warn">needs_review</span>':'<span class="badge b-ok">ок</span>'}</td>

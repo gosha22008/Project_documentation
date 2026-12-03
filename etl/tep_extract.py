@@ -43,6 +43,12 @@ UNIT_RE = re.compile(
     r"%|доли|дн\.?|мес\.?|лет|мин|дБА|чел\.-дн\.)", re.I)
 NUM_RE = re.compile(r"-?\d[\d\s\u00a0]*(?:[.,]\d+)?")
 HEADERS = {"наименование", "показатель", "ед. изм.", "ед.изм", "№ п/п", "значение", "примечание", "единица измерения"}
+# Идентификаторы с фиксированным форматом: числовой парсер строки принимает
+# номер страницы/строки, поэтому берём значение только по шаблону.
+_ID_RX = {
+    "cadastral_number": re.compile(r"\b\d{2}:\d{2}:\d{6,7}(?::\d{1,6})?\b"),
+    "cadastral_engineer_snils": re.compile(r"\b\d{3}-\d{3}-\d{3}[ -]\d{2}\b"),
+}
 CTX = ("технико-экономическ", "тэп", "показател", "характеристик", "наименование", "ед. изм", "№ п/п")
 
 
@@ -269,6 +275,25 @@ def _rows_for_page(text, matcher, section=None):
         if not _is_te(r["name"]) or len(r["name"].split()) > 16:
             continue
         code, custom = matcher.match(r["name"])
+        id_rx = _ID_RX.get(code)
+        if id_rx:
+            # Строковый парсер мог разрезать «77:01:0002022» на имя и значение —
+            # поэтому ищем идентификатор и в исходном тексте страницы.
+            m = next((x for x in (id_rx.search(r["name"] or ""),
+                                  id_rx.search(r.get("value_raw") or ""),
+                                  id_rx.search(text or "")) if x), None)
+            if not m:
+                continue
+            value = m.group(0)
+            key = (code, value, "")
+            if key in seen:
+                continue
+            seen.add(key)
+            out.append({"field_code": code, "custom": False,
+                        "field_name": matcher.codes.get(code, {}).get("name") or r["name"],
+                        "raw_name": r["name"], "value": value, "raw_value": value, "unit": "",
+                        "confidence": 0.9})
+            continue
         if not _accept(r, not custom, context):
             continue
         unit = r["unit"] or (matcher.codes.get(code, {}).get("unit") or "")

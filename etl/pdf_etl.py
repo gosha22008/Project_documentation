@@ -46,6 +46,7 @@ from pathlib import Path
 from typing import Any, Dict, List, Optional, Tuple
 
 from etl import config as etl_config
+from etl.section_classify import classify_page
 
 logger = logging.getLogger(__name__)
 
@@ -251,12 +252,17 @@ def _extract_pdf(path: Path, images_dir: Optional[Path], enable_tables: bool = T
                 {"page": page_no, **t} for t in tables
             )
 
+            section = classify_page(text, str(path))
             pages_meta.append({
                 "page": page_no,
                 "chars": len(text.strip()),
                 "tables": len(tables),
                 "images": len(page_images),
                 "textless": len(text.strip()) < etl_config.PDF_TEXT_PAGE_MIN_CHARS,
+                "section_code": section["section_code"],
+                "section_label": section["section_label"],
+                "section_status": section["section_status"],
+                "section_source": section["section_source"],
             })
 
         markdown = "\n".join(markdown_parts).strip()

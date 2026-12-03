@@ -33,6 +33,7 @@ from etl import config as etl_config
 PROJECT_ROOT = etl_config.PROJECT_ROOT
 from etl.config import DB, EMBED_API, EMBED_MODEL
 from etl.pdf_tep import chunks_from_pdf_result
+from etl.section_classify import SECTION_NAMES, classify_page
 BATCH = 24  # 24×1200 симв. держится под лимитом сервиса (413 на длинных)
 
 # 5 ключевых PDF-документов из реального корпуса
@@ -63,6 +64,37 @@ MAX_PAGE_CHARS = 4000  # жёсткий предел чанка: огромны�
                       # docling разворачивает в мегабайты — в RAG они бесполезны
 
 
+def _page_sections(result: dict, pages: dict, rel_path: str) -> dict:
+    """page -> пометка раздела ПД (из pdf_etl.pages[] или по тексту страницы)."""
+    meta = {p.get("page"): p for p in (result.get("pages") or [])}
+    out = {}
+    for pno, txt in pages.items():
+        m = meta.get(pno) or {}
+        if m.get("section_status"):
+            out[pno] = {k: m.get(k) for k in
+                        ("section_code", "section_label", "section_status", "section_source")}
+        else:
+            out[pno] = classify_page(txt, rel_path)
+    return out
+
+
+def _chunk_section(page_sections: dict, pnos: list) -> dict:
+    """Одна пометка на чанк: classified / partial / mixed / unclassified."""
+    ps = [page_sections[p] for p in pnos]
+    codes = {x.get("section_code") for x in ps if x.get("section_code")}
+    if len(codes) == 1:
+        code = next(iter(codes))
+        status = "classified" if all(x.get("section_code") for x in ps) else "partial"
+        source = "page" if any(x.get("section_source") == "page" for x in ps) else "document"
+        label = SECTION_NAMES.get(code, "")
+    elif len(codes) > 1:
+        code, status, source, label = None, "mixed", "page", "Смешанные разделы"
+    else:
+        code, status, source, label = None, "unclassified", "none", "Не определён"
+    return {"section_code": code, "section_label": label,
+            "section_status": status, "section_source": source}
+
+
 def pdf_pages_to_chunks(result: dict, rel_path: str) -> list:
     """Markdown result['markdown'] -> чанки по страницам (короткие страницы — слитые)."""
     md = result.get("markdown", "")
@@ -78,6 +110,7 @@ def pdf_pages_to_chunks(result: dict, rel_path: str) -> list:
     if not pages:
         return []
 
+    page_sec = _page_sections(result, pages, rel_path)
     chunks = []
     buf, buf_pages, buf_no = [], [], 0
     for pno in sorted(pages):
@@ -107,6 +140,7 @@ def pdf_pages_to_chunks(result: dict, rel_path: str) -> list:
     out = []
     for no, c in enumerate(chunks):
         rel = rel_path
+        sec = _chunk_section(page_sec, c["pages"])
         out.append({
             "id": hashlib.sha1((rel_path + f"#pdf#{no}").encode("utf-8")).hexdigest(),
             "doc_key": rel,
@@ -117,6 +151,8 @@ def pdf_pages_to_chunks(result: dict, rel_path: str) -> list:
             "field_code": None,
             "field_value": None,
             "chunk_text": c["text"],
+            **sec,
+            "page_sections": {str(p): page_sec[p] for p in c["pages"]},
         })
     return out
 
@@ -346,10 +382,18 @@ def upsert(chunks: list) -> int:
             embedding    vector(1024),
             created_at   timestamptz not null default now()
         );
+        alter table public.rag_chunks add column if not exists section_code text;
+        alter table public.rag_chunks add column if not exists section_status text;
+        alter table public.rag_chunks add column if not exists section_source text;
+        alter table public.rag_chunks add column if not exists page_sections jsonb;
         create index if not exists idx_rag_chunks_hnsw
             on public.rag_chunks using hnsw (embedding vector_cosine_ops);
         create index if not exists idx_rag_chunks_field on public.rag_chunks(field_code);
         create index if not exists idx_rag_chunks_doc on public.rag_chunks(doc_key);
+        create index if not exists idx_rag_chunks_section
+            on public.rag_chunks(section_code);
+        create index if not exists idx_rag_chunks_section_status
+            on public.rag_chunks(section_status);
     """)
     def db_text(s):
         # psycopg2 не принимает NUL в строковых литералах, а PDF-текстовый слой
@@ -374,16 +418,22 @@ def upsert(chunks: list) -> int:
         cur.execute("""
             insert into public.rag_chunks
               (id, doc_key, doc_type, project, page, pages, field_code,
-               field_value, chunk_text, embedding)
+               field_value, chunk_text, embedding,
+               section_code, section_status, section_source, page_sections)
             values (%(id)s, %(doc_key)s, %(doc_type)s, %(project)s, %(page)s,
                     %(pages)s, %(field_code)s, %(field_value)s, %(chunk_text)s,
-                    (%(vec)s)::vector(1024))
+                    (%(vec)s)::vector(1024),
+                    %(section_code)s, %(section_status)s, %(section_source)s, %(page_sections)s)
             on conflict (id) do update set
               project = excluded.project,
               doc_key = excluded.doc_key,
               field_value = excluded.field_value,
               chunk_text = excluded.chunk_text,
-              embedding = excluded.embedding
+              embedding = excluded.embedding,
+              section_code = excluded.section_code,
+              section_status = excluded.section_status,
+              section_source = excluded.section_source,
+              page_sections = excluded.page_sections
         """, {
             "id": c["id"], "doc_key": db_text(c["doc_key"]), "doc_type": c["doc_type"],
             "project": db_text(c.get("project")), "page": c["page"],
@@ -393,6 +443,11 @@ def upsert(chunks: list) -> int:
                            if c.get("field_value") else None,
             "chunk_text": db_text(c["chunk_text"]),
             "vec": "[" + ",".join(f"{v:.8f}" for v in c["embedding"]) + "]",
+            "section_code": c.get("section_code"),
+            "section_status": c.get("section_status"),
+            "section_source": c.get("section_source"),
+            "page_sections": (json.dumps(c.get("page_sections"), ensure_ascii=False)
+                              if c.get("page_sections") else None),
         })
         upserted += 1
         # Коммит каждые 64 вставки: один сбой (падение, NUL, сеть) больше не
@@ -402,6 +457,34 @@ def upsert(chunks: list) -> int:
     conn.commit()
     cur.execute("select count(*) from public.rag_chunks")
     n = cur.fetchone()[0]
+    conn.close()
+    return n
+
+
+def update_sections(chunks: list) -> int:
+    """Дописать пометки разделов в уже загруженные чанки (без переэмбеддинга)."""
+    import psycopg2
+    rows = [(c.get("section_code"), c.get("section_status"), c.get("section_source"),
+             json.dumps(c.get("page_sections"), ensure_ascii=False)
+             if c.get("page_sections") else None, c["id"])
+            for c in chunks if c.get("section_status")]
+    if not rows:
+        return 0
+    conn = psycopg2.connect(**DB)
+    cur = conn.cursor()
+    cur.execute("""
+        alter table public.rag_chunks add column if not exists section_code text;
+        alter table public.rag_chunks add column if not exists section_status text;
+        alter table public.rag_chunks add column if not exists section_source text;
+        alter table public.rag_chunks add column if not exists page_sections jsonb;
+    """)
+    cur.executemany("""
+        update public.rag_chunks
+           set section_code=%s, section_status=%s, section_source=%s, page_sections=%s
+         where id=%s
+    """, rows)
+    conn.commit()
+    n = cur.rowcount
     conn.close()
     return n
 

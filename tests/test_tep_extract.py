@@ -2,7 +2,8 @@
 """tests/test_tep_extract.py — проверки детектора ОКС и полного извлечения ТЭП."""
 from etl.oks_type import detect_oks_kind
 from etl.tep_audit import load_catalog
-from etl.tep_extract import _is_te, _row_from_cells, infer_section, rows_from_text
+from etl.tep_extract import (_is_te, _row_from_cells, _rows_for_page,
+                             infer_section, rows_from_text)
 
 
 def test_oks_types():
@@ -44,6 +45,22 @@ def test_not_a_tep():
     assert not _is_te("Содержание тома")
     assert not _is_te("1")
     assert _is_te("Площадь застройки")
+
+
+class _CadMatcher:
+    codes = {"cadastral_number": {"name": "Кадастровый номер ЗУ/ОКС", "unit": "—"}}
+
+    def match(self, name):
+        return "cadastral_number", False
+
+
+def test_cadastral_number_not_page_number():
+    """Числовой парсер строки не должен выдавать номер страницы за кадастр."""
+    text = "Кадастровый номер земельного участка: 77:01:0002022\n117.0 —"
+    rows = _rows_for_page(text, _CadMatcher())
+    vals = [r["value"] for r in rows if r["field_code"] == "cadastral_number"]
+    assert "77:01:0002022" in vals
+    assert 117.0 not in vals and "117" not in vals
 
 
 def test_catalog_markdown_complete():

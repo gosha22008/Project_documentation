@@ -346,6 +346,9 @@ def run_load_project_worker(folder_name: str, status: dict, stages=None) -> dict
     cur.execute("select id from public.rag_chunks")
     known = {x[0] for x in cur.fetchall()}
     conn.close()
+    # Разметка разделов меняется без переэмбеддинга — обновляем и старые чанки.
+    rag_build.update_sections([c for c in all_chunks
+                               if c["id"] in known and c.get("section_status")])
     new = [c for c in all_chunks if c["id"] not in known]
     with lock:
         status["chunks_new"] = len(new)
