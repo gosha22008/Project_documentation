@@ -16,6 +16,12 @@
 | `architecture/er_full.drawio` | полная ER: все 10 таблиц + view, все поля (бейджи PK/FK/UQ), все связи с кардинальностью |
 | `architecture/generate_er.py` | генератор/валидатор drawio (er_model) |
 | `architecture/generate_er_full.py` | генератор/валидатор er_full (HTML-таблицы, авто-валидация рёбер) |
+| `architecture/er_full_v3.drawio` | **актуальная ER v3**: 11 таблиц + view (вкл. `rag_chunks`), все ключевые поля, кластеры, легенда |
+| `architecture/generate_er_v3.py` | генератор ER v3 |
+| `architecture/deployment_components.drawio` | **размещение компонентов + поток данных** (задача 1), 2 листа |
+| `architecture/generate_deployment.py` | генератор диаграммы размещения |
+| `architecture/LOGICAL_MODEL.md` | логическая модель + словарь данных (поле за полем) |
+| `architecture/ОТЧЁТ_ДЛЯ_РУКОВОДСТВА.md` | отчёт по дорожной карте для руководства |
 | `architecture/ARCHITECTURE.md` | этот документ |
 
 ---
@@ -461,6 +467,8 @@ select field_code, field_name, from_value, to_value, diff_status
 - Лист 1 «Иерархия + версии»: `projects`, `buildings` (+стилобат), `stages`, `entrances`, `documents`, `document_versions`; связи 1:N, self-FK, стилобат → этап, цепочка версий.
 - Лист 2 «Поля ТЭП + аудит»: `tec_field_catalog`, `tec_fields`, `tec_field_variants`, `tec_field_history`, контекст `document_versions`/`buildings`/`entrances`; блок «Почему так».
 - Файл: `architecture/er_full.drawio` — **полная схема**: все 10 таблиц + view, все поля (бейджи PK/FK/UQ), все связи с кардинальностью, автопетли (parent/stilobate/parent_version), легенда.
+- Файл: `architecture/er_full_v3.drawio` — **актуальная ER v3** по живому PostgreSQL: 11 таблиц + view (вкл. `rag_chunks`), кластеры, легенда; генератор `generate_er_v3.py`.
+- Файл: `architecture/deployment_components.drawio` — размещение компонентов и поток данных (2 листа); генератор `generate_deployment.py`.
 - Открыть: https://app.diagrams.net (File → Open) или расширение Draw.io Integration в VS Code.
 - Пересборка: `py architecture/generate_er.py`; `py architecture/generate_er_full.py` (скрипты сами валидируют XML, уникальность id и ссылочность рёбер).
 

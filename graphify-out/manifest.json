@@ -1148,5 +1148,17 @@
     "seen": 1796299758.0205595,
     "ast_hash": "a9c9a25425fa6b73a2398b119277b3b9",
     "semantic_hash": ""
+  },
+  "architecture/generate_er_v3.py": {
+    "mtime": 1796307762.6850877,
+    "seen": 1796307768.8349924,
+    "ast_hash": "e00e38e53c4a05cedb055df59e8c8ca7",
+    "semantic_hash": ""
+  },
+  "architecture/generate_deployment.py": {
+    "mtime": 1796307775.2895527,
+    "seen": 1796307781.4291437,
+    "ast_hash": "8bc138bf8934fd76bc9e76ed6828a831",
+    "semantic_hash": ""
   }
 }

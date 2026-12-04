@@ -1,0 +1,132 @@
+<mxfile host="app.diagrams.net" modified="2026-12-03T14:00:00.000Z" agent="Kilo" version="24.0.0">
+  <diagram id="deploy" name="1. Размещение компонентов">
+    <mxGraphModel dx="1500" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" fold="1" page="1" pageScale="1" pageWidth="2140" pageHeight="1000" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+                <mxCell id="l1" value="ИСТОЧНИКИ
+(файловый сервер, только чтение)" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=8;fillColor=#eceff1;strokeColor=#607d8b;dashed=1;fontStyle=1;fontSize=14;" vertex="1" parent="1"><mxGeometry x="40" y="40" width="320" height="640" as="geometry"/></mxCell>
+        <mxCell id="src_docs" value="Documents/&lt;проект&gt;/
+оригиналы ПД: PDF, XML, сканы" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fillColor=#ffffff;strokeColor=#607d8b;fontSize=12;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="80" y="110" width="240" height="90" as="geometry"/></mxCell>
+        <mxCell id="src_load" value="Загрузка проекта
+/api/upload → Documents/" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fillColor=#ffffff;strokeColor=#607d8b;fontSize=12;" vertex="1" parent="1"><mxGeometry x="80" y="260" width="240" height="90" as="geometry"/></mxCell>
+        <mxCell id="l2" value="ETL-ХОСТ (python)
+идемпотентный конвейер" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=8;fillColor=#e8f5e9;strokeColor=#388e3c;dashed=1;fontStyle=1;fontSize=14;" vertex="1" parent="1"><mxGeometry x="400" y="40" width="360" height="900" as="geometry"/></mxCell>
+        <mxCell id="etl_pdf" value="pdf_etl
+текст + таблицы (PyMuPDF)" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fillColor=#ffffff;strokeColor=#388e3c;fontSize=12;" vertex="1" parent="1"><mxGeometry x="440" y="110" width="280" height="80" as="geometry"/></mxCell>
+        <mxCell id="etl_ocr" value="ocr_etl
+RapidOCR (сканы)" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fillColor=#ffffff;strokeColor=#388e3c;fontSize=12;" vertex="1" parent="1"><mxGeometry x="440" y="210" width="280" height="80" as="geometry"/></mxCell>
+        <mxCell id="etl_vlm" value="vlm_etl
+описания чертежей" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fillColor=#ffffff;strokeColor=#388e3c;fontSize=12;" vertex="1" parent="1"><mxGeometry x="440" y="310" width="280" height="80" as="geometry"/></mxCell>
+        <mxCell id="etl_tep" value="pdf_tep / tep_extract
+ТЭП + bbox" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fillColor=#ffffff;strokeColor=#388e3c;fontSize=12;" vertex="1" parent="1"><mxGeometry x="440" y="410" width="280" height="80" as="geometry"/></mxCell>
+        <mxCell id="etl_rag" value="rag_build
+чанки + эмбеддинги" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fillColor=#ffffff;strokeColor=#388e3c;fontSize=12;" vertex="1" parent="1"><mxGeometry x="440" y="510" width="280" height="80" as="geometry"/></mxCell>
+        <mxCell id="etl_load" value="load_schema / load_hierarchy
+загрузка в целевую схему" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fillColor=#ffffff;strokeColor=#388e3c;fontSize=12;" vertex="1" parent="1"><mxGeometry x="440" y="610" width="280" height="80" as="geometry"/></mxCell>
+        <mxCell id="etl_audit" value="storage_audit
+аудит сирот" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fillColor=#ffffff;strokeColor=#388e3c;fontSize=12;" vertex="1" parent="1"><mxGeometry x="440" y="710" width="280" height="80" as="geometry"/></mxCell>
+        <mxCell id="etl_oks" value="oks_type / section_classify
+вид ОКС + раздел ПД" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fillColor=#ffffff;strokeColor=#388e3c;fontSize=12;" vertex="1" parent="1"><mxGeometry x="440" y="810" width="280" height="80" as="geometry"/></mxCell>
+        <mxCell id="l3" value="ФАЙЛОВЫЙ КЭШ (data/processed/etl_output)
+пересоздаваемый" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=8;fillColor=#fff3e0;strokeColor=#ef6c00;dashed=1;fontStyle=1;fontSize=14;" vertex="1" parent="1"><mxGeometry x="800" y="40" width="340" height="500" as="geometry"/></mxCell>
+        <mxCell id="c_pdf" value="pdf/{results,images}
++ manifest.json (sha1)" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fillColor=#ffffff;strokeColor=#ef6c00;fontSize=12;" vertex="1" parent="1"><mxGeometry x="840" y="110" width="260" height="80" as="geometry"/></mxCell>
+        <mxCell id="c_ocr" value="ocr/&lt;doc_id&gt;/page_N.ocr.json" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fillColor=#ffffff;strokeColor=#ef6c00;fontSize=12;" vertex="1" parent="1"><mxGeometry x="840" y="240" width="260" height="80" as="geometry"/></mxCell>
+        <mxCell id="c_vlm" value="vlm/&lt;doc_id&gt;/*.vlm.json" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fillColor=#ffffff;strokeColor=#ef6c00;fontSize=12;" vertex="1" parent="1"><mxGeometry x="840" y="360" width="260" height="80" as="geometry"/></mxCell>
+        <mxCell id="c_tmp" value="временные / scratch
+(можно удалять)" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fillColor=#ffffff;strokeColor=#ef6c00;fontSize=11;dashed=1;" vertex="1" parent="1"><mxGeometry x="840" y="440" width="260" height="70" as="geometry"/></mxCell>
+        <mxCell id="l4" value="СУБД PostgreSQL 16 + pgvector
+схема public" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=8;fillColor=#e3f2fd;strokeColor=#1565c0;dashed=1;fontStyle=1;fontSize=14;" vertex="1" parent="1"><mxGeometry x="1180" y="40" width="520" height="900" as="geometry"/></mxCell>
+        <mxCell id="db_dev" value="DEV: Docker pd-pg-test
+localhost:55432 / pdtest
+PG16 + pgvector" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fillColor=#ffffff;strokeColor=#1565c0;fontSize=12;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="1220" y="110" width="440" height="90" as="geometry"/></mxCell>
+        <mxCell id="db_prod" value="PROD: Supabase / managed PG
+те же миграции 01→04
+(развёртывание — следующий шаг)" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fillColor=#ffffff;strokeColor=#1565c0;fontSize=12;" vertex="1" parent="1"><mxGeometry x="1220" y="240" width="440" height="90" as="geometry"/></mxCell>
+        <mxCell id="db_t01" value="01_schema.sql
+10 таблиц, индексы, RLS, каталог" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fillColor=#ffffff;strokeColor=#1565c0;fontSize=11;" vertex="1" parent="1"><mxGeometry x="1220" y="380" width="210" height="70" as="geometry"/></mxCell>
+        <mxCell id="db_t02" value="02_versioning
+версии + diff (демо)" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fillColor=#ffffff;strokeColor=#1565c0;fontSize=11;" vertex="1" parent="1"><mxGeometry x="1450" y="380" width="210" height="70" as="geometry"/></mxCell>
+        <mxCell id="db_t03" value="03_fixes / 04_fixes
+целостность связей" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fillColor=#ffffff;strokeColor=#1565c0;fontSize=11;" vertex="1" parent="1"><mxGeometry x="1220" y="470" width="210" height="70" as="geometry"/></mxCell>
+        <mxCell id="db_t04" value="05_tep_sections / 06_page_sections
+разделы ПД" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fillColor=#ffffff;strokeColor=#1565c0;fontSize=11;" vertex="1" parent="1"><mxGeometry x="1450" y="470" width="210" height="70" as="geometry"/></mxCell>
+        <mxCell id="db_rag" value="rag_chunks
+текст + field_value + вектор" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fillColor=#ffffff;strokeColor=#1565c0;fontSize=12;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="1220" y="600" width="440" height="80" as="geometry"/></mxCell>
+        <mxCell id="db_tec" value="целевая схема
+projects…tec_fields (+view)" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fillColor=#ffffff;strokeColor=#1565c0;fontSize=12;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="1220" y="710" width="440" height="80" as="geometry"/></mxCell>
+        <mxCell id="db_env" value="подключение только через env
+PD_DB_HOST/PORT/NAME/USER/PASSWORD" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fillColor=#fffde7;strokeColor=#f9a825;fontSize=10;" vertex="1" parent="1"><mxGeometry x="1220" y="820" width="440" height="60" as="geometry"/></mxCell>
+        <mxCell id="l5" value="СЕРВИСЫ" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=8;fillColor=#f3e5f5;strokeColor=#7b1fa2;dashed=1;fontStyle=1;fontSize=14;" vertex="1" parent="1"><mxGeometry x="1740" y="40" width="340" height="500" as="geometry"/></mxCell>
+        <mxCell id="svc_embed" value="BGE-M3 embeddings
+PD_EMBED_API (HTTP)" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fillColor=#ffffff;strokeColor=#7b1fa2;fontSize=12;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="1780" y="110" width="260" height="80" as="geometry"/></mxCell>
+        <mxCell id="svc_ui" value="UI-дашборд
+dashboard_server :8765" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fillColor=#ffffff;strokeColor=#7b1fa2;fontSize=12;" vertex="1" parent="1"><mxGeometry x="1780" y="230" width="260" height="80" as="geometry"/></mxCell>
+        <mxCell id="svc_bench" value="A/B-стенд (опц.)
+stage/bench :8790" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fillColor=#ffffff;strokeColor=#7b1fa2;fontSize=11;" vertex="1" parent="1"><mxGeometry x="1780" y="350" width="260" height="80" as="geometry"/></mxCell>
+        <mxCell id="svc_vlm_api" value="LLM/VLM API
+(VLM_API_URL)" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fillColor=#ffffff;strokeColor=#7b1fa2;fontSize=11;" vertex="1" parent="1"><mxGeometry x="1780" y="460" width="260" height="70" as="geometry"/></mxCell>
+        <mxCell id="a1" value="чтение" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;startArrow=none;strokeColor=#37474f;fontSize=10;" edge="1" parent="1" source="src_docs" target="etl_pdf"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="a2" value="markdown+manifest" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;startArrow=none;strokeColor=#37474f;fontSize=10;" edge="1" parent="1" source="etl_pdf" target="c_pdf"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="a3" value="OCR-кэш" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;startArrow=none;strokeColor=#37474f;fontSize=10;" edge="1" parent="1" source="etl_ocr" target="c_ocr"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="a4" value="VLM-кэш" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;startArrow=none;strokeColor=#37474f;fontSize=10;" edge="1" parent="1" source="etl_vlm" target="c_vlm"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="a5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;startArrow=none;strokeColor=#37474f;fontSize=10;dashed=1;" edge="1" parent="1" source="c_ocr" target="etl_tep"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="a6" value="поле+bbox" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;startArrow=none;strokeColor=#37474f;fontSize=10;" edge="1" parent="1" source="etl_tep" target="etl_rag"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="a7" value="upsert чанков" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;startArrow=none;strokeColor=#37474f;fontSize=10;" edge="1" parent="1" source="etl_rag" target="db_rag"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="a8" value="ТЭП" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;startArrow=none;strokeColor=#37474f;fontSize=10;dashed=1;" edge="1" parent="1" source="etl_tep" target="db_tec"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="a9" value="upsert" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;startArrow=none;strokeColor=#37474f;fontSize=10;dashed=1;" edge="1" parent="1" source="etl_load" target="db_tec"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="a10" value="эмбеддинги" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;startArrow=none;strokeColor=#7b1fa2;fontSize=10;dashed=1;" edge="1" parent="1" source="etl_rag" target="svc_embed"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="a11" value="RAG-поиск" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;startArrow=none;strokeColor=#7b1fa2;fontSize=10;dashed=1;" edge="1" parent="1" source="db_rag" target="svc_ui"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="a12" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;startArrow=none;strokeColor=#7b1fa2;fontSize=10;dashed=1;" edge="1" parent="1" source="etl_vlm" target="svc_vlm_api"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="a13" value="миграции 01→04" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;startArrow=none;strokeColor=#1565c0;fontSize=10;dashed=1;" edge="1" parent="1" source="db_dev" target="db_prod"><mxGeometry relative="1" as="geometry"/></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="flow" name="2. Поток данных">
+    <mxGraphModel dx="1500" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="620" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+                <mxCell id="f0" value="Оригинал ПД
+(PDF/XML/скан)" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fillColor=#eceff1;strokeColor=#607d8b;fontSize=12;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="60" y="60" width="190" height="90" as="geometry"/></mxCell>
+        <mxCell id="f1" value="pdf_etl
+текст + таблицы" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fillColor=#e8f5e9;strokeColor=#388e3c;fontSize=12;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="280" y="60" width="190" height="90" as="geometry"/></mxCell>
+        <mxCell id="f2" value="ocr_etl
+сканы → текст" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fillColor=#e8f5e9;strokeColor=#388e3c;fontSize=12;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="500" y="60" width="190" height="90" as="geometry"/></mxCell>
+        <mxCell id="f3" value="vlm_etl
+чертежи → описание" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fillColor=#e8f5e9;strokeColor=#388e3c;fontSize=12;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="720" y="60" width="190" height="90" as="geometry"/></mxCell>
+        <mxCell id="f4" value="rag_build
+чанки + эмбеддинги" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fillColor=#e8f5e9;strokeColor=#388e3c;fontSize=12;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="940" y="60" width="190" height="90" as="geometry"/></mxCell>
+        <mxCell id="f5" value="rag_chunks
+(БД)" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fillColor=#e3f2fd;strokeColor=#1565c0;fontSize=12;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="1160" y="60" width="190" height="90" as="geometry"/></mxCell>
+        <mxCell id="f6" value="pdf_tep / tep_extract
+ТЭП + раздел + bbox" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fillColor=#fff3e0;strokeColor=#ef6c00;fontSize=12;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="940" y="240" width="190" height="90" as="geometry"/></mxCell>
+        <mxCell id="f7" value="kanon каталога
+сопоставление кодов" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fillColor=#fff3e0;strokeColor=#ef6c00;fontSize=12;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="720" y="240" width="190" height="90" as="geometry"/></mxCell>
+        <mxCell id="f8" value="load_schema / load_hierarchy
+целевая схема" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fillColor=#e3f2fd;strokeColor=#1565c0;fontSize=12;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="500" y="240" width="190" height="90" as="geometry"/></mxCell>
+        <mxCell id="f9" value="tec_fields + tec_field_catalog
+(БД)" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fillColor=#e3f2fd;strokeColor=#1565c0;fontSize=12;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="280" y="240" width="190" height="90" as="geometry"/></mxCell>
+        <mxCell id="f10" value="UI-дашборд / RAG-ответ
+со ссылкой на лист+bbox" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fillColor=#f3e5f5;strokeColor=#7b1fa2;fontSize=12;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="60" y="240" width="190" height="90" as="geometry"/></mxCell>
+        <mxCell id="fa0" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;startArrow=none;strokeColor=#37474f;fontSize=10;" edge="1" parent="1" source="f0" target="f1"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="fa1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;startArrow=none;strokeColor=#37474f;fontSize=10;" edge="1" parent="1" source="f0" target="f2"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="fa2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;startArrow=none;strokeColor=#37474f;fontSize=10;" edge="1" parent="1" source="f0" target="f3"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="fa3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;startArrow=none;strokeColor=#37474f;fontSize=10;" edge="1" parent="1" source="f1" target="f4"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="fa4" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;startArrow=none;strokeColor=#37474f;fontSize=10;" edge="1" parent="1" source="f2" target="f4"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="fa5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;startArrow=none;strokeColor=#37474f;fontSize=10;" edge="1" parent="1" source="f3" target="f4"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="fa6" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;startArrow=none;strokeColor=#37474f;fontSize=10;" edge="1" parent="1" source="f4" target="f5"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="fa7" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;startArrow=none;strokeColor=#37474f;fontSize=10;" edge="1" parent="1" source="f1" target="f6"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="fa8" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;startArrow=none;strokeColor=#37474f;fontSize=10;" edge="1" parent="1" source="f2" target="f6"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="fa9" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;startArrow=none;strokeColor=#37474f;fontSize=10;" edge="1" parent="1" source="f6" target="f7"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="fa10" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;startArrow=none;strokeColor=#37474f;fontSize=10;" edge="1" parent="1" source="f7" target="f8"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="fa11" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;startArrow=none;strokeColor=#37474f;fontSize=10;" edge="1" parent="1" source="f8" target="f9"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="fa12" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;startArrow=none;strokeColor=#37474f;fontSize=10;" edge="1" parent="1" source="f5" target="f10"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="fa13" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;startArrow=none;strokeColor=#37474f;fontSize=10;" edge="1" parent="1" source="f9" target="f10"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="fnote" value="Порядок: pdf_etl → ocr_etl → vlm_etl → pdf_tep(+backfill) → rag_build → load_schema/load_hierarchy.
+Повторный прогон идемпотентен: кэш по content-key, upsert по id/FK." style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fillColor=#fffde7;strokeColor=#f9a825;fontSize=12;" vertex="1" parent="1"><mxGeometry x="60" y="400" width="1290" height="70" as="geometry"/></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
